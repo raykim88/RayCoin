@@ -7901,3 +7901,8 @@
 [06:37:56] R1046 t+07m | WLFI +28.20% s+0.00 r50 | WCT -29.50% s+0.00 r50
 [06:38:38] CLOSE SHORT 5x  KRW-WCT      @ 44.2000  ROE -34.33%  [손절 (가격 -6%, 10초 점검)]
 [06:38:56] R1046 t+08m | WLFI +26.15% s+0.00 r50
+[06:39:56] R1046 t+09m | WLFI +26.15% s+0.00 r50
+[06:40:56] R1046 t+10m | WLFI +24.10% s+0.00 r50
+[21:42:40] WATCHDOG restart aggr
+[06:42:48] === RESUME from round 1046 · 1 open positions ===
+[06:42:49] === ROUND 1046 continues at minute 10 ===
