@@ -14176,3 +14176,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [10:19:43] R1053 t+16m | AXIS  -1.51% s+0.00 r50 | CFG -13.28% s+0.00 r50
 [10:19:52] R1053 t+17m | AXIS  +0.00% s+0.00 r50 | CFG  -8.84% s+0.00 r50
 [10:20:52] R1053 t+18m | AXIS  +2.52% s+0.00 r50 | CFG -11.62% s+0.00 r50
+[10:21:52] R1053 t+19m | AXIS  +4.03% s+0.00 r50 | CFG  -5.50% s+0.00 r50
+[10:22:52] R1053 t+20m | AXIS  -2.51% s+0.00 r50 | CFG  -5.50% s+0.00 r50
