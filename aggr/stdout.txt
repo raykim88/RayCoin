@@ -14218,3 +14218,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [10:56:53] R1054 t+24m | AXIS  -3.01% s+0.00 r50 | CFG  +7.84% s+0.00 r50 | WLFI -21.79% s+0.00 r50
 [10:57:53] R1054 t+25m | AXIS  -8.04% s+0.00 r50 | CFG  +8.95% s+0.00 r50 | WLFI -23.92% s+0.00 r50
 [10:58:25] CLOSE SHORT 5x  KRW-WLFI     @ 25.2000  ROE -36.69%  [손절 (가격 -6%, 10초 점검)]
+[10:59:44] OPEN SHORT 5x  KRW-WLFI     @ 25.1000  margin $28.01  liq 29.9945  (1시간 +16.2% 급등 → 되돌림 숏 · 확신 2점(30분 +8.2%, 거래대금 2.0배, 24시간 -46.9%), score 16.20)
+[10:59:44] pump: WLFI +16.2%
+[10:59:44] R1054 t+26m | AXIS  -3.01% s+0.00 r50 | CFG +17.29% s+0.00 r50 | WLFI  -0.50% s+0.00 r50
+[10:59:53] R1054 t+27m | AXIS  -3.01% s+0.00 r50 | CFG +15.06% s+0.00 r50 | WLFI  +1.49% s+0.00 r50
