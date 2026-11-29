@@ -14942,3 +14942,13 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [21:24:54] pump: MPLX +10.1%
 [21:24:54] R1075 t+21m | ELSA  -6.96% s+0.00 r50 | CASHCAT +13.88% s+0.00 r50 | MPLX  -0.50% s+0.00 r50
 [21:25:02] R1075 t+22m | ELSA  -3.73% s+0.00 r50 | CASHCAT  +8.29% s+0.00 r50 | MPLX  +5.93% s+0.00 r50
+[21:26:02] R1075 t+23m | ELSA  -6.96% s+0.00 r50 | CASHCAT  +6.69% s+0.00 r50 | MPLX  +4.76% s+0.00 r50
+[21:27:02] R1075 t+24m | ELSA  -6.96% s+0.00 r50 | CASHCAT  +5.89% s+0.00 r50 | MPLX  +8.27% s+0.00 r50
+[21:28:02] R1075 t+25m | ELSA  -6.96% s+0.00 r50 | CASHCAT  +8.29% s+0.00 r50 | MPLX  +5.34% s+0.00 r50
+[21:29:51] R1075 t+26m | ELSA  -3.73% s+0.00 r50 | CASHCAT  +9.89% s+0.00 r50 | MPLX +11.77% s+0.00 r50
+[21:30:03] R1075 t+27m | ELSA  -3.73% s+0.00 r50 | CASHCAT  +8.29% s+0.00 r50 | MPLX  +8.85% s+0.00 r50
+[21:31:02] R1075 t+28m | ELSA  -3.73% s+0.00 r50 | CASHCAT  +7.49% s+0.00 r50 | MPLX +15.86% s+0.00 r50
+[21:32:02] R1075 t+29m | ELSA  -0.50% s+0.00 r50 | CASHCAT  +9.09% s+0.00 r50 | MPLX +19.37% s+0.00 r50
+[21:33:02] R1075 t+30m | ELSA  -0.50% s+0.00 r50 | CASHCAT  +9.09% s+0.00 r50 | MPLX +21.71% s+0.00 r50
+[21:33:03] === ROUND 1075 REPORT: value $202.257 / invested $50.00 (+304.51%), round PnL +19.012$ ===
+[21:33:03] === ROUND 1076 start ===
