@@ -14811,3 +14811,12 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [19:33:00] R1071 t+30m | GEOD -15.12% s+0.00 r50
 [19:33:00] === ROUND 1071 REPORT: value $143.553 / invested $50.00 (+187.11%), round PnL -5.639$ ===
 [19:33:00] === ROUND 1072 start ===
+[19:34:51] R1072 t+01m | GEOD  -8.62% s+0.00 r50
+[19:35:01] R1072 t+02m | GEOD -11.87% s+0.00 r50
+[19:36:01] R1072 t+03m | GEOD  -8.62% s+0.00 r50
+[19:37:01] R1072 t+04m | GEOD  -8.62% s+0.00 r50
+[19:38:01] R1072 t+05m | GEOD -13.49% s+0.00 r50
+[19:39:52] R1072 t+06m | GEOD  +2.75% s+0.00 r50
+[19:40:01] R1072 t+07m | GEOD +17.37% s+0.00 r50
+[19:41:01] CLOSE SHORT 5x  KRW-GEOD     @ 276.0000  ROE +51.47%  [익절 (가격 +8%)]
+[19:41:01] R1072 t+08m | 
