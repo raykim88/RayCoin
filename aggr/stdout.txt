@@ -15014,3 +15014,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:28:04] R1077 t+25m | CASHCAT  +3.50% s+0.00 r50
 [22:29:54] R1077 t+26m | CASHCAT  +2.70% s+0.00 r50
 [22:30:04] R1077 t+27m | CASHCAT  +1.10% s+0.00 r50
+[22:31:04] R1077 t+28m | CASHCAT  -4.50% s+0.00 r50
+[22:32:04] R1077 t+29m | CASHCAT  -6.89% s+0.00 r50
