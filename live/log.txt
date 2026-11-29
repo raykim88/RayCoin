@@ -20,3 +20,4 @@
 [11-29 18:48:40] WARN ConnectionResetError(104, 'Connection reset by peer')
 [11-29 21:53:41] DRY BUY KRW-O 16,985원 @ 1,036.0000 · 수량 16.387005 · dry-5f419e88
 [11-29 22:29:43] DRY BUY KRW-GRVT 17,004원 @ 159.0000 · 수량 106.888608 · dry-2793f85c
+[11-30 01:14:57] DRY BUY KRW-GEOD 16,530원 @ 240.0000 · 수량 68.838922 · dry-20b22fbc
