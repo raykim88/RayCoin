@@ -14966,3 +14966,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [21:45:03] R1076 t+12m | ELSA -19.86% s+0.00 r50 | CASHCAT +11.49% s+0.00 r50 | MPLX +21.71% s+0.00 r50
 [21:45:57] CLOSE SHORT 5x  KRW-ELSA     @ 165.0000  ROE -32.77%  [손절 (가격 -6%, 10초 점검)]
 [21:46:03] R1076 t+13m | CASHCAT +13.88% s+0.00 r50 | MPLX +25.21% s+0.00 r50
+[21:47:03] R1076 t+14m | CASHCAT +16.28% s+0.00 r50 | MPLX +28.72% s+0.00 r50
+[21:48:03] R1076 t+15m | CASHCAT +13.09% s+0.00 r50 | MPLX +26.97% s+0.00 r50
+[21:49:53] R1076 t+16m | CASHCAT +13.88% s+0.00 r50 | MPLX +26.38% s+0.00 r50
+[21:50:03] R1076 t+17m | CASHCAT +13.88% s+0.00 r50 | MPLX +26.38% s+0.00 r50
+[21:51:03] R1076 t+18m | CASHCAT +14.68% s+0.00 r50 | MPLX +29.30% s+0.00 r50
+[21:52:03] R1076 t+19m | CASHCAT +13.09% s+0.00 r50 | MPLX +29.30% s+0.00 r50
+[21:53:03] R1076 t+20m | CASHCAT +13.09% s+0.00 r50 | MPLX +29.30% s+0.00 r50
