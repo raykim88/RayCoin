@@ -14311,3 +14311,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [12:09:47] pump: WLFI +13.0%
 [12:09:47] R1057 t+06m | AXIS +24.14% s+0.00 r50 | MMT  +9.61% s+0.00 r50 | WLFI  -0.50% s+0.00 r50
 [12:09:56] R1057 t+07m | AXIS +24.14% s+0.00 r50 | MMT +22.24% s+0.00 r50 | WLFI  +3.58% s+0.00 r50
+[12:10:56] R1057 t+08m | AXIS +24.14% s+0.00 r50 | MMT +17.19% s+0.00 r50 | WLFI  -0.50% s+0.00 r50
+[12:11:38] CLOSE SHORT 5x  KRW-MMT      @ 194.0000  ROE +9.61%  [추적 청산 (최고 +4.5%에서 2%p 반납, 10초 점검)]
+[12:11:56] R1057 t+09m | AXIS +23.13% s+0.00 r50 | WLFI  +3.58% s+0.00 r50
