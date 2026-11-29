@@ -14826,3 +14826,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [19:44:55] pump: ARX +12.9%
 [19:44:55] R1072 t+11m | ARX  -0.50% s+0.00 r50
 [19:45:01] R1072 t+12m | ARX  -2.55% s+0.00 r50
+[19:46:01] R1072 t+13m | ARX  -4.60% s+0.00 r50
+[19:47:01] R1072 t+14m | ARX +26.15% s+0.00 r50
+[19:48:01] R1072 t+15m | ARX +38.45% s+0.00 r50
+[19:49:01] CLOSE SHORT 5x  KRW-ARX      @ 221.0000  ROE +46.65%  [익절 (가격 +8%)]
