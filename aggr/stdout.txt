@@ -15261,3 +15261,21 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [02:15:10] R1085 t+12m | CASHCAT  -5.29% s+0.00 r50
 [02:16:10] R1085 t+13m | CASHCAT  -5.29% s+0.00 r50
 [02:17:10] R1085 t+14m | CASHCAT  -8.49% s+0.00 r50
+[02:18:10] R1085 t+15m | CASHCAT  -8.49% s+0.00 r50
+[02:20:01] R1085 t+16m | CASHCAT  -9.29% s+0.00 r50
+[02:20:10] R1085 t+17m | CASHCAT  -6.89% s+0.00 r50
+[02:21:10] R1085 t+18m | CASHCAT -10.09% s+0.00 r50
+[02:22:10] R1085 t+19m | CASHCAT  -8.49% s+0.00 r50
+[02:23:10] R1085 t+20m | CASHCAT  -8.49% s+0.00 r50
+[02:25:02] R1085 t+21m | CASHCAT  -7.69% s+0.00 r50
+[02:25:10] R1085 t+22m | CASHCAT  -7.69% s+0.00 r50
+[02:26:10] R1085 t+23m | CASHCAT  -4.50% s+0.00 r50
+[02:27:10] R1085 t+24m | CASHCAT  -1.30% s+0.00 r50
+[02:28:10] R1085 t+25m | CASHCAT  -3.70% s+0.00 r50
+[02:30:01] R1085 t+26m | CASHCAT  -3.70% s+0.00 r50
+[02:30:10] R1085 t+27m | CASHCAT  -3.70% s+0.00 r50
+[02:31:10] R1085 t+28m | CASHCAT  -3.70% s+0.00 r50
+[02:32:10] R1085 t+29m | CASHCAT  -2.90% s+0.00 r50
+[02:33:10] R1085 t+30m | CASHCAT  -2.90% s+0.00 r50
+[02:33:10] === ROUND 1085 REPORT: value $180.290 / invested $50.00 (+260.58%), round PnL -0.720$ ===
+[02:33:10] === ROUND 1086 start ===
