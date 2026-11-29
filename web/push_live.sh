@@ -45,6 +45,11 @@ push_once() {
     xblob=$(git -C "$REPO" hash-object -w "$REPO/live/state_dry.json")
     entries+=$'\n'$(printf "100644 blob %s\texec_status.json" "$xblob")
   fi
+  python3 "$REPO/web/curve.py" 2>/dev/null          # 11-29: value history of the running accounts
+  if [[ -f "$REPO/spot/curve.json" ]]; then
+    cblob=$(git -C "$REPO" hash-object -w "$REPO/spot/curve.json")
+    entries+=$'\n'$(printf "100644 blob %s\tcurve.json" "$cblob")
+  fi
   if [[ -f "$REPO/news/news.json" ]]; then         # News tab
     nblob=$(git -C "$REPO" hash-object -w "$REPO/news/news.json")
     entries+=$'\n'$(printf "100644 blob %s\tnews.json" "$nblob")

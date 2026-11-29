@@ -117,6 +117,10 @@ svg.spark{width:100%;height:64px;display:block}
 .chart .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .chart .line.sh{stroke:var(--warn);stroke-width:2}
 .chart .line.ag{stroke:var(--ag);stroke-width:2}
+.chart .line.sp{stroke:var(--base);stroke-width:2.5}
+.chart .line.ex{stroke:var(--warn);stroke-width:1.5;stroke-dasharray:5 4}
+.chart .day{stroke:var(--line);stroke-width:1}
+.chart .cur{stroke:var(--muted);stroke-width:1;opacity:.6}
 .chart .pt.ag{stroke:var(--ag)} .chart .pt.ag.now{fill:var(--ag)}
 .chart .pt.sh{stroke:var(--warn)} .chart .pt.sh.now{fill:var(--warn)}
 .lg{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
@@ -256,9 +260,15 @@ footer{font-size:.75rem;color:var(--muted)}
     <div class="simple">
       <div><label>현물 급락 매수 · 실제 투자 후보</label><b id="smSp" class="num">–</b><p id="smSpTxt">불러오는 중</p></div>
       <div><label>공격형 · 업비트 $50</label><b id="smAg" class="num">–</b><p id="smAgTxt">불러오는 중</p></div>
-      <div><label>다음 단계</label><b id="smNext" class="num">실시간 검증 중</b><p id="smNextTxt">현물 계좌를 1~2주 지켜본 뒤 업비트 실주문(실행기)을 켤지 정합니다. 실행기는 지금 연습 모드로 같이 기록 중입니다.</p></div>
-      <div><label>멈춘 계좌 · 11/28</label><b id="smStop" class="num">–</b><p id="smStopTxt">실전($50, 숏 1배)과 빗썸 연습은 숏이라 국내에서 실제 주문이 안 돼 정지했습니다. 마지막 기록은 아래에 남겨 둡니다.</p></div>
+      <div><label>업비트 실행기 · 연습 70,000원</label><b id="smEx" class="num">–</b><p id="smExTxt">현물 계좌를 그대로 따라 업비트 주문을 계산만 하는 연습 기록입니다(실제 주문 없음).</p></div>
+      <div><label>다음 단계</label><b id="smNext" class="num">12/5~12/12 판단</b><p id="smNextTxt">현물 계좌를 1~2주 실시간으로 지켜본 뒤, 성적이 백테스트와 비슷하면 업비트 키를 넣어 실행기를 실주문으로 바꿀지 정합니다.</p></div>
     </div>
+  </section>
+
+  <section id="curveBox" hidden>
+    <h2>평가 금액 추이 · 지금 운영 중인 계좌 <span class="num" id="cvState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
+    <div class="chart" id="curve"></div>
+    <div class="chartnote" id="curveNote"></div>
   </section>
 
   <section id="spotBox" hidden>
@@ -291,19 +301,26 @@ footer{font-size:.75rem;color:var(--muted)}
       <div><label>배수 · 바닥선</label><b class="num">5배</b><span id="agFloor">바닥선 없음</span></div>
     </div>
     <div class="panel" style="margin-top:8px"><ul class="timeline" id="agTimeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">자주 사고파는 실험용 모의 계좌입니다. 업비트 시세로 2시간 +10% 또는 1시간 +8% 넘게 오른 코인을 되돌림 숏(5배), 손절 -6% · 익절 +8% · 최고 +4% 뒤 2%p 반납 시 청산 · 최대 6시간 보유, 동시에 최대 4개. 30일 백테스트(비관적 손절, 5배) 업비트 +10500%, 빗썸 +375%, 최대 낙폭 72~78% · 바닥선 없음, 하루 27회 안팎. 여기서 쓸 만한 점은 검증 뒤 실전 $50 규칙에 반영합니다.</p>
+    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">자주 사고파는 실험용 모의 계좌입니다. 업비트 시세로 2시간 +10% 또는 1시간 +8% 넘게 오른 코인을 되돌림 숏(5배), 손절 -6% · 익절 +8% · 최고 +4% 뒤 2%p 반납 시 청산 · 최대 6시간 보유, 동시에 최대 4개. 30일 백테스트(비관적 손절, 5배) 업비트 +10500%, 빗썸 +375%, 최대 낙폭 72~78% · 바닥선 없음, 하루 27회 안팎. 숏이라 국내에서는 실제 주문이 안 돼서, 시장 흐름을 보는 연구용으로 계속 돌립니다.</p>
   </section>
 
-  <h2 style="margin:28px 0 4px;color:var(--muted)">멈춘 계좌 기록 · 실전 $50 (11/28 정지)</h2>
+  <section id="coinRevBox" hidden>
+    <h2>최근 판단 기록</h2>
+    <div class="reports" id="coinRev"></div>
+  </section>
+
+  <details class="fold" id="archive" style="margin-top:24px">
+  <summary><h2 style="color:var(--muted)">지난 기록 (11/28 정지)</h2></summary>
+  <p style="margin:6px 2px 10px;color:var(--muted);font-size:.8rem">실전 $50 · 빗썸 연습 마지막 값: <span class="num" id="smStop">–</span><br>숏(하락 베팅)은 국내 현물 거래소에서 실제 주문이 안 돼 11/28에 멈춘 계좌들입니다. 아래 값과 규칙은 정지 시점 기록이라 지금 운영과 무관합니다.</p>
   <section id="chartBox" hidden>
-    <h2>평가 금액 추이 · 실전 vs 빗썸 연습 vs 공격형</h2>
+    <h2>평가 금액 추이 · 실전 vs 빗썸 연습 vs 공격형 (11/28까지)</h2>
     <div class="zoom" id="zoomCoin" role="group" aria-label="조회 단위"></div>
     <div class="chart hscroll" id="chart"></div>
     <div class="chartnote" id="chartNote"></div>
   </section>
 
   <details class="fold" id="coinMore">
-  <summary><h2>자세히 보기</h2></summary>
+  <summary><h2>실전 계좌 상세 (정지)</h2></summary>
   <div class="morebody">
   <div>
     <div class="progress" aria-hidden="true"><i id="bar"></i></div>
@@ -380,6 +397,7 @@ footer{font-size:.75rem;color:var(--muted)}
     <pre id="log">–</pre>
   </details>
   </div>
+  </details>
   </details>
 
   </div>
@@ -679,11 +697,78 @@ async function loadExec() {
   $("exOpen").textContent = op.length + "개";
   $("exOpenTxt").textContent = op.length ? op.map(q => q.market.replace("KRW-", "") + " " + won(q.krw)).join(" · ") : "신호 대기";
   $("exState").textContent = "· " + (x.updated || "");
+  $("smEx").textContent = won(eq) + " (" + (pc > 0 ? "+" : "") + pc.toFixed(1) + "%)"; $("smEx").className = "num " + c(pc);
+  $("smExTxt").textContent = "현물 계좌를 따라 업비트 시장가 주문을 계산하는 연습 기록(실제 주문 없음). " + cl.length + "번 청산 · 보유 " + op.length + "개.";
   const lg = (x.log || []).slice().reverse();
   if (lg.length) $("exLog").innerHTML = lg.map(l => { const m = /^\[([^\]]+)\] (.*)$/.exec(l) || [0, "", l];
     return '<li><time class="num">' + esc(m[1]) + '</time><span>' + esc(m[2]) + '</span></li>'; }).join("");
 }
 loadExec(); setInterval(loadExec, 60000);
+// 11-29: running accounts since the current lineup started (11/28 17:00), each as % change from that point
+async function loadCurve() {
+  let cv = null;
+  for (const u of ["https://raw.githubusercontent.com/raykim88/RayCoin/live-data/curve.json?t=" + Date.now(), "spot/curve.json?t=" + Date.now()]) {
+    try { const r = await fetch(u, {cache: "no-store"}); if (r.ok) { cv = await r.json(); break; } } catch (_) {}
+  }
+  if (!cv || !(cv.pts || []).length) return;
+  window.__curve = cv; drawCurve();
+}
+function drawCurve() {
+  const cv = window.__curve; if (!cv) return;
+  const pts = cv.pts.slice(); if (cv.now && cv.now[0] > pts[pts.length - 1][0]) pts.push(cv.now);
+  if (pts.length < 2) return;
+  $("curveBox").hidden = false;
+  const T = pts.map(p => Date.parse(p[0])), t0 = T[0], t1 = T[T.length - 1];
+  const b = [null, pts[0][1], pts[0][2], pts[0][3] || 70000];
+  const ser = [1, 2, 3].map(k => pts.map((p, i) => p[k] == null ? null : [T[i], (p[k] / b[k] - 1) * 100]).filter(Boolean));
+  const all = ser.flat().map(q => q[1]);
+  let lo = Math.min(-2, ...all), hi = Math.max(2, ...all); const padv = (hi - lo) * .08; lo -= padv; hi += padv;
+  const el = $("curve"), W = Math.max(300, Math.round(el.clientWidth || 600)), H = W < 480 ? 200 : 230, L = 44, R = 10, Tp = 14, B = 24;
+  const X = t => L + (t - t0) / Math.max(1, t1 - t0) * (W - L - R), Y = v => Tp + (hi - v) / (hi - lo) * (H - Tp - B);
+  const step = [1, 2, 5, 10, 20, 25, 50].find(s => (hi - lo) / s <= 6) || 100;
+  let g = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step)
+    g += `<line class="${v === 0 ? "base" : "grid"}" x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ax" x="${L - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end">${v > 0 ? "+" : ""}${v}%</text>`;
+  const kst = t => new Date(t + 9 * 3600e3);
+  let d = new Date(Date.UTC(kst(t0).getUTCFullYear(), kst(t0).getUTCMonth(), kst(t0).getUTCDate())).getTime() - 9 * 3600e3;
+  for (let h = d; h <= t1; h += 6 * 3600e3) { if (h <= t0) continue; const k = kst(h), mid = k.getUTCHours() === 0;
+    g += `<line class="${mid ? "day" : "grid"}" x1="${X(h).toFixed(1)}" x2="${X(h).toFixed(1)}" y1="${Tp}" y2="${H - B}" ${mid ? "" : 'stroke-dasharray="2 4"'}/>` +
+      `<text class="ax" x="${X(h).toFixed(1)}" y="${H - 6}" text-anchor="middle">${mid ? (k.getUTCMonth() + 1) + "/" + k.getUTCDate() : String(k.getUTCHours()).padStart(2, "0") + "시"}</text>`; }
+  const path = s => s.map((q, i) => (i ? "L" : "M") + X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join("");
+  const cls = ["sp", "ag", "ex"], col = ["var(--base)", "var(--ag)", "var(--warn)"];
+  const lines = ser.map((s, k) => s.length > 1 ? `<path class="line ${cls[k]}" d="${path(s)}"/><circle cx="${X(s[s.length - 1][0]).toFixed(1)}" cy="${Y(s[s.length - 1][1]).toFixed(1)}" r="3.5" fill="${col[k]}"/>` : "").join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="운영 중인 계좌 평가 금액 추이">${g}${lines}<line class="cur" id="cvCur" x1="0" x2="0" y1="${Tp}" y2="${H - B}" visibility="hidden"/><rect x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent" id="cvHit"/></svg><div class="tip" id="cvTip" hidden></div>`;
+  const now = pts[pts.length - 1], sg = v => (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+  const usd = v => "$" + Number(v).toFixed(2), won = v => Math.round(v).toLocaleString("ko-KR") + "원";
+  const lab = ["현물", "공격형", "실행기(연습)"], fmt = [usd, usd, won];
+  const lastOf = k => { for (let i = pts.length - 1; i >= 0; i--) if (pts[i][k] != null) return pts[i][k]; return null; };
+  $("curveNote").innerHTML = [1, 2, 3].map(k => { const v = lastOf(k); if (v == null) return "";
+    const own = k === 3 ? (v / 70000 - 1) * 100 : (v / 50 - 1) * 100;
+    return `<span class="lg" style="background:${col[k - 1]}"></span>${lab[k - 1]} ${fmt[k - 1](v)} · 11/28 17:00 이후 <span class="${cls2((v / b[k] - 1) * 100)}">${sg((v / b[k] - 1) * 100)}</span> · 처음 원금 대비 ${sg(own)}`; }).filter(Boolean).join("<br>") +
+    "<br>현물 계좌를 시작한 11/28 17:00을 0%로 맞춘 그래프입니다. 실행기는 11/28 밤부터 기록, 점은 10분 간격.";
+  $("cvState").textContent = "· " + now[0].slice(5, 16).replace("T", " ").replace("-", "/");
+  const hit = $("cvHit"), tip = $("cvTip"), cur = $("cvCur");
+  const show = e => { const r = hit.getBoundingClientRect(), x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+    const t = t0 + x / r.width * (t1 - t0); let i = 0; T.forEach((tt, j) => { if (Math.abs(tt - t) < Math.abs(T[i] - t)) i = j; });
+    const p = pts[i]; cur.setAttribute("x1", X(T[i])); cur.setAttribute("x2", X(T[i])); cur.setAttribute("visibility", "visible");
+    tip.innerHTML = "<b>" + esc(p[0].slice(5, 16).replace("T", " ").replace("-", "/")) + "</b>" + [1, 2, 3].map(k => p[k] == null ? "" :
+      `<br><span class="lg" style="background:${col[k - 1]}"></span>${lab[k - 1]} ${fmt[k - 1](p[k])} (${sg((p[k] / b[k] - 1) * 100)})`).join("");
+    tip.style.left = Math.min(Math.max(X(T[i]) / W * 100, 18), 82) + "%"; tip.style.top = "80px"; tip.hidden = false; };
+  hit.onmousemove = show; hit.ontouchstart = show; hit.ontouchmove = show;
+  hit.onmouseleave = () => { tip.hidden = true; cur.setAttribute("visibility", "hidden"); };
+}
+async function loadCoinRev() {
+  let rv = null;
+  try { const r = await fetch("reviews.json?t=" + Date.now(), {cache: "no-store"}); if (r.ok) rv = await r.json(); } catch (_) {}
+  if (!Array.isArray(rv) || !rv.length) return;
+  const one = v => `<details class="report review"><summary><h3>${esc(v.title)}<span class="num">${esc(v.time)}</span></h3></summary>` +
+    (v.verdict ? `<p><b>결론</b> ${esc(v.verdict)}</p>` : "") + ((v.findings || []).length ? `<ul>${v.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "") +
+    ((v.actions || []).length ? `<p><b>조치</b></p><ul>${v.actions.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + `</details>`;
+  $("coinRev").innerHTML = rv.slice(-5).reverse().map(one).join(""); $("coinRevBox").hidden = false;
+}
+loadCoinRev(); setInterval(loadCoinRev, 600000);
+const cls2 = v => v > 0.05 ? "up" : v < -0.05 ? "down" : "flat";
+loadCurve(); setInterval(loadCurve, 60000);
+window.addEventListener("resize", () => { clearTimeout(window.__cvR); window.__cvR = setTimeout(drawCurve, 150); });
 async function fetchStock() {
   // live copy pushed every minute with the coin status; the committed file is the fallback
   for (const u of [`https://raw.githubusercontent.com/raykim88/RayCoin/live-data/stock_status.json?t=${Date.now()}`,
@@ -817,8 +902,11 @@ async function loadStock() {
       <span style="color:var(--muted);font-size:.8rem">현재 $${Number(p.last).toFixed(2)} · 매수 ${esc(p.opened)} · 보유 ${p.sessions}거래일</span></div>`).join("");
     else $("kCards").innerHTML = `<div class="empty">보유 종목이 없습니다. ${k.pending ? "다음 장 시가에 " + esc(k.pending.market) + " 매수 예약됨." : "매수 신호를 기다리는 중입니다."}</div>`;
     if ((k.rules || []).length) $("kRules").innerHTML = k.rules.map(x => `<div><b>${esc(x.title)}</b>${esc(x.text)}</div>`).join("");
-    if ((k.reviews || []).length) $("kReviews").innerHTML = k.reviews.slice().reverse().map(v =>
-      `<details class="report review"><summary><h3>${esc(v.title)}<span class="num">${esc(v.time)}</span></h3></summary>${(v.findings || []).length ? `<ul>${v.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</details>`).join("");
+    if ((k.reviews || []).length) {   // 11-29: newest 8 open to read, older ones folded
+      const one = v => `<details class="report review"><summary><h3>${esc(v.title)}<span class="num">${esc(v.time)}</span></h3></summary>${(v.findings || []).length ? `<ul>${v.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</details>`;
+      const rv = k.reviews.slice().reverse(), head = rv.slice(0, 8), rest = rv.slice(8);
+      $("kReviews").innerHTML = head.map(one).join("") + (rest.length ? `<details class="fold"><summary><h2 style="font-size:.9rem;color:var(--muted)">이전 검토 ${rest.length}건</h2></summary>${rest.map(one).join("")}</details>` : "");
+    }
   } catch (_) {}
 }
 const cls = v => v > 0.005 ? "up" : v < -0.005 ? "down" : "flat";
