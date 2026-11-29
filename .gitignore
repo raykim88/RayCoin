@@ -35,3 +35,5 @@ live/state.json
 live/stdout.txt
 live/state_dry.json
 live/*.tmp
+curve.json
+curve.json.tmp
