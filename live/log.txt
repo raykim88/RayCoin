@@ -32,3 +32,4 @@
 [11-30 12:34:15] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
 [11-30 13:28:07] DRY SELL KRW-O → 15,153원 (-8.18%) · 손절 (가격 -8%, 10초 점검)
 [11-30 13:29:44] DRY BUY KRW-O 16,098원 @ 728.0000 · 수량 22.102142 · dry-b957bf14
+[11-30 14:32:57] DRY SELL KRW-GRVT → 14,434원 (-9.58%) · 손절 (가격 -8%, 10초 점검)
