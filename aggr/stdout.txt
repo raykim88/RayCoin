@@ -16257,3 +16257,11 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [16:33:23] R1113 t+30m | MON  +3.47% s+0.00 r50 | PIEVERSE +10.17% s+0.00 r50 | EUL -10.52% s+0.00 r50
 [16:33:23] === ROUND 1113 REPORT: value $141.565 / invested $50.00 (+183.13%), round PnL +4.419$ ===
 [16:33:23] === ROUND 1114 start ===
+[16:35:12] R1114 t+01m | MON  +7.44% s+0.00 r50 | PIEVERSE +11.51% s+0.00 r50 | EUL  -6.76% s+0.00 r50
+[16:35:23] R1114 t+02m | MON  +7.44% s+0.00 r50 | PIEVERSE  +9.28% s+0.00 r50 | EUL  -4.26% s+0.00 r50
+[16:36:23] R1114 t+03m | MON  +7.44% s+0.00 r50 | PIEVERSE +11.51% s+0.00 r50 | EUL  -7.39% s+0.00 r50
+[16:37:23] R1114 t+04m | MON  +7.44% s+0.00 r50 | PIEVERSE  +7.95% s+0.00 r50 | EUL  -9.27% s+0.00 r50
+[16:38:23] R1114 t+05m | MON  +7.44% s+0.00 r50 | PIEVERSE  +8.39% s+0.00 r50 | EUL -20.54% s+0.00 r50
+[16:40:14] R1114 t+06m | MON  +7.44% s+0.00 r50 | PIEVERSE  +7.50% s+0.00 r50 | EUL -27.11% s+0.00 r50
+[16:40:23] CLOSE SHORT 5x  KRW-EUL      @ 1,748.0000  ROE -47.46%  [손절 (가격 -6%)]
+[16:40:23] R1114 t+07m | MON  +7.44% s+0.00 r50 | PIEVERSE  -0.06% s+0.00 r50
