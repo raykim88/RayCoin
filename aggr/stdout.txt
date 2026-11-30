@@ -16743,3 +16743,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:34:57] pump: ENSO +11.4%
 [22:34:57] R1126 t+01m | PIEVERSE -10.39% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | O +10.05% s+0.00 r50 | ENSO  -0.50% s+0.00 r50
 [22:35:30] R1126 t+02m | PIEVERSE  -8.90% s+0.00 r50 | GRVT +10.96% s+0.00 r50 | O  +5.09% s+0.00 r50 | ENSO  -3.33% s+0.00 r50
+[22:36:29] R1126 t+03m | PIEVERSE  +0.98% s+0.00 r50 | GRVT +10.96% s+0.00 r50 | O  +5.71% s+0.00 r50 | ENSO  -4.28% s+0.00 r50
+[22:37:29] R1126 t+04m | PIEVERSE  +7.80% s+0.00 r50 | GRVT +14.78% s+0.00 r50 | O  +3.85% s+0.00 r50 | ENSO  -3.33% s+0.00 r50
+[22:38:29] R1126 t+05m | PIEVERSE  +8.89% s+0.00 r50 | GRVT +14.78% s+0.00 r50 | O  +6.95% s+0.00 r50 | ENSO  -5.22% s+0.00 r50
