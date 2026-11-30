@@ -16822,3 +16822,17 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:34:58] pump: QTUM +10.1%
 [23:34:58] R1128 t+01m | PIEVERSE -10.39% s+0.00 r50 | GRVT -11.96% s+0.00 r50 | VANA  -5.93% s+0.00 r50 | QTUM  -0.50% s+0.00 r50
 [23:35:30] R1128 t+02m | PIEVERSE -10.39% s+0.00 r50 | GRVT -11.96% s+0.00 r50 | VANA  -7.90% s+0.00 r50 | QTUM  -2.67% s+0.00 r50
+[23:36:30] R1128 t+03m | PIEVERSE  -6.43% s+0.00 r50 | GRVT -11.96% s+0.00 r50 | VANA +10.85% s+0.00 r50 | QTUM +10.91% s+0.00 r50
+[23:37:30] R1128 t+04m | PIEVERSE  -5.94% s+0.00 r50 | GRVT -15.78% s+0.00 r50 | VANA  -2.47% s+0.00 r50 | QTUM  +7.10% s+0.00 r50
+[23:38:30] R1128 t+05m | PIEVERSE  -5.44% s+0.00 r50 | GRVT -15.78% s+0.00 r50 | VANA  -1.98% s+0.00 r50 | QTUM  +9.82% s+0.00 r50
+[23:39:30] R1128 t+06m | PIEVERSE  -2.97% s+0.00 r50 | GRVT -19.59% s+0.00 r50 | VANA  +3.94% s+0.00 r50 | QTUM  +4.93% s+0.00 r50
+[23:40:30] R1128 t+07m | PIEVERSE  +6.12% s+0.00 r50 | GRVT -15.78% s+0.00 r50 | VANA  -0.99% s+0.00 r50 | QTUM  +7.65% s+0.00 r50
+[23:41:30] R1128 t+08m | PIEVERSE  +5.43% s+0.00 r50 | GRVT -15.78% s+0.00 r50 | VANA  +3.45% s+0.00 r50 | QTUM  +6.56% s+0.00 r50
+[23:42:30] R1128 t+09m | PIEVERSE  +8.20% s+0.00 r50 | GRVT -19.59% s+0.00 r50 | VANA  +4.43% s+0.00 r50 | QTUM  -4.84% s+0.00 r50
+[23:43:30] R1128 t+10m | PIEVERSE  +9.39% s+0.00 r50 | GRVT -19.59% s+0.00 r50 | VANA  -0.50% s+0.00 r50 | QTUM  -2.67% s+0.00 r50
+[23:44:30] R1128 t+11m | PIEVERSE  +7.51% s+0.00 r50 | GRVT -15.78% s+0.00 r50 | VANA  -2.47% s+0.00 r50 | QTUM  -4.30% s+0.00 r50
+[23:45:30] R1128 t+12m | PIEVERSE  +8.60% s+0.00 r50 | GRVT -27.23% s+0.00 r50 | VANA  -7.90% s+0.00 r50 | QTUM  -1.59% s+0.00 r50
+[23:46:30] R1128 t+13m | PIEVERSE +11.36% s+0.00 r50 | GRVT -23.41% s+0.00 r50 | VANA  -3.95% s+0.00 r50 | QTUM  -4.84% s+0.00 r50
+[23:47:30] R1128 t+14m | PIEVERSE +11.27% s+0.00 r50 | GRVT -27.23% s+0.00 r50 | VANA  -5.93% s+0.00 r50 | QTUM  +2.76% s+0.00 r50
+[23:48:30] R1128 t+15m | PIEVERSE +11.27% s+0.00 r50 | GRVT -27.23% s+0.00 r50 | VANA -24.18% s+0.00 r50 | QTUM  +6.02% s+0.00 r50
+[23:48:41] CLOSE SHORT 5x  KRW-VANA     @ 1,076.0000  ROE -31.09%  [손절 (가격 -6%, 10초 점검)]
