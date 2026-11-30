@@ -15743,3 +15743,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:30:04] pump: GEOD +9.2%
 [09:30:04] R1099 t+26m | GEOD  -0.50% s+0.00 r50
 [09:30:12] R1099 t+27m | GEOD +11.04% s+0.00 r50
+[09:31:12] R1099 t+28m | GEOD  +9.12% s+0.00 r50
+[09:32:12] R1099 t+29m | GEOD  +9.12% s+0.00 r50
+[09:33:12] R1099 t+30m | GEOD +14.89% s+0.00 r50
+[09:33:12] === ROUND 1099 REPORT: value $200.716 / invested $50.00 (+301.43%), round PnL +25.826$ ===
+[09:33:12] === ROUND 1100 start ===
