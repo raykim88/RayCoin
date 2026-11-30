@@ -16793,3 +16793,9 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:14:59] pump: VANA +37.7%, QTUM +19.0%
 [23:14:59] R1127 t+11m | PIEVERSE  -6.43% s+0.00 r50 | GRVT  -0.50% s+0.00 r50 | ENSO +23.10% s+0.00 r50 | VANA  -0.50% s+0.00 r50
 [23:15:30] R1127 t+12m | PIEVERSE  -6.43% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | ENSO +27.82% s+0.00 r50 | VANA  -8.75% s+0.00 r50
+[23:16:30] R1127 t+13m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | ENSO +27.82% s+0.00 r50 | VANA  -4.63% s+0.00 r50
+[23:17:30] R1127 t+14m | PIEVERSE  -7.92% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | ENSO +28.76% s+0.00 r50 | VANA  +6.84% s+0.00 r50
+[23:18:30] R1127 t+15m | PIEVERSE  -7.42% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | ENSO +26.87% s+0.00 r50 | VANA  +8.67% s+0.00 r50
+[23:19:30] R1127 t+16m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  +7.14% s+0.00 r50 | ENSO +29.70% s+0.00 r50 | VANA +32.51% s+0.00 r50
+[23:20:30] CLOSE SHORT 5x  KRW-VANA     @ 981.0000  ROE +49.94%  [익절 (가격 +8%)]
+[23:20:30] R1127 t+17m | PIEVERSE  -9.40% s+0.00 r50 | GRVT  +7.14% s+0.00 r50 | ENSO +38.20% s+0.00 r50
