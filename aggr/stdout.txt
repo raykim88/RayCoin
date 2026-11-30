@@ -16713,3 +16713,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:14:57] pump: PIEVERSE +8.6%
 [22:14:57] R1125 t+11m | O +14.83% s+0.00 r50 | VANA  -2.59% s+0.00 r50 | PIEVERSE  -0.50% s+0.00 r50
 [22:15:07] CLOSE SHORT 5x  KRW-O        @ 762.0000  ROE +12.92%  [추적 청산 (최고 +4.9%에서 2%p 반납, 10초 점검)]
+[22:15:29] R1125 t+12m | VANA  +0.02% s+0.00 r50 | PIEVERSE  -7.42% s+0.00 r50
