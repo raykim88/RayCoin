@@ -16818,3 +16818,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:33:30] R1127 t+30m | PIEVERSE  -8.90% s+0.00 r50 | GRVT  -8.14% s+0.00 r50 | VANA  -3.46% s+0.00 r50
 [23:33:30] === ROUND 1127 REPORT: value $142.610 / invested $50.00 (+185.22%), round PnL -5.443$ ===
 [23:33:30] === ROUND 1128 start ===
+[23:34:58] OPEN SHORT 5x  KRW-QTUM     @ 921.0000  margin $35.01  liq 1,100.5950  (2시간 +10.1% 급등 → 되돌림 숏 · 확신 1점(30분 -8.4%, 거래대금 1110.5배, 24시간 +11.8%), score 10.08)
+[23:34:58] pump: QTUM +10.1%
+[23:34:58] R1128 t+01m | PIEVERSE -10.39% s+0.00 r50 | GRVT -11.96% s+0.00 r50 | VANA  -5.93% s+0.00 r50 | QTUM  -0.50% s+0.00 r50
