@@ -47,3 +47,4 @@
 [12-01 05:22:15] DRY SELL KRW-VANA → 17,775원 (+8.12%) · 추적 청산 (최고 +12.9%에서 4%p 반납)
 [12-01 05:28:45] DRY BUY KRW-BEAM 16,772원 @ 4.4300 · 수량 3784.020749 · dry-a1c22457
 [12-01 06:33:36] DRY SELL KRW-CASHCAT → 17,169원 (+4.35%) · 추적 청산 (최고 +8.1%에서 4%p 반납, 10초 점검)
+[12-01 06:55:16] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
