@@ -30,3 +30,4 @@
 [11-30 10:18:36] DRY BUY KRW-WLFI 16,454원 @ 18.3000 · 수량 898.670596 · dry-0fbfbbef
 [11-30 10:43:38] DRY BUY KRW-O 16,503원 @ 791.0000 · 수량 20.853568 · dry-4cd8d5e2
 [11-30 12:34:15] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
+[11-30 13:28:07] DRY SELL KRW-O → 15,153원 (-8.18%) · 손절 (가격 -8%, 10초 점검)
