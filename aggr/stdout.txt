@@ -16042,3 +16042,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [13:27:18] R1107 t+24m | CASHCAT  +2.21% s+0.00 r50 | MON  +3.47% s+0.00 r50
 [13:28:18] R1107 t+25m | CASHCAT  +4.24% s+0.00 r50 | MON  +3.47% s+0.00 r50
 [13:29:27] pump skip EUL +19.0%: 30분 +10.5% 아직 가속 중 (기준 10%)
+[13:30:09] R1107 t+26m | CASHCAT  +4.92% s+0.00 r50 | MON  +7.44% s+0.00 r50
+[13:30:18] R1107 t+27m | CASHCAT  +2.21% s+0.00 r50 | MON  +7.44% s+0.00 r50
+[13:31:18] R1107 t+28m | CASHCAT  +3.56% s+0.00 r50 | MON  +7.44% s+0.00 r50
+[13:32:18] R1107 t+29m | CASHCAT  +4.24% s+0.00 r50 | MON  +7.44% s+0.00 r50
+[13:33:18] R1107 t+30m | CASHCAT  +2.21% s+0.00 r50 | MON  +7.44% s+0.00 r50
+[13:33:18] === ROUND 1107 REPORT: value $184.018 / invested $50.00 (+268.04%), round PnL +3.660$ ===
+[13:33:18] === ROUND 1108 start ===
