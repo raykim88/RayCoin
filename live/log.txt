@@ -34,3 +34,4 @@
 [11-30 13:29:44] DRY BUY KRW-O 16,098원 @ 728.0000 · 수량 22.102142 · dry-b957bf14
 [11-30 14:32:57] DRY SELL KRW-GRVT → 14,434원 (-9.58%) · 손절 (가격 -8%, 10초 점검)
 [11-30 19:48:54] WARN ConnectionResetError(104, 'Connection reset by peer')
+[11-30 20:06:13] DRY BUY KRW-OPG 15,778원 @ 193.0000 · 수량 81.710876 · dry-11ed68d5
