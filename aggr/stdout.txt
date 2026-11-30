@@ -16267,3 +16267,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [16:40:23] R1114 t+07m | MON  +7.44% s+0.00 r50 | PIEVERSE  -0.06% s+0.00 r50
 [16:41:23] R1114 t+08m | MON  +7.44% s+0.00 r50 | PIEVERSE  +0.83% s+0.00 r50
 [16:42:23] R1114 t+09m | MON  +7.44% s+0.00 r50 | PIEVERSE  -2.28% s+0.00 r50
+[16:43:23] R1114 t+10m | MON  +7.44% s+0.00 r50 | PIEVERSE -11.62% s+0.00 r50
+[16:45:14] OPEN SHORT 5x  KRW-EUL      @ 1,713.0000  margin $30.70  liq 2,047.0350  (2시간 +26.6% 급등 → 되돌림 숏 · 확신 2점(30분 +5.0%, 거래대금 6.5배, 24시간 +89.7%), score 26.55)
+[16:45:14] pump: EUL +26.6%
+[16:45:14] R1114 t+11m | MON  +7.44% s+0.00 r50 | PIEVERSE -10.73% s+0.00 r50 | EUL  -0.50% s+0.00 r50
+[16:45:23] R1114 t+12m | MON  +7.44% s+0.00 r50 | PIEVERSE  -8.50% s+0.00 r50 | EUL  -3.71% s+0.00 r50
