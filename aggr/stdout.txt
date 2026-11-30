@@ -16850,3 +16850,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:59:57] pump: VANA +12.2%
 [23:59:57] R1128 t+26m | PIEVERSE +14.53% s+0.00 r50 | GRVT -23.41% s+0.00 r50 | QTUM  +0.59% s+0.00 r50 | VANA  -0.50% s+0.00 r50
 [00:00:30] R1128 t+27m | PIEVERSE +12.06% s+0.00 r50 | GRVT -23.41% s+0.00 r50 | QTUM  -1.59% s+0.00 r50 | VANA  +5.72% s+0.00 r50
+[00:01:30] R1128 t+28m | PIEVERSE  +9.98% s+0.00 r50 | GRVT -23.41% s+0.00 r50 | QTUM -15.16% s+0.00 r50 | VANA +15.94% s+0.00 r50
+[00:02:30] R1128 t+29m | PIEVERSE  +9.19% s+0.00 r50 | GRVT -27.23% s+0.00 r50 | QTUM -29.29% s+0.00 r50 | VANA +23.05% s+0.00 r50
+[00:03:30] CLOSE SHORT 5x  KRW-QTUM     @ 983.0000  ROE -34.18%  [손절 (가격 -6%)]
+[00:03:30] R1128 t+30m | PIEVERSE  +7.80% s+0.00 r50 | GRVT -27.23% s+0.00 r50 | VANA +30.16% s+0.00 r50
+[00:03:30] === ROUND 1128 REPORT: value $130.482 / invested $50.00 (+160.96%), round PnL -12.128$ ===
+[00:03:30] === TUNE after round 1128: {'tp': [15.0, 30.0], 'trail': [3.75, 7.5], 'steep': [0.4, 0.6]} · 지난 1시간 8개 코인의 1분 경로로 시험해 보니 익절 +30% / 손절 -10%가 평균 +5.53%로 기존 기준(+2.00%)보다 좋음.
+[00:03:30] === ROUND 1129 start ===
