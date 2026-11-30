@@ -15927,3 +15927,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [11:55:07] pump: CASHCAT +11.3%
 [11:55:07] R1104 t+21m | GEOD +14.66% s+0.00 r50 | EUL +18.61% s+0.00 r50 | CASHCAT  -0.50% s+0.00 r50
 [11:55:16] R1104 t+22m | GEOD +14.66% s+0.00 r50 | EUL +14.36% s+0.00 r50 | CASHCAT  +4.09% s+0.00 r50
+[11:56:16] R1104 t+23m | GEOD +14.66% s+0.00 r50 | EUL +11.81% s+0.00 r50 | CASHCAT  +9.99% s+0.00 r50
+[11:57:16] R1104 t+24m | GEOD +16.55% s+0.00 r50 | EUL +13.09% s+0.00 r50 | CASHCAT +17.20% s+0.00 r50
+[11:58:16] R1104 t+25m | GEOD +16.55% s+0.00 r50 | EUL +13.51% s+0.00 r50 | CASHCAT +21.79% s+0.00 r50
+[12:00:06] R1104 t+26m | GEOD +14.66% s+0.00 r50 | EUL +19.46% s+0.00 r50 | CASHCAT +19.82% s+0.00 r50
+[12:00:16] R1104 t+27m | GEOD +10.87% s+0.00 r50 | EUL +22.01% s+0.00 r50 | CASHCAT +17.20% s+0.00 r50
+[12:01:16] R1104 t+28m | GEOD +10.87% s+0.00 r50 | EUL +28.38% s+0.00 r50 | CASHCAT +13.27% s+0.00 r50
+[12:01:48] CLOSE SHORT 5x  KRW-CASHCAT  @ 74.5000  ROE +11.30%  [추적 청산 (최고 +4.5%에서 2%p 반납, 10초 점검)]
