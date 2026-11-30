@@ -16906,3 +16906,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:39:58] pump: BEAM +16.0%
 [00:39:58] R1130 t+06m | PIEVERSE  +3.95% s+0.00 r50 | QTUM +24.88% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -0.50% s+0.00 r50
 [00:40:31] R1130 t+07m | PIEVERSE  +0.98% s+0.00 r50 | QTUM +23.30% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -2.51% s+0.00 r50
+[00:41:31] R1130 t+08m | PIEVERSE  +1.48% s+0.00 r50 | QTUM +23.30% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -0.50% s+0.00 r50
+[00:42:31] R1130 t+09m | PIEVERSE  -0.01% s+0.00 r50 | QTUM +25.94% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -0.50% s+0.00 r50
+[00:43:31] R1130 t+10m | PIEVERSE  +1.48% s+0.00 r50 | QTUM +20.65% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -0.50% s+0.00 r50
+[00:44:02] CLOSE SHORT 5x  KRW-GRVT     @ 134.0000  ROE +17.49%  [추적 청산 (최고 +5.8%에서 2%p 반납, 10초 점검)]
