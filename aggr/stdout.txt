@@ -15974,3 +15974,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [12:33:17] R1105 t+30m | GEOD +16.55% s+0.00 r50 | CASHCAT  -3.88% s+0.00 r50
 [12:33:17] === ROUND 1105 REPORT: value $178.699 / invested $50.00 (+257.40%), round PnL -2.537$ ===
 [12:33:17] === ROUND 1106 start ===
+[12:33:28] CLOSE SHORT 5x  KRW-GEOD     @ 256.0000  ROE +14.66%  [추적 청산 (최고 +5.3%에서 2%p 반납, 10초 점검)]
