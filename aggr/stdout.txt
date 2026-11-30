@@ -16735,3 +16735,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:30:29] R1125 t+27m | PIEVERSE -10.88% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | O  +7.57% s+0.00 r50
 [22:31:29] R1125 t+28m | PIEVERSE  -8.90% s+0.00 r50 | GRVT  -0.50% s+0.00 r50 | O +10.67% s+0.00 r50
 [22:32:29] R1125 t+29m | PIEVERSE  -9.89% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | O  +6.33% s+0.00 r50
+[22:33:29] R1125 t+30m | PIEVERSE  -6.43% s+0.00 r50 | GRVT  +3.32% s+0.00 r50 | O  +3.22% s+0.00 r50
+[22:33:29] === ROUND 1125 REPORT: value $122.146 / invested $50.00 (+144.29%), round PnL -23.165$ ===
+[22:33:29] === ROUND 1126 start ===
