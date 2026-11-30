@@ -16053,3 +16053,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [13:35:12] pump: EUL +13.6%
 [13:35:12] R1108 t+01m | CASHCAT  +0.85% s+0.00 r50 | MON  -0.50% s+0.00 r50 | EUL  -0.50% s+0.00 r50
 [13:35:19] R1108 t+02m | CASHCAT -20.81% s+0.00 r50 | MON  -0.50% s+0.00 r50 | EUL  +2.82% s+0.00 r50
+[13:36:02] CLOSE SHORT 5x  KRW-CASHCAT  @ 78.4000  ROE -30.96%  [손절 (가격 -6%, 10초 점검)]
+[13:36:19] R1108 t+03m | MON  -0.50% s+0.00 r50 | EUL  +2.08% s+0.00 r50
