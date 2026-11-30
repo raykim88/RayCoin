@@ -16806,3 +16806,12 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:24:58] OPEN SHORT 5x  KRW-VANA     @ 1,014.0000  margin $36.17  liq 1,211.7300  (2시간 +28.6% 급등 → 되돌림 숏 · 확신 1점(30분 -3.7%, 거래대금 828.7배, 24시간 +39.0%), score 28.64)
 [23:24:58] pump: VANA +28.6%, QTUM +10.6%
 [23:24:58] R1127 t+21m | PIEVERSE -11.38% s+0.00 r50 | GRVT  -0.50% s+0.00 r50 | ENSO +37.26% s+0.00 r50 | VANA  -0.50% s+0.00 r50
+[23:25:30] R1127 t+22m | PIEVERSE  -6.43% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | ENSO +36.31% s+0.00 r50 | VANA  +5.91% s+0.00 r50
+[23:26:30] CLOSE SHORT 5x  KRW-ENSO     @ 487.0000  ROE +40.09%  [익절 (가격 +8%)]
+[23:26:30] R1127 t+23m | PIEVERSE  -7.92% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  -5.43% s+0.00 r50
+[23:27:30] R1127 t+24m | PIEVERSE  -8.41% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  -1.49% s+0.00 r50
+[23:28:30] R1127 t+25m | PIEVERSE  -8.90% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  -5.93% s+0.00 r50
+[23:29:56] R1127 t+26m | PIEVERSE -10.39% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA -12.83% s+0.00 r50
+[23:30:30] R1127 t+27m | PIEVERSE  -9.89% s+0.00 r50 | GRVT  -0.50% s+0.00 r50 | VANA  -6.42% s+0.00 r50
+[23:31:30] R1127 t+28m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  -4.45% s+0.00 r50
+[23:32:30] R1127 t+29m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  +2.46% s+0.00 r50
