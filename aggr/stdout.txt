@@ -16815,3 +16815,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:30:30] R1127 t+27m | PIEVERSE  -9.89% s+0.00 r50 | GRVT  -0.50% s+0.00 r50 | VANA  -6.42% s+0.00 r50
 [23:31:30] R1127 t+28m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  -4.45% s+0.00 r50
 [23:32:30] R1127 t+29m | PIEVERSE  -6.93% s+0.00 r50 | GRVT  -4.32% s+0.00 r50 | VANA  +2.46% s+0.00 r50
+[23:33:30] R1127 t+30m | PIEVERSE  -8.90% s+0.00 r50 | GRVT  -8.14% s+0.00 r50 | VANA  -3.46% s+0.00 r50
+[23:33:30] === ROUND 1127 REPORT: value $142.610 / invested $50.00 (+185.22%), round PnL -5.443$ ===
+[23:33:30] === ROUND 1128 start ===
