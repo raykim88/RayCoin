@@ -16905,3 +16905,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:39:58] OPEN SHORT 5x  KRW-BEAM     @ 4.9700  margin $38.53  liq 5.9391  (2시간 +16.0% 급등 → 되돌림 숏 · 확신 2점(30분 +9.8%, 거래대금 699.2배, 24시간 +19.6%), score 15.96)
 [00:39:58] pump: BEAM +16.0%
 [00:39:58] R1130 t+06m | PIEVERSE  +3.95% s+0.00 r50 | QTUM +24.88% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -0.50% s+0.00 r50
+[00:40:31] R1130 t+07m | PIEVERSE  +0.98% s+0.00 r50 | QTUM +23.30% s+0.00 r50 | GRVT +21.09% s+0.00 r50 | BEAM  -2.51% s+0.00 r50
