@@ -16247,3 +16247,13 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [16:25:14] pump: EUL +19.2%
 [16:25:14] R1113 t+21m | MON  +7.44% s+0.00 r50 | PIEVERSE  +1.72% s+0.00 r50 | EUL  -0.50% s+0.00 r50
 [16:25:23] R1113 t+22m | MON  +7.44% s+0.00 r50 | PIEVERSE  +0.39% s+0.00 r50 | EUL  +2.63% s+0.00 r50
+[16:26:23] R1113 t+23m | MON  +7.44% s+0.00 r50 | PIEVERSE  +6.17% s+0.00 r50 | EUL  +1.69% s+0.00 r50
+[16:27:23] R1113 t+24m | MON  +7.44% s+0.00 r50 | PIEVERSE  +3.50% s+0.00 r50 | EUL  -1.44% s+0.00 r50
+[16:28:23] R1113 t+25m | MON  +7.44% s+0.00 r50 | PIEVERSE  +6.17% s+0.00 r50 | EUL  -2.69% s+0.00 r50
+[16:30:12] R1113 t+26m | MON  +7.44% s+0.00 r50 | PIEVERSE  +4.39% s+0.00 r50 | EUL  -4.57% s+0.00 r50
+[16:30:23] R1113 t+27m | MON  +3.47% s+0.00 r50 | PIEVERSE  +7.06% s+0.00 r50 | EUL  +1.69% s+0.00 r50
+[16:31:23] R1113 t+28m | MON  +3.47% s+0.00 r50 | PIEVERSE +14.17% s+0.00 r50 | EUL  -1.75% s+0.00 r50
+[16:32:23] R1113 t+29m | MON  +3.47% s+0.00 r50 | PIEVERSE +10.62% s+0.00 r50 | EUL -13.65% s+0.00 r50
+[16:33:23] R1113 t+30m | MON  +3.47% s+0.00 r50 | PIEVERSE +10.17% s+0.00 r50 | EUL -10.52% s+0.00 r50
+[16:33:23] === ROUND 1113 REPORT: value $141.565 / invested $50.00 (+183.13%), round PnL +4.419$ ===
+[16:33:23] === ROUND 1114 start ===
