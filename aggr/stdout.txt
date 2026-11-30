@@ -16977,3 +16977,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [01:35:32] R1132 t+02m | CASHCAT +17.27% s+0.00 r50 | EUL +24.37% s+0.00 r50
 [01:36:32] R1132 t+03m | CASHCAT +13.98% s+0.00 r50 | EUL +27.20% s+0.00 r50
 [01:36:53] CLOSE SHORT 5x  KRW-CASHCAT  @ 74.3000  ROE +10.69%  [추적 청산 (최고 +4.5%에서 2%p 반납, 10초 점검)]
+[01:37:32] R1132 t+04m | EUL +27.48% s+0.00 r50
+[01:38:32] R1132 t+05m | EUL +27.48% s+0.00 r50
+[01:40:00] R1132 t+06m | EUL +31.15% s+0.00 r50
+[01:40:31] CLOSE SHORT 5x  KRW-EUL      @ 1,703.0000  ROE +18.44%  [추적 청산 (최고 +6.3%에서 2%p 반납, 10초 점검)]
+[01:40:32] R1132 t+07m | 
