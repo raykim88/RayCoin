@@ -17557,3 +17557,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:57:36] R1148 t+24m | QTUM  -1.00% s+0.00 r50 | GAS -17.27% s+0.00 r50
 [09:58:35] R1148 t+25m | QTUM  +0.51% s+0.00 r50 | GAS -28.21% s+0.00 r50
 [09:59:27] CLOSE SHORT 5x  KRW-GAS      @ 1,463.0000  ROE -33.68%  [손절 (가격 -6%, 10초 점검)]
+[09:59:45] pump skip SANC +45.9%: 30분 +25.3% 아직 가속 중 (기준 10%)
