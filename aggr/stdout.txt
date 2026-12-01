@@ -18085,3 +18085,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [17:01:29] pump: EUL +17.7%
 [17:01:29] R1162 t+26m | TRUMP +19.66% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | VANA -15.31% s+0.00 r50 | EUL  -0.50% s+0.00 r50
 [17:02:02] R1162 t+27m | TRUMP +20.57% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | VANA -15.31% s+0.00 r50 | EUL  -0.77% s+0.00 r50
+[17:03:02] R1162 t+28m | TRUMP +19.66% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | VANA -14.76% s+0.00 r50 | EUL  -7.74% s+0.00 r50
+[17:04:02] CLOSE SHORT 5x  KRW-VANA     @ 969.0000  ROE -31.77%  [손절 (가격 -6%)]
+[17:04:02] R1162 t+29m | TRUMP +21.03% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | EUL -20.35% s+0.00 r50
