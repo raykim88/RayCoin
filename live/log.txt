@@ -57,3 +57,4 @@
 [12-01 15:00:58] DRY SELL KRW-RE → 15,668원 (-4.11%) · 보유 12시간 만료
 [12-01 17:38:26] DRY SELL KRW-BEAM → 16,717원 (-0.33%) · 보유 12시간 만료
 [12-01 20:22:01] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
+[12-01 21:01:47] DRY BUY KRW-SANC 17,277원 @ 85.7000 · 수량 201.493235 · dry-df7e1e54
