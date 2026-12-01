@@ -17521,3 +17521,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:35:05] pump: ATOM +43.6%, SANC +18.3%
 [09:35:05] R1148 t+01m | ATOM  -0.50% s+0.00 r50 | SANC  -0.50% s+0.00 r50
 [09:35:35] R1148 t+02m | ATOM  -2.29% s+0.00 r50 | SANC  -6.85% s+0.00 r50
+[09:36:35] R1148 t+03m | ATOM  -9.00% s+0.00 r50 | SANC -13.91% s+0.00 r50
+[09:36:56] CLOSE SHORT 5x  KRW-SANC     @ 76.1000  ROE -37.19%  [손절 (가격 -6%, 10초 점검)]
