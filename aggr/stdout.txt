@@ -18269,3 +18269,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [19:29:04] R1167 t+24m | BERA +35.52% s+0.00 r50
 [19:30:04] R1167 t+25m | BERA +31.52% s+0.00 r50
 [19:30:35] CLOSE SHORT 5x  KRW-BERA     @ 119.0000  ROE +23.51%  [추적 청산 (최고 +7.2%에서 2%p 반납, 10초 점검)]
+[19:31:31] OPEN SHORT 5x  KRW-NIL      @ 66.2000  margin $49.65  liq 79.1090  (1시간 +8.3% 급등 → 되돌림 숏 · 확신 2점(30분 +6.9%, 거래대금 11.0배, 24시간 +17.2%), score 8.35)
+[19:31:31] pump: NIL +8.3%
+[19:31:31] R1167 t+26m | NIL  -0.50% s+0.00 r50
