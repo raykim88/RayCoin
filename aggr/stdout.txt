@@ -18197,3 +18197,11 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [18:31:30] R1165 t+26m | BERA  -9.28% s+0.00 r50
 [18:32:03] R1165 t+27m | BERA  -9.28% s+0.00 r50
 [18:33:03] R1165 t+28m | BERA  -9.28% s+0.00 r50
+[18:34:03] R1165 t+29m | BERA -18.05% s+0.00 r50
+[18:35:03] R1165 t+30m | BERA -13.66% s+0.00 r50
+[18:35:03] === ROUND 1165 REPORT: value $182.576 / invested $50.00 (+265.15%), round PnL +4.561$ ===
+[18:35:03] === ROUND 1166 start ===
+[18:36:30] R1166 t+01m | BERA -18.05% s+0.00 r50
+[18:37:03] R1166 t+02m | BERA -18.05% s+0.00 r50
+[18:37:45] CLOSE SHORT 5x  KRW-BERA     @ 121.0000  ROE -31.22%  [손절 (가격 -6%, 10초 점검)]
+[18:38:03] R1166 t+03m | 
