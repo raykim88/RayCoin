@@ -18376,3 +18376,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [21:00:05] R1170 t+25m | 
 [21:01:08] pump skip VANA +40.9%: 30분 +36.8% 아직 가속 중 (기준 10%)
 [21:01:33] R1170 t+26m | 
+[21:02:05] R1170 t+27m | 
