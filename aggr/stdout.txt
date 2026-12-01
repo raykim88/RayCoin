@@ -18721,3 +18721,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [01:46:36] pump: TRUMP +24.1%
 [01:46:36] R1180 t+11m | WLFI  +4.11% s+0.00 r50 | TRUMP  -0.50% s+0.00 r50
 [01:47:08] R1180 t+12m | WLFI  +1.80% s+0.00 r50 | TRUMP  -5.42% s+0.00 r50
+[01:48:08] R1180 t+13m | WLFI  -2.81% s+0.00 r50 | TRUMP  +2.31% s+0.00 r50
+[01:49:08] R1180 t+14m | WLFI +11.03% s+0.00 r50 | TRUMP +23.04% s+0.00 r50
+[01:50:07] CLOSE SHORT 5x  KRW-TRUMP    @ 1,287.0000  ROE +47.63%  [익절 (가격 +8%)]
+[01:50:07] R1180 t+15m | WLFI +27.16% s+0.00 r50
