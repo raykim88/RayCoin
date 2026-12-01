@@ -17923,3 +17923,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [14:51:28] pump: BERA +10.6%
 [14:51:28] R1158 t+16m | B3 +31.62% s+0.00 r50 | WLFI +36.83% s+0.00 r50 | TRUMP +19.66% s+0.00 r50 | BERA  -0.50% s+0.00 r50
 [14:52:00] R1158 t+17m | B3 +30.82% s+0.00 r50 | WLFI +39.32% s+0.00 r50 | TRUMP +17.37% s+0.00 r50 | BERA -22.44% s+0.00 r50
+[14:53:00] CLOSE SHORT 5x  KRW-WLFI     @ 18.3000  ROE +44.30%  [익절 (가격 +8%)]
+[14:53:00] R1158 t+18m | B3 +30.82% s+0.00 r50 | TRUMP +17.37% s+0.00 r50 | BERA -18.05% s+0.00 r50
