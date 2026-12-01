@@ -18671,3 +18671,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [01:05:07] === ROUND 1178 REPORT: value $249.992 / invested $50.00 (+399.98%), round PnL -23.370$ ===
 [01:05:07] === TUNE after round 1178: {'tp': [15.0, 8.0], 'sl': [-10.0, -8.0], 'hard': [-20.0, -16.0], 'trail': [3.75, 2.0], 'steep': [0.4, 0.3]} · 지난 1시간 3개 코인의 1분 경로로 시험해 보니 익절 +8% / 손절 -8%가 평균 -3.17%로 기존 기준(-9.28%)보다 좋음.
 [01:05:07] === ROUND 1179 start ===
+[01:06:38] R1179 t+01m | WLFI -19.65% s+0.00 r50 | TRUMP  -4.10% s+0.00 r50
+[01:07:07] R1179 t+02m | WLFI -29.22% s+0.00 r50 | TRUMP  -3.38% s+0.00 r50
+[01:07:38] CLOSE SHORT 5x  KRW-WLFI     @ 22.2000  ROE -31.62%  [손절 (가격 -6%, 10초 점검)]
