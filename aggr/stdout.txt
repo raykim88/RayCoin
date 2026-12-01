@@ -17591,3 +17591,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [10:20:04] pump: GAS +12.0%
 [10:20:04] R1149 t+16m | QTUM  +2.53% s+0.00 r50 | ATOM  +3.42% s+0.00 r50 | B3  +5.92% s+0.00 r50 | GAS  -0.50% s+0.00 r50
 [10:20:36] R1149 t+17m | QTUM  -0.50% s+0.00 r50 | ATOM  +3.17% s+0.00 r50 | B3  +1.11% s+0.00 r50 | GAS  +0.91% s+0.00 r50
+[10:21:36] CLOSE SHORT 5x  KRW-ATOM     @ 1,872.0000  ROE +41.37%  [익절 (가격 +8%)]
+[10:21:36] R1149 t+18m | QTUM  -1.00% s+0.00 r50 | B3  +3.52% s+0.00 r50 | GAS  -1.21% s+0.00 r50
