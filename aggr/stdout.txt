@@ -18008,3 +18008,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:59:01] R1160 t+24m | B3 +32.42% s+0.00 r50 | TRUMP +18.74% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | EUL  -5.54% s+0.00 r50
 [16:00:01] R1160 t+25m | B3 +33.23% s+0.00 r50 | TRUMP +17.37% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | EUL  -6.38% s+0.00 r50
 [16:01:01] CLOSE SHORT 5x  KRW-B3       @ 0.5810  ROE +33.22%  [보유 6시간 만료]
+[16:01:27] R1160 t+26m | TRUMP +19.20% s+0.00 r50 | BERA  +8.28% s+0.00 r50 | EUL  -3.86% s+0.00 r50
