@@ -18626,3 +18626,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:33:07] R1177 t+28m | TRUMP -26.27% s+0.00 r50
 [00:34:07] R1177 t+29m | TRUMP -29.95% s+0.00 r50
 [00:34:38] CLOSE SHORT 5x  KRW-TRUMP    @ 1,306.0000  ROE -34.45%  [손절 (가격 -6%, 10초 점검)]
+[00:35:06] R1177 t+30m | 
+[00:35:06] === ROUND 1177 REPORT: value $273.363 / invested $50.00 (+446.73%), round PnL -25.762$ ===
+[00:35:06] === ROUND 1178 start ===
+[00:36:12] pump skip TRUMP +15.4%: 30분 +10.2% 아직 가속 중 (기준 10%)
+[00:36:35] R1178 t+01m | 
+[00:37:06] R1178 t+02m | 
+[00:38:06] R1178 t+03m | 
