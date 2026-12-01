@@ -56,3 +56,4 @@
 [12-01 14:15:37] DRY SELL KRW-VANA → 17,570원 (+7.03%) · 추적 청산 (최고 +12.6%에서 4%p 반납, 10초 점검)
 [12-01 15:00:58] DRY SELL KRW-RE → 15,668원 (-4.11%) · 보유 12시간 만료
 [12-01 17:38:26] DRY SELL KRW-BEAM → 16,717원 (-0.33%) · 보유 12시간 만료
+[12-01 20:22:01] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
