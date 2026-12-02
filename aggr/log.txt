@@ -14878,3 +14878,7 @@
 [07:45:29] R1240 t+09m | PIEVERSE  -3.85% s+0.00 r50 | NEAR +23.60% s+0.00 r50 | MEME2 -27.59% s+0.00 r50 | RITUAL  -1.93% s+0.00 r50
 [07:46:00] CLOSE SHORT 5x  KRW-MEME2    @ 0.8450  ROE -32.63%  [손절 (가격 -6%, 10초 점검)]
 [07:46:29] R1240 t+10m | PIEVERSE  -3.85% s+0.00 r50 | NEAR +23.71% s+0.00 r50 | RITUAL  +0.93% s+0.00 r50
+[07:47:32] pump conviction KRW-MEME2: list index out of range
+[07:47:56] OPEN SHORT 5x  KRW-MEME2    @ 0.8400  margin $89.19  liq 1.0038  (2시간 +15.9% 급등 → 되돌림 숏, score 15.86)
+[07:47:56] pump: MEME2 +15.9%
+[07:47:56] R1240 t+11m | PIEVERSE  -3.72% s+0.00 r50 | NEAR +24.04% s+0.00 r50 | RITUAL  +3.80% s+0.00 r50 | MEME2  -0.50% s+0.00 r50
