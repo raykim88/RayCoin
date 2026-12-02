@@ -14239,3 +14239,7 @@
 [22:58:22] R1222 t+22m | ANIME +14.09% s+0.00 r50 | POD +23.44% s+0.00 r50 | RITUAL  -7.67% s+0.00 r50
 [22:59:22] R1222 t+23m | ANIME +14.09% s+0.00 r50 | POD +14.89% s+0.00 r50 | RITUAL +13.83% s+0.00 r50
 [22:59:32] CLOSE SHORT 5x  KRW-POD      @ 571.0000  ROE +11.47%  [추적 청산 (최고 +4.8%에서 2%p 반납, 10초 점검)]
+[23:00:22] R1222 t+24m | ANIME +15.54% s+0.00 r50 | RITUAL +15.27% s+0.00 r50
+[23:01:22] R1222 t+25m | ANIME +18.46% s+0.00 r50 | RITUAL +28.17% s+0.00 r50
+[23:01:53] CLOSE SHORT 5x  KRW-RITUAL   @ 338.0000  ROE +15.27%  [추적 청산 (최고 +5.7%에서 2%p 반납, 10초 점검)]
+[23:02:25] pump conviction KRW-RITUAL: list index out of range
