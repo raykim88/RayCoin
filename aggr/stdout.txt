@@ -20244,3 +20244,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:57:49] OPEN SHORT 5x  KRW-RITUAL   @ 349.0000  margin $90.39  liq 417.0550  (2시간 +25.4% 급등 → 되돌림 숏, score 25.36)
 [22:57:49] pump: RITUAL +25.4%
 [22:57:49] R1222 t+21m | ANIME +15.54% s+0.00 r50 | POD +20.88% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[22:58:22] R1222 t+22m | ANIME +14.09% s+0.00 r50 | POD +23.44% s+0.00 r50 | RITUAL  -7.67% s+0.00 r50
+[22:59:22] R1222 t+23m | ANIME +14.09% s+0.00 r50 | POD +14.89% s+0.00 r50 | RITUAL +13.83% s+0.00 r50
+[22:59:32] CLOSE SHORT 5x  KRW-POD      @ 571.0000  ROE +11.47%  [추적 청산 (최고 +4.8%에서 2%p 반납, 10초 점검)]
