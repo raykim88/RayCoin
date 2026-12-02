@@ -20749,3 +20749,23 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [05:52:55] OPEN SHORT 5x  KRW-RITUAL   @ 324.0000  margin $146.68  liq 387.1800  (1시간 +9.5% 급등 → 되돌림 숏, score 9.46)
 [05:52:55] pump: RITUAL +9.5%
 [05:52:55] R1236 t+16m | PIEVERSE  -3.59% s+0.00 r50 | NEAR  -3.02% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[05:53:28] R1236 t+17m | PIEVERSE  -3.98% s+0.00 r50 | NEAR  -3.24% s+0.00 r50 | RITUAL  +4.13% s+0.00 r50
+[05:54:28] R1236 t+18m | PIEVERSE  -3.21% s+0.00 r50 | NEAR  -3.35% s+0.00 r50 | RITUAL  +4.13% s+0.00 r50
+[05:55:28] R1236 t+19m | PIEVERSE  -2.95% s+0.00 r50 | NEAR  -1.16% s+0.00 r50 | RITUAL  +2.59% s+0.00 r50
+[05:56:28] R1236 t+20m | PIEVERSE  -2.95% s+0.00 r50 | NEAR  +2.02% s+0.00 r50 | RITUAL  +4.13% s+0.00 r50
+[05:57:54] R1236 t+21m | PIEVERSE  -2.95% s+0.00 r50 | NEAR  +5.53% s+0.00 r50 | RITUAL  +2.59% s+0.00 r50
+[05:58:28] R1236 t+22m | PIEVERSE  -3.85% s+0.00 r50 | NEAR  +5.75% s+0.00 r50 | RITUAL  +2.59% s+0.00 r50
+[05:59:28] R1236 t+23m | PIEVERSE  -4.75% s+0.00 r50 | NEAR  +5.42% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[06:00:28] R1236 t+24m | PIEVERSE  -4.88% s+0.00 r50 | NEAR  +7.83% s+0.00 r50 | RITUAL  -9.76% s+0.00 r50
+[06:01:28] R1236 t+25m | PIEVERSE  -7.33% s+0.00 r50 | NEAR  +8.15% s+0.00 r50 | RITUAL -11.31% s+0.00 r50
+[06:02:53] R1236 t+26m | PIEVERSE  -5.01% s+0.00 r50 | NEAR  +7.28% s+0.00 r50 | RITUAL  -9.76% s+0.00 r50
+[06:03:28] R1236 t+27m | PIEVERSE  -4.88% s+0.00 r50 | NEAR  +8.48% s+0.00 r50 | RITUAL -15.94% s+0.00 r50
+[06:04:28] R1236 t+28m | PIEVERSE  -3.85% s+0.00 r50 | NEAR  +9.69% s+0.00 r50 | RITUAL -15.94% s+0.00 r50
+[06:05:28] R1236 t+29m | PIEVERSE  -1.53% s+0.00 r50 | NEAR +10.02% s+0.00 r50 | RITUAL -17.48% s+0.00 r50
+[06:06:28] R1236 t+30m | PIEVERSE  -3.72% s+0.00 r50 | NEAR +11.99% s+0.00 r50 | RITUAL -23.66% s+0.00 r50
+[06:06:28] === ROUND 1236 REPORT: value $573.955 / invested $50.00 (+1047.91%), round PnL -18.192$ ===
+[06:06:28] === TUNE after round 1236: {'tp': [15.0, 30.0], 'sl': [-10.0, -8.0], 'hard': [-20.0, -16.0], 'trail': [3.75, 7.5], 'steep': [0.4, 0.6]} · 지난 1시간 3개 코인의 1분 경로로 시험해 보니 익절 +30% / 손절 -8%가 평균 +4.94%로 기존 기준(+4.27%)보다 좋음.
+[06:06:28] === ROUND 1237 start ===
+[06:07:55] R1237 t+01m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +11.99% s+0.00 r50 | RITUAL -25.20% s+0.00 r50
+[06:08:05] CLOSE SHORT 5x  KRW-RITUAL   @ 345.0000  ROE -32.92%  [손절 (가격 -6%, 10초 점검)]
+[06:08:28] R1237 t+02m | PIEVERSE  -3.98% s+0.00 r50 | NEAR +12.32% s+0.00 r50
