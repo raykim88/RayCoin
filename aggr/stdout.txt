@@ -19679,3 +19679,15 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:13:18] R1207 t+07m | POD +29.25% s+0.00 r50 | BARD +25.83% s+0.00 r50 | PIEVERSE +16.27% s+0.00 r50
 [15:14:10] CLOSE SHORT 5x  KRW-POD      @ 525.0000  ROE +26.54%  [추적 청산 (최고 +7.6%에서 2%p 반납, 10초 점검)]
 [15:14:18] R1207 t+08m | BARD +25.83% s+0.00 r50 | PIEVERSE +13.89% s+0.00 r50
+[15:15:18] R1207 t+09m | BARD +25.83% s+0.00 r50 | PIEVERSE +10.32% s+0.00 r50
+[15:16:18] R1207 t+10m | BARD +25.83% s+0.00 r50 | PIEVERSE  +5.57% s+0.00 r50
+[15:17:44] R1207 t+11m | BARD +21.44% s+0.00 r50 | PIEVERSE  +6.75% s+0.00 r50
+[15:18:18] R1207 t+12m | BARD +21.44% s+0.00 r50 | PIEVERSE  +7.95% s+0.00 r50
+[15:19:18] R1207 t+13m | BARD +21.44% s+0.00 r50 | PIEVERSE  +7.95% s+0.00 r50
+[15:20:18] R1207 t+14m | BARD +21.44% s+0.00 r50 | PIEVERSE  +8.30% s+0.00 r50
+[15:21:18] R1207 t+15m | BARD +25.83% s+0.00 r50 | PIEVERSE  +9.73% s+0.00 r50
+[15:22:44] R1207 t+16m | BARD +30.22% s+0.00 r50 | PIEVERSE  +5.57% s+0.00 r50
+[15:23:18] R1207 t+17m | BARD +25.83% s+0.00 r50 | PIEVERSE +11.28% s+0.00 r50
+[15:24:18] R1207 t+18m | BARD +25.83% s+0.00 r50 | PIEVERSE +13.18% s+0.00 r50
+[15:25:18] R1207 t+19m | BARD +21.44% s+0.00 r50 | PIEVERSE  +6.16% s+0.00 r50
+[15:26:18] R1207 t+20m | BARD +21.44% s+0.00 r50 | PIEVERSE  +7.11% s+0.00 r50

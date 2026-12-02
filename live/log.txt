@@ -69,3 +69,4 @@
 [12-02 10:52:48] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
 [12-02 12:41:11] DRY SELL KRW-VANA → 19,180원 (+15.23%) · 익절 (가격 +15%)
 [12-02 15:05:47] DRY BUY KRW-BLEND 17,371원 @ 63.7000 · 수량 272.568411 · dry-734b62f6
+[12-02 15:26:18] DRY BUY KRW-FOLD 17,384원 @ 41.7000 · 수량 416.681197 · dry-e6c8bc0c
