@@ -20831,3 +20831,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [06:55:28] R1238 t+19m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +19.11% s+0.00 r50 | MEME2  -0.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
 [06:56:29] R1238 t+20m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +19.11% s+0.00 r50 | MEME2  +0.76% s+0.00 r50 | RITUAL  +0.93% s+0.00 r50
 [06:57:28] R1238 t+21m | PIEVERSE  -4.11% s+0.00 r50 | NEAR +18.23% s+0.00 r50 | MEME2  +0.76% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[06:58:28] R1238 t+22m | PIEVERSE  -5.52% s+0.00 r50 | NEAR +17.36% s+0.00 r50 | MEME2  +3.28% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
