@@ -20790,3 +20790,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [06:23:28] R1237 t+17m | PIEVERSE  -1.92% s+0.00 r50 | NEAR +11.66% s+0.00 r50 | RITUAL  +0.91% s+0.00 r50
 [06:24:28] R1237 t+18m | PIEVERSE  -2.43% s+0.00 r50 | NEAR +12.32% s+0.00 r50 | RITUAL  +0.91% s+0.00 r50
 [06:25:28] R1237 t+19m | PIEVERSE  -3.08% s+0.00 r50 | NEAR +12.98% s+0.00 r50 | RITUAL  +0.91% s+0.00 r50
+[06:26:28] R1237 t+20m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +11.88% s+0.00 r50 | RITUAL  +3.74% s+0.00 r50
+[06:27:30] pump conviction KRW-MEME2: list index out of range
+[06:27:55] OPEN SHORT 5x  KRW-MEME2    @ 0.7940  margin $110.82  liq 0.9488  (1시간 +8.5% 급등 → 되돌림 숏, score 8.47)
+[06:27:55] pump: MEME2 +8.5%
+[06:27:55] R1237 t+21m | PIEVERSE  -5.01% s+0.00 r50 | NEAR +11.77% s+0.00 r50 | RITUAL  +3.74% s+0.00 r50 | MEME2  -0.50% s+0.00 r50
