@@ -20915,3 +20915,17 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [08:07:30] R1241 t+01m | PIEVERSE  -7.59% s+0.00 r50 | NEAR +23.82% s+0.00 r50 | RITUAL +10.97% s+0.00 r50 | MEME2  -5.26% s+0.00 r50
 [08:08:21] CLOSE SHORT 5x  KRW-RITUAL   @ 342.0000  ROE +9.53%  [추적 청산 (최고 +4.0%에서 2%p 반납, 10초 점검)]
 [08:08:30] R1241 t+02m | PIEVERSE  -4.62% s+0.00 r50 | NEAR +24.15% s+0.00 r50 | MEME2  -3.48% s+0.00 r50
+[08:09:30] R1241 t+03m | PIEVERSE  -5.27% s+0.00 r50 | NEAR +25.47% s+0.00 r50 | MEME2  +1.29% s+0.00 r50
+[08:10:30] R1241 t+04m | PIEVERSE  -3.98% s+0.00 r50 | NEAR +26.45% s+0.00 r50 | MEME2  +4.26% s+0.00 r50
+[08:11:30] R1241 t+05m | PIEVERSE  -6.55% s+0.00 r50 | NEAR +25.79% s+0.00 r50 | MEME2  +6.05% s+0.00 r50
+[08:12:56] R1241 t+06m | PIEVERSE  -7.07% s+0.00 r50 | NEAR +26.89% s+0.00 r50 | MEME2  +5.46% s+0.00 r50
+[08:13:30] R1241 t+07m | PIEVERSE  -6.55% s+0.00 r50 | NEAR +27.11% s+0.00 r50 | MEME2  +2.48% s+0.00 r50
+[08:14:30] R1241 t+08m | PIEVERSE  -6.94% s+0.00 r50 | NEAR +27.88% s+0.00 r50 | MEME2  +9.03% s+0.00 r50
+[08:15:30] R1241 t+09m | PIEVERSE  -7.20% s+0.00 r50 | NEAR +27.66% s+0.00 r50 | MEME2  +6.65% s+0.00 r50
+[08:16:30] R1241 t+10m | PIEVERSE  -7.71% s+0.00 r50 | NEAR +27.22% s+0.00 r50 | MEME2  +6.05% s+0.00 r50
+[08:17:57] R1241 t+11m | PIEVERSE  -7.84% s+0.00 r50 | NEAR +26.89% s+0.00 r50 | MEME2  +5.46% s+0.00 r50
+[08:18:30] R1241 t+12m | PIEVERSE  -7.84% s+0.00 r50 | NEAR +27.55% s+0.00 r50 | MEME2  +4.86% s+0.00 r50
+[08:19:30] R1241 t+13m | PIEVERSE  -7.84% s+0.00 r50 | NEAR +30.40% s+0.00 r50 | MEME2  +3.67% s+0.00 r50
+[08:20:30] R1241 t+14m | PIEVERSE  -8.23% s+0.00 r50 | NEAR +30.07% s+0.00 r50 | MEME2  +4.86% s+0.00 r50
+[08:21:30] R1241 t+15m | PIEVERSE  -7.84% s+0.00 r50 | NEAR +30.94% s+0.00 r50 | MEME2  +9.03% s+0.00 r50
+[08:22:30] CLOSE SHORT 5x  KRW-PIEVERSE @ 3,948.0000  ROE -8.87%  [보유 6시간 만료]
