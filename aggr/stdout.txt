@@ -20929,3 +20929,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [08:20:30] R1241 t+14m | PIEVERSE  -8.23% s+0.00 r50 | NEAR +30.07% s+0.00 r50 | MEME2  +4.86% s+0.00 r50
 [08:21:30] R1241 t+15m | PIEVERSE  -7.84% s+0.00 r50 | NEAR +30.94% s+0.00 r50 | MEME2  +9.03% s+0.00 r50
 [08:22:30] CLOSE SHORT 5x  KRW-PIEVERSE @ 3,948.0000  ROE -8.87%  [보유 6시간 만료]
+[08:22:56] R1241 t+16m | NEAR +32.92% s+0.00 r50 | MEME2 +14.39% s+0.00 r50
