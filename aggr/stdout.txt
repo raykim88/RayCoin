@@ -20333,3 +20333,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:58:22] R1224 t+22m | RITUAL  +3.57% s+0.00 r50
 [23:59:22] R1224 t+23m | RITUAL  +6.28% s+0.00 r50
 [00:00:22] R1224 t+24m | RITUAL  +7.63% s+0.00 r50
+[00:01:22] R1224 t+25m | RITUAL  +4.92% s+0.00 r50
+[00:02:49] R1224 t+26m | RITUAL  +4.92% s+0.00 r50
+[00:03:22] R1224 t+27m | RITUAL  -8.63% s+0.00 r50
