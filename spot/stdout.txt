@@ -6728,3 +6728,18 @@
 [00:43:53] OPEN LONG 1x   KRW-RITUAL   @ 365.0000  margin $11.26  liq 1.8250  (6시간 -25.5% 급락 → 반등 매수(현물 1배), score 25.51)
 [00:43:53] pump: RITUAL -25.5%
 [00:43:53] R203 t+25m | VANA  -7.01% s+0.00 r50 | ELSA  -1.74% s+0.00 r50 | PIEVERSE  -1.36% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50
+[00:44:24] R203 t+26m | VANA  -7.01% s+0.00 r50 | ELSA  -1.74% s+0.00 r50 | PIEVERSE  -1.71% s+0.00 r50 | RITUAL  -0.65% s+0.00 r50
+[00:45:24] R203 t+27m | VANA  -6.61% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -1.79% s+0.00 r50 | RITUAL  +0.99% s+0.00 r50
+[00:46:24] R203 t+28m | VANA  -6.40% s+0.00 r50 | ELSA  -1.74% s+0.00 r50 | PIEVERSE  -1.71% s+0.00 r50 | RITUAL  -1.47% s+0.00 r50
+[00:47:24] R203 t+29m | VANA  -6.51% s+0.00 r50 | ELSA  -1.74% s+0.00 r50 | PIEVERSE  -2.58% s+0.00 r50 | RITUAL  -2.02% s+0.00 r50
+[00:48:26] R203 t+30m | VANA  -6.51% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.20% s+0.00 r50 | RITUAL  -1.74% s+0.00 r50
+[00:48:26] === ROUND 203 REPORT: value $44.937 / invested $50.00 (-10.13%), round PnL +0.366$ ===
+[00:48:26] === ROUND 204 start ===
+[00:49:26] R204 t+01m | VANA  -6.51% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.25% s+0.00 r50 | RITUAL  -1.47% s+0.00 r50
+[00:50:26] R204 t+02m | VANA  -6.51% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -1.79% s+0.00 r50 | RITUAL  -1.20% s+0.00 r50
+[00:51:26] R204 t+03m | VANA  -6.61% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.15% s+0.00 r50 | RITUAL  -1.47% s+0.00 r50
+[00:52:26] R204 t+04m | VANA  -6.30% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.25% s+0.00 r50 | RITUAL  -3.93% s+0.00 r50
+[00:53:28] R204 t+05m | VANA  -6.71% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.33% s+0.00 r50 | RITUAL  -3.39% s+0.00 r50
+[00:54:26] R204 t+06m | VANA  -6.71% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.28% s+0.00 r50 | RITUAL  -5.03% s+0.00 r50
+[00:55:26] R204 t+07m | VANA  -7.01% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | PIEVERSE  -2.04% s+0.00 r50 | RITUAL  -6.40% s+0.00 r50
+[00:55:37] CLOSE LONG 1x   KRW-RITUAL   @ 332.0000  ROE -9.14%  [손절 (가격 -8%, 10초 점검)]
