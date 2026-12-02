@@ -20109,3 +20109,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [21:07:49] R1219 t+01m | ANIME  -0.50% s+0.00 r50
 [21:08:21] R1219 t+02m | ANIME  +0.93% s+0.00 r50
 [21:09:02] CLOSE SHORT 5x  KRW-ANIME    @ 3.7700  ROE -37.56%  [손절 (가격 -6%, 10초 점검)]
+[21:09:21] R1219 t+03m | 
