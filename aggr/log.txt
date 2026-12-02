@@ -14231,3 +14231,8 @@
 [22:54:22] R1222 t+18m | ANIME  +9.71% s+0.00 r50 | RITUAL -11.41% s+0.00 r50 | POD +22.59% s+0.00 r50
 [22:54:53] CLOSE SHORT 5x  KRW-RITUAL   @ 342.0000  ROE -33.23%  [손절 (가격 -6%, 10초 점검)]
 [22:55:22] R1222 t+19m | ANIME  +9.71% s+0.00 r50 | POD +18.31% s+0.00 r50
+[22:56:22] R1222 t+20m | ANIME +12.63% s+0.00 r50 | POD +19.17% s+0.00 r50
+[22:57:25] pump conviction KRW-RITUAL: list index out of range
+[22:57:49] OPEN SHORT 5x  KRW-RITUAL   @ 349.0000  margin $90.39  liq 417.0550  (2시간 +25.4% 급등 → 되돌림 숏, score 25.36)
+[22:57:49] pump: RITUAL +25.4%
+[22:57:49] R1222 t+21m | ANIME +15.54% s+0.00 r50 | POD +20.88% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
