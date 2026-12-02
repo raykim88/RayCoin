@@ -19835,3 +19835,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [17:30:19] R1211 t+24m | PIEVERSE +15.32% s+0.00 r50 | MON  -4.47% s+0.00 r50 | BARD  -0.50% s+0.00 r50
 [17:31:11] CLOSE SHORT 5x  KRW-PIEVERSE @ 4,096.0000  ROE +12.58%  [추적 청산 (최고 +4.9%에서 2%p 반납, 10초 점검)]
 [17:31:19] R1211 t+25m | MON  -0.50% s+0.00 r50 | BARD  -9.68% s+0.00 r50
+[17:32:25] pump skip POD +19.0%: 30분 +20.9% 아직 가속 중 (기준 10%)
+[17:32:46] R1211 t+26m | MON  -4.47% s+0.00 r50 | BARD  -5.09% s+0.00 r50
+[17:33:19] R1211 t+27m | MON  -4.47% s+0.00 r50 | BARD  -9.68% s+0.00 r50
