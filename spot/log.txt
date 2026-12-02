@@ -6837,3 +6837,21 @@
 [02:06:01] R206 t+17m | VANA  -6.20% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  -0.05% s+0.00 r50 | RITUAL  -5.19% s+0.00 r50
 [02:07:01] R206 t+18m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +0.79% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
 [02:08:01] R206 t+19m | VANA  -6.10% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +1.00% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:09:02] R206 t+20m | VANA  -5.90% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +1.03% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:10:01] R206 t+21m | VANA  -6.30% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +1.43% s+0.00 r50 | RITUAL  -0.74% s+0.00 r50
+[02:11:01] R206 t+22m | VANA  -5.90% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +1.35% s+0.00 r50 | RITUAL  +1.81% s+0.00 r50
+[02:12:01] R206 t+23m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +0.73% s+0.00 r50 | RITUAL  +2.77% s+0.00 r50
+[02:13:01] R206 t+24m | VANA  -6.20% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +0.63% s+0.00 r50 | RITUAL  +0.54% s+0.00 r50
+[02:14:03] R206 t+25m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +1.49% s+0.00 r50 | RITUAL  +0.22% s+0.00 r50
+[02:15:01] R206 t+26m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +1.59% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50
+[02:16:01] R206 t+27m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +1.78% s+0.00 r50 | RITUAL  -0.42% s+0.00 r50
+[02:17:01] R206 t+28m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +2.75% s+0.00 r50 | RITUAL  +0.85% s+0.00 r50
+[02:18:01] R206 t+29m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.56% s+0.00 r50 | RITUAL  -0.74% s+0.00 r50
+[02:19:03] R206 t+30m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +2.86% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
+[02:19:03] === ROUND 206 REPORT: value $43.403 / invested $50.00 (-13.19%), round PnL +0.838$ ===
+[02:19:03] === TUNE after round 206: no change · 익절/손절 후보 중 기존 기준(+1.51%)보다 0.05%p 넘게 나은 조합이 없어 유지.
+[02:19:03] === ROUND 207 start ===
+[02:20:03] R207 t+01m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.45% s+0.00 r50 | RITUAL  -2.96% s+0.00 r50
+[02:21:03] R207 t+02m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.40% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:22:03] R207 t+03m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.26% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
+[02:23:03] R207 t+04m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.37% s+0.00 r50 | RITUAL  -2.01% s+0.00 r50
