@@ -20428,3 +20428,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [01:07:53] pump: SAHARA +20.5%
 [01:07:53] R1227 t+01m | O  -4.53% s+0.00 r50 | SAHARA  -0.50% s+0.00 r50
 [01:08:24] R1227 t+02m | O  -4.53% s+0.00 r50 | SAHARA +14.07% s+0.00 r50
+[01:09:24] R1227 t+03m | O  -4.53% s+0.00 r50 | SAHARA +20.32% s+0.00 r50
