@@ -19989,3 +19989,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [19:29:21] R1215 t+23m | RITUAL -21.64% s+0.00 r50
 [19:30:21] R1215 t+24m | RITUAL -26.34% s+0.00 r50
 [19:30:52] CLOSE SHORT 5x  KRW-RITUAL   @ 454.0000  ROE -33.38%  [손절 (가격 -6%, 10초 점검)]
+[19:31:20] R1215 t+25m | 
+[19:32:49] R1215 t+26m | 
