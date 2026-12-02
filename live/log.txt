@@ -81,3 +81,4 @@
 [12-03 00:03:24] DRY BUY KRW-RITUAL 15,290원 @ 375.0000 · 수량 40.752650 · dry-bddb78a2
 [12-03 00:07:59] DRY SELL KRW-RITUAL → 15,030원 (-1.70%) · 급등 신호 매도 (2시간 +11.9% · 1시간 +5.1%, 수익 중 조기 정리)
 [12-03 00:08:31] DRY BUY KRW-RITUAL 15,030원 @ 368.0000 · 수량 40.822538 · dry-63739275
+[12-03 00:08:49] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
