@@ -37,3 +37,4 @@ live/state_dry.json
 live/*.tmp
 curve.json
 curve.json.tmp
+backtest/data_bn_sig/
