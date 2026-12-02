@@ -6016,3 +6016,15 @@
 [14:02:08] R182 t+24m | TRUMP  -2.41% s+0.00 r50
 [14:03:37] R182 t+25m | TRUMP  -1.96% s+0.00 r50
 [14:04:08] R182 t+26m | TRUMP  -2.14% s+0.00 r50
+[14:05:08] R182 t+27m | TRUMP  -1.96% s+0.00 r50
+[14:06:08] R182 t+28m | TRUMP  -2.05% s+0.00 r50
+[14:07:08] R182 t+29m | TRUMP  -2.14% s+0.00 r50
+[05:08:18] WATCHDOG restart spot
+[14:08:18] === RESUME from round 182 · 1 open positions ===
+[14:08:18] === ROUND 182 continues at minute 29 ===
+[14:08:18] === OVERRIDE spot-2: {'dip_pump_exit': [None, True], 'dip_pump_th2h': [None, 10], 'dip_pump_th1h': [None, 8], 'dip_pump_accel': [None, 10]}
+[14:09:48] R182 t+30m | TRUMP  -1.78% s+0.00 r50
+[14:09:48] === ROUND 182 REPORT: value $49.265 / invested $50.00 (-1.47%), round PnL -0.085$ ===
+[14:09:48] === TUNE after round 182: no change · 익절/손절 후보 중 기존 기준(+0.27%)보다 0.05%p 넘게 나은 조합이 없어 유지. 교체 없이 평균 움직임이 0.27%로 작아 더 활발한 코인으로 갈아타도록 교체 기준 완화 (0.4→0.4).
+[14:09:48] === ROUND 183 start ===
+[14:10:48] R183 t+01m | TRUMP  -2.05% s+0.00 r50

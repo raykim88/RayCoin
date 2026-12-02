@@ -461,6 +461,8 @@ class FuturesBot(v2.Bot):
             return
         self.pump_scanned = True
         k = int(self.params.get("pump_k", 4))
+        if self.params.get("pump_dir") == "dip" and self.params.get("dip_pump_exit"):
+            self.dip_pump_exit()
         if self.params.get("pump_pause"):     # review-295: no new entries; open positions still exit by the rules
             return
         if len(self.open_pos()) >= k:
@@ -537,6 +539,33 @@ class FuturesBot(v2.Bot):
             self.buy(r, f"{float(r.get('win', self.params.get('pump_look_h', 2))):g}시간 {r['ret']:+.1f}% 급등 → 되돌림 숏{conv}")
         if hits:
             self.log("pump: " + ", ".join(f"{r['market'][4:]} {r['ret']:+.1f}%" for r in hits))
+
+    def dip_pump_exit(self):
+        """review-354 (user 12/2): sell a held spot coin early, in profit only, when the aggr pump-fade signal fires
+        on it (2h > +10% or 1h > +8%, last 30m < +10%). backtest/spot_pump_helper.py: Upbit 45d +36.6 -> +47.7%
+        (1st +22.9 -> +29.6, 2nd +12.1 -> +15.0, mdd 20 -> 16), Bithumb 30d +10.9 -> +14.6% (+7.8 -> +10.4, +2.9 -> +3.8)."""
+        t2 = float(self.params.get("dip_pump_th2h", 10)); t1 = float(self.params.get("dip_pump_th1h", 8))
+        amax = float(self.params.get("dip_pump_accel", 10))
+        for p in list(self.open_pos()):
+            if p.get("side") != "LONG":
+                continue
+            try:
+                c = v1.get("candles/minutes/5", market=p["market"], count=26)
+                v1.time.sleep(0.12)
+            except Exception as e:
+                self.log(f"WARN dip pump exit {p['market']}: {e!r}"); continue
+            if len(c) < 26:
+                continue
+            px = c[0]["trade_price"]
+            b2 = sorted(x["trade_price"] for x in c[23:26])[1]
+            b1 = sorted(x["trade_price"] for x in c[11:14])[1]
+            r2, r1 = (px / b2 - 1) * 100, (px / b1 - 1) * 100
+            r30 = (px / c[6]["trade_price"] - 1) * 100
+            move = (px / p["entry"] - 1) * 100
+            if (r2 > t2 or r1 > t1) and r30 < amax and move > 0:
+                p.update(last=px, pnl=round(self.pnl(p, px) * 100, 3))
+                self.sell(p, px, f"급등 신호 매도 (2시간 {r2:+.1f}% · 1시간 {r1:+.1f}%, 수익 중 조기 정리)")
+                self.write_status()
 
     def pump_conviction(self, market, c5, ret2):
         """review-204 (backtest/conviction.py): one point each for a 30-min rise of 6-10%, 2h traded value 4-8x
