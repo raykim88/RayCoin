@@ -20310,3 +20310,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:39:22] R1224 t+03m | RITUAL  +6.12% s+0.00 r50
 [23:40:22] R1224 t+04m | RITUAL  +8.76% s+0.00 r50
 [23:41:22] R1224 t+05m | RITUAL  -1.82% s+0.00 r50
+[23:42:50] R1224 t+06m | RITUAL  -8.44% s+0.00 r50
+[23:43:22] R1224 t+07m | RITUAL +25.97% s+0.00 r50
+[23:44:14] CLOSE SHORT 5x  KRW-RITUAL   @ 366.0000  ROE +15.38%  [추적 청산 (최고 +5.3%에서 2%p 반납, 10초 점검)]
+[23:44:22] R1224 t+08m | 
