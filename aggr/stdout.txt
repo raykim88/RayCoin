@@ -20742,3 +20742,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [05:47:55] pump: NEAR +9.1%
 [05:47:55] R1236 t+11m | PIEVERSE  -4.75% s+0.00 r50 | NEAR  -0.50% s+0.00 r50
 [05:48:28] R1236 t+12m | PIEVERSE  -4.49% s+0.00 r50 | NEAR  +1.47% s+0.00 r50
+[05:49:28] R1236 t+13m | PIEVERSE  -3.85% s+0.00 r50 | NEAR  -0.83% s+0.00 r50
+[05:50:28] R1236 t+14m | PIEVERSE  -3.72% s+0.00 r50 | NEAR  -1.49% s+0.00 r50
+[05:51:28] R1236 t+15m | PIEVERSE  -3.59% s+0.00 r50 | NEAR  -2.25% s+0.00 r50
+[05:52:30] pump conviction KRW-RITUAL: list index out of range
+[05:52:55] OPEN SHORT 5x  KRW-RITUAL   @ 324.0000  margin $146.68  liq 387.1800  (1시간 +9.5% 급등 → 되돌림 숏, score 9.46)
+[05:52:55] pump: RITUAL +9.5%
+[05:52:55] R1236 t+16m | PIEVERSE  -3.59% s+0.00 r50 | NEAR  -3.02% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
