@@ -6764,3 +6764,6 @@
 [01:06:26] R204 t+18m | VANA  -7.01% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  -5.56% s+0.00 r50 | RITUAL  +0.80% s+0.00 r50
 [01:07:26] R204 t+19m | VANA  -6.71% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  -4.14% s+0.00 r50 | RITUAL  +1.40% s+0.00 r50
 [01:08:18] CLOSE LONG 1x   KRW-RITUAL   @ 307.0000  ROE -8.18%  [손절 (가격 -8%, 10초 점검)]
+[01:08:54] OPEN LONG 1x   KRW-RITUAL   @ 305.0000  margin $9.99  liq 1.5250  (6시간 -28.7% 급락 → 반등 매수(현물 1배), score 28.74)
+[01:08:54] pump: RITUAL -28.7%
+[01:08:54] R204 t+20m | VANA  -7.01% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  -3.84% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50
