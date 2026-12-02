@@ -6771,3 +6771,9 @@
 [01:16:26] R204 t+28m | VANA  -6.61% s+0.00 r50 | ELSA  +2.36% s+0.00 r50 | PIEVERSE  -4.46% s+0.00 r50 | RITUAL  -4.36% s+0.00 r50
 [01:17:26] R204 t+29m | VANA  -6.61% s+0.00 r50 | ELSA  +2.36% s+0.00 r50 | PIEVERSE  -4.54% s+0.00 r50 | RITUAL  -6.98% s+0.00 r50
 [01:18:08] CLOSE LONG 1x   KRW-RITUAL   @ 280.0000  ROE -8.29%  [손절 (가격 -8%, 10초 점검)]
+[01:18:58] OPEN LONG 1x   KRW-RITUAL   @ 285.0000  margin $9.16  liq 1.4250  (6시간 -31.0% 급락 → 반등 매수(현물 1배), score 30.99)
+[01:18:58] pump: RITUAL -31.0%
+[01:18:58] R204 t+30m | VANA  -6.61% s+0.00 r50 | ELSA  +2.36% s+0.00 r50 | PIEVERSE  -4.62% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50
+[01:18:58] === ROUND 204 REPORT: value $42.503 / invested $50.00 (-14.99%), round PnL -2.435$ ===
+[01:18:58] === TUNE after round 204: no change · 익절/손절 후보 중 기존 기준(-2.77%)보다 0.05%p 넘게 나은 조합이 없어 유지.
+[01:18:58] === ROUND 205 start ===
