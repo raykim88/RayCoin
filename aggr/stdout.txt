@@ -20355,3 +20355,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:14:23] R1225 t+08m | RITUAL +13.06% s+0.00 r50 | CP  +1.76% s+0.00 r50 | O +19.51% s+0.00 r50
 [00:15:04] CLOSE SHORT 5x  KRW-O        @ 739.0000  ROE +6.84%  [추적 청산 (최고 +4.0%에서 2%p 반납, 10초 점검)]
 [00:15:23] R1225 t+09m | RITUAL +32.04% s+0.00 r50 | CP +16.44% s+0.00 r50
+[00:16:23] CLOSE SHORT 5x  KRW-RITUAL   @ 339.0000  ROE +40.17%  [익절 (가격 +8%)]
+[00:16:23] R1225 t+10m | CP +28.30% s+0.00 r50
