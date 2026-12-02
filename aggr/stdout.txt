@@ -20657,3 +20657,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [04:31:26] R1233 t+25m | SAHARA  -6.55% s+0.00 r50 | PIEVERSE -18.79% s+0.00 r50
 [04:32:54] R1233 t+26m | SAHARA  -6.55% s+0.00 r50 | PIEVERSE -16.48% s+0.00 r50
 [04:33:26] R1233 t+27m | SAHARA  -5.80% s+0.00 r50 | PIEVERSE -18.79% s+0.00 r50
+[04:34:26] R1233 t+28m | SAHARA  -8.82% s+0.00 r50 | PIEVERSE -18.15% s+0.00 r50
+[04:35:26] R1233 t+29m | SAHARA -12.61% s+0.00 r50 | PIEVERSE -14.29% s+0.00 r50
+[04:36:26] R1233 t+30m | SAHARA -13.37% s+0.00 r50 | PIEVERSE -11.97% s+0.00 r50
+[04:36:26] === ROUND 1233 REPORT: value $604.659 / invested $50.00 (+1109.32%), round PnL -11.058$ ===
+[04:36:26] === ROUND 1234 start ===
+[04:37:53] R1234 t+01m | SAHARA -13.37% s+0.00 r50 | PIEVERSE -11.97% s+0.00 r50
+[04:38:27] R1234 t+02m | SAHARA -13.37% s+0.00 r50 | PIEVERSE -13.00% s+0.00 r50
