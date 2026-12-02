@@ -14761,3 +14761,16 @@
 [06:07:55] R1237 t+01m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +11.99% s+0.00 r50 | RITUAL -25.20% s+0.00 r50
 [06:08:05] CLOSE SHORT 5x  KRW-RITUAL   @ 345.0000  ROE -32.92%  [손절 (가격 -6%, 10초 점검)]
 [06:08:28] R1237 t+02m | PIEVERSE  -3.98% s+0.00 r50 | NEAR +12.32% s+0.00 r50
+[06:09:28] R1237 t+03m | PIEVERSE  -3.21% s+0.00 r50 | NEAR +10.24% s+0.00 r50
+[06:10:28] R1237 t+04m | PIEVERSE  -3.08% s+0.00 r50 | NEAR +10.02% s+0.00 r50
+[06:11:28] R1237 t+05m | PIEVERSE  -3.72% s+0.00 r50 | NEAR  +7.61% s+0.00 r50
+[06:12:31] pump skip RITUAL +15.4%: 30분 +11.7% 아직 가속 중 (기준 10%)
+[06:12:56] R1237 t+06m | PIEVERSE  -3.72% s+0.00 r50 | NEAR  +9.58% s+0.00 r50
+[06:13:28] R1237 t+07m | PIEVERSE  -2.69% s+0.00 r50 | NEAR +10.57% s+0.00 r50
+[06:14:28] R1237 t+08m | PIEVERSE  -3.33% s+0.00 r50 | NEAR  +8.92% s+0.00 r50
+[06:15:28] R1237 t+09m | PIEVERSE  -2.43% s+0.00 r50 | NEAR  +7.72% s+0.00 r50
+[06:16:28] R1237 t+10m | PIEVERSE  -1.79% s+0.00 r50 | NEAR +10.68% s+0.00 r50
+[06:17:30] pump conviction KRW-RITUAL: list index out of range
+[06:17:56] OPEN SHORT 5x  KRW-RITUAL   @ 354.0000  margin $140.61  liq 423.0300  (2시간 +16.4% 급등 → 되돌림 숏, score 16.45)
+[06:17:56] pump: RITUAL +16.4%
+[06:17:56] R1237 t+11m | PIEVERSE  -1.79% s+0.00 r50 | NEAR +11.44% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
