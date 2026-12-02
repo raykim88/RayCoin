@@ -20292,3 +20292,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:28:22] R1223 t+22m | ANIME +37.42% s+0.00 r50
 [23:29:14] CLOSE SHORT 5x  KRW-ANIME    @ 3.2300  ROE +28.67%  [추적 청산 (최고 +7.9%에서 2%p 반납, 10초 점검)]
 [23:29:22] R1223 t+23m | 
+[23:30:22] R1223 t+24m | 
+[23:31:22] R1223 t+25m | 
+[23:32:24] pump skip RITUAL +43.5%: 30분 +14.1% 아직 가속 중 (기준 10%)
+[23:32:49] R1223 t+26m | 
+[23:33:22] R1223 t+27m | 
