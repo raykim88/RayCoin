@@ -20565,3 +20565,29 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [03:06:25] === TUNE after round 1230: {'tp': [15.0, 30.0], 'sl': [-10.0, -25.0], 'hard': [-20.0, -50.0], 'trail': [3.75, 7.5], 'steep': [0.4, 0.6]} · 지난 1시간 4개 코인의 1분 경로로 시험해 보니 익절 +30% / 손절 -25%가 평균 +8.81%로 기존 기준(+2.00%)보다 좋음.
 [03:06:25] === ROUND 1231 start ===
 [03:07:06] CLOSE SHORT 5x  KRW-MMT      @ 161.0000  ROE +20.34%  [추적 청산 (최고 +6.5%에서 2%p 반납, 10초 점검)]
+[03:07:52] R1231 t+01m | SAHARA -12.61% s+0.00 r50 | PIEVERSE -11.45% s+0.00 r50
+[03:08:25] R1231 t+02m | SAHARA -14.12% s+0.00 r50 | PIEVERSE -11.19% s+0.00 r50
+[03:09:25] R1231 t+03m | SAHARA -13.37% s+0.00 r50 | PIEVERSE  -9.78% s+0.00 r50
+[03:10:25] R1231 t+04m | SAHARA -13.37% s+0.00 r50 | PIEVERSE  -9.78% s+0.00 r50
+[03:11:25] R1231 t+05m | SAHARA -14.12% s+0.00 r50 | PIEVERSE  -9.78% s+0.00 r50
+[03:12:52] R1231 t+06m | SAHARA -14.88% s+0.00 r50 | PIEVERSE  -9.52% s+0.00 r50
+[03:13:25] R1231 t+07m | SAHARA -14.88% s+0.00 r50 | PIEVERSE -11.71% s+0.00 r50
+[03:14:25] R1231 t+08m | SAHARA -14.12% s+0.00 r50 | PIEVERSE  -9.26% s+0.00 r50
+[03:15:25] R1231 t+09m | SAHARA -15.64% s+0.00 r50 | PIEVERSE  -3.33% s+0.00 r50
+[03:16:25] R1231 t+10m | SAHARA -11.10% s+0.00 r50 | PIEVERSE  -3.98% s+0.00 r50
+[03:17:54] R1231 t+11m | SAHARA -11.10% s+0.00 r50 | PIEVERSE  -6.68% s+0.00 r50
+[03:18:25] R1231 t+12m | SAHARA -13.37% s+0.00 r50 | PIEVERSE  -7.46% s+0.00 r50
+[03:19:25] R1231 t+13m | SAHARA -13.37% s+0.00 r50 | PIEVERSE -10.42% s+0.00 r50
+[03:20:25] R1231 t+14m | SAHARA -15.64% s+0.00 r50 | PIEVERSE -12.87% s+0.00 r50
+[03:21:25] R1231 t+15m | SAHARA -11.85% s+0.00 r50 | PIEVERSE -15.57% s+0.00 r50
+[03:22:52] R1231 t+16m | SAHARA -11.10% s+0.00 r50 | PIEVERSE -15.06% s+0.00 r50
+[03:23:25] R1231 t+17m | SAHARA  -9.58% s+0.00 r50 | PIEVERSE -12.22% s+0.00 r50
+[03:24:25] R1231 t+18m | SAHARA -11.85% s+0.00 r50 | PIEVERSE -13.51% s+0.00 r50
+[03:25:25] R1231 t+19m | SAHARA -14.12% s+0.00 r50 | PIEVERSE -13.90% s+0.00 r50
+[03:26:25] R1231 t+20m | SAHARA -14.12% s+0.00 r50 | PIEVERSE -13.90% s+0.00 r50
+[03:27:52] R1231 t+21m | SAHARA -13.37% s+0.00 r50 | PIEVERSE -13.90% s+0.00 r50
+[03:28:25] R1231 t+22m | SAHARA -11.10% s+0.00 r50 | PIEVERSE -15.96% s+0.00 r50
+[03:29:25] R1231 t+23m | SAHARA  -8.82% s+0.00 r50 | PIEVERSE -15.44% s+0.00 r50
+[03:30:25] R1231 t+24m | SAHARA  -7.31% s+0.00 r50 | PIEVERSE -14.03% s+0.00 r50
+[03:31:25] R1231 t+25m | SAHARA  -5.04% s+0.00 r50 | PIEVERSE -13.77% s+0.00 r50
+[03:32:52] R1231 t+26m | SAHARA  -2.77% s+0.00 r50 | PIEVERSE -14.03% s+0.00 r50
