@@ -67,3 +67,4 @@
 [12-02 08:01:21] DRY SELL KRW-SANC → 17,627원 (+5.84%) · 추적 청산 (최고 +10.1%에서 4%p 반납, 10초 점검)
 [12-02 10:42:12] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
 [12-02 10:52:48] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
+[12-02 12:41:11] DRY SELL KRW-VANA → 19,180원 (+15.23%) · 익절 (가격 +15%)
