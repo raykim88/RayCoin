@@ -19672,3 +19672,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:07:45] pump: PIEVERSE +9.5%
 [15:07:45] R1207 t+01m | POD +32.85% s+0.00 r50 | BARD +21.44% s+0.00 r50 | PIEVERSE  -0.50% s+0.00 r50
 [15:08:18] R1207 t+02m | POD +31.95% s+0.00 r50 | BARD +21.44% s+0.00 r50 | PIEVERSE  -3.12% s+0.00 r50
+[15:09:18] R1207 t+03m | POD +37.36% s+0.00 r50 | BARD +17.05% s+0.00 r50 | PIEVERSE  -2.05% s+0.00 r50
+[15:10:18] R1207 t+04m | POD +35.55% s+0.00 r50 | BARD +17.05% s+0.00 r50 | PIEVERSE  +5.80% s+0.00 r50
+[15:11:18] R1207 t+05m | POD +33.75% s+0.00 r50 | BARD +21.44% s+0.00 r50 | PIEVERSE  +5.33% s+0.00 r50
+[15:12:44] R1207 t+06m | POD +31.05% s+0.00 r50 | BARD +21.44% s+0.00 r50 | PIEVERSE  +9.85% s+0.00 r50
+[15:13:18] R1207 t+07m | POD +29.25% s+0.00 r50 | BARD +25.83% s+0.00 r50 | PIEVERSE +16.27% s+0.00 r50
+[15:14:10] CLOSE SHORT 5x  KRW-POD      @ 525.0000  ROE +26.54%  [추적 청산 (최고 +7.6%에서 2%p 반납, 10초 점검)]
+[15:14:18] R1207 t+08m | BARD +25.83% s+0.00 r50 | PIEVERSE +13.89% s+0.00 r50
