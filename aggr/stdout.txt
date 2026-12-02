@@ -19358,3 +19358,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [10:57:41] pump: QUID +21.0%, POD +18.1%
 [10:57:41] R1198 t+21m | BLEND +28.59% s+0.00 r50 | FOLD  +4.12% s+0.00 r50 | QUID  -0.50% s+0.00 r50 | POD  -0.50% s+0.00 r50
 [10:57:51] CLOSE SHORT 5x  KRW-BLEND    @ 66.7000  ROE +26.46%  [추적 청산 (최고 +7.5%에서 2%p 반납, 10초 점검)]
+[10:58:14] R1198 t+22m | FOLD  +4.12% s+0.00 r50 | QUID  -2.85% s+0.00 r50 | POD  +0.46% s+0.00 r50
