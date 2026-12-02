@@ -19698,3 +19698,19 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:31:18] R1207 t+25m | BARD +30.22% s+0.00 r50 | PIEVERSE  -0.26% s+0.00 r50
 [15:32:45] R1207 t+26m | BARD +30.22% s+0.00 r50 | PIEVERSE  -2.05% s+0.00 r50
 [15:33:18] R1207 t+27m | BARD +38.99% s+0.00 r50 | PIEVERSE -12.39% s+0.00 r50
+[15:34:18] R1207 t+28m | BARD +34.60% s+0.00 r50 | PIEVERSE -11.56% s+0.00 r50
+[15:35:18] R1207 t+29m | BARD +38.99% s+0.00 r50 | PIEVERSE -10.49% s+0.00 r50
+[15:36:18] R1207 t+30m | BARD +34.60% s+0.00 r50 | PIEVERSE -13.70% s+0.00 r50
+[15:36:18] === ROUND 1207 REPORT: value $459.975 / invested $50.00 (+819.95%), round PnL -3.400$ ===
+[15:36:18] === ROUND 1208 start ===
+[15:37:45] R1208 t+01m | BARD +34.60% s+0.00 r50 | PIEVERSE -11.20% s+0.00 r50
+[15:38:18] R1208 t+02m | BARD +38.99% s+0.00 r50 | PIEVERSE  -1.93% s+0.00 r50
+[15:39:18] R1208 t+03m | BARD +38.99% s+0.00 r50 | PIEVERSE  -1.81% s+0.00 r50
+[15:40:18] R1208 t+04m | BARD +34.60% s+0.00 r50 | PIEVERSE  -6.68% s+0.00 r50
+[15:41:18] R1208 t+05m | BARD +38.99% s+0.00 r50 | PIEVERSE  -6.80% s+0.00 r50
+[15:42:45] R1208 t+06m | BARD +30.22% s+0.00 r50 | PIEVERSE  -3.83% s+0.00 r50
+[15:43:18] R1208 t+07m | BARD +30.22% s+0.00 r50 | PIEVERSE  -2.88% s+0.00 r50
+[15:44:18] R1208 t+08m | BARD +30.22% s+0.00 r50 | PIEVERSE  -3.35% s+0.00 r50
+[15:45:18] R1208 t+09m | BARD +30.22% s+0.00 r50 | PIEVERSE  -9.78% s+0.00 r50
+[15:46:10] CLOSE SHORT 5x  KRW-BARD     @ 108.0000  ROE +25.83%  [추적 청산 (최고 +7.9%에서 2%p 반납, 10초 점검)]
+[15:46:18] R1208 t+10m | PIEVERSE -15.13% s+0.00 r50
