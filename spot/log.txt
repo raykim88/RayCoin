@@ -6861,3 +6861,7 @@
 [02:27:03] R207 t+08m | VANA  -5.90% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.50% s+0.00 r50 | RITUAL  -5.19% s+0.00 r50
 [02:28:03] R207 t+09m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.99% s+0.00 r50 | RITUAL  -4.88% s+0.00 r50
 [02:29:05] R207 t+10m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.21% s+0.00 r50 | RITUAL  -5.51% s+0.00 r50
+[02:30:03] R207 t+11m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +5.12% s+0.00 r50 | RITUAL  -5.19% s+0.00 r50
+[02:31:03] R207 t+12m | VANA  -6.30% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.80% s+0.00 r50 | RITUAL  -5.19% s+0.00 r50
+[02:32:03] R207 t+13m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.88% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
+[02:33:03] R207 t+14m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.40% s+0.00 r50 | RITUAL  -2.96% s+0.00 r50
