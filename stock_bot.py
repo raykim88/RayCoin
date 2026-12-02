@@ -287,7 +287,8 @@ class Bot:
 
     def decide(self, snap, ind):
         """After a close: queue the next session's orders. Runs once per completed daily bar."""
-        bar = max(d["last_bar_ts"] for d in snap.values())
+        # 12-02: ^VIX bars tick outside US hours, which re-ran decide and queued AMD twice -> stocks only
+        bar = max(d["last_bar_ts"] for k, d in snap.items() if not k.startswith("^"))
         if self.s.get("decided_bar") == bar or any(d["in_session"] for k, d in snap.items() if not k.startswith("^")):
             return
         self.s["decided_bar"] = bar
@@ -328,6 +329,8 @@ class Bot:
         if not orders:
             self.log("NO SIGNAL · " + " · ".join(f"{s} RSI2 {i['rsi2']} {'200일선 위' if i['above200'] else '200일선 아래'}"
                                                  for s, i in ind.items() if i))
+        have = {(o["side"], o["market"], o.get("sleeve", "swing")) for o in self.orders()}
+        orders = [o for o in orders if (o["side"], o["market"], o.get("sleeve", "swing")) not in have]   # never queue the same order twice
         self.s["orders"] = self.orders() + orders
         self.s["pending"] = self.s["orders"][0] if self.s["orders"] else None
 

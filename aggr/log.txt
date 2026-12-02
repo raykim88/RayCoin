@@ -14289,3 +14289,15 @@
 [23:32:24] pump skip RITUAL +43.5%: 30분 +14.1% 아직 가속 중 (기준 10%)
 [23:32:49] R1223 t+26m | 
 [23:33:22] R1223 t+27m | 
+[23:34:22] R1223 t+28m | 
+[23:35:22] R1223 t+29m | 
+[23:36:22] R1223 t+30m | 
+[23:36:22] === ROUND 1223 REPORT: value $372.439 / invested $50.00 (+644.88%), round PnL +17.337$ ===
+[23:36:22] === ROUND 1224 start ===
+[23:37:24] pump conviction KRW-RITUAL: list index out of range
+[23:37:49] OPEN SHORT 5x  KRW-RITUAL   @ 378.0000  margin $93.11  liq 451.7100  (2시간 +37.0% 급등 → 되돌림 숏, score 36.96)
+[23:37:49] pump: RITUAL +37.0%
+[23:37:49] R1224 t+01m | RITUAL  -0.50% s+0.00 r50
+[23:38:22] R1224 t+02m | RITUAL  -5.79% s+0.00 r50
+[23:39:22] R1224 t+03m | RITUAL  +6.12% s+0.00 r50
+[23:40:22] R1224 t+04m | RITUAL  +8.76% s+0.00 r50
