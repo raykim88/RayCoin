@@ -20208,3 +20208,9 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:27:50] OPEN SHORT 5x  KRW-POD      @ 585.0000  margin $89.25  liq 699.0750  (2시간 +10.4% 급등 → 되돌림 숏 · 확신 1점(30분 +6.2%, 거래대금 1.4배, 24시간 +33.4%), score 10.42)
 [22:27:50] pump: POD +10.4%
 [22:27:50] R1221 t+21m | ANIME  -3.42% s+0.00 r50 | RITUAL  +1.06% s+0.00 r50 | POD  -0.50% s+0.00 r50
+[22:28:21] R1221 t+22m | ANIME  -4.88% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | POD  +2.06% s+0.00 r50
+[22:29:21] R1221 t+23m | ANIME  -1.96% s+0.00 r50 | RITUAL  -5.17% s+0.00 r50 | POD  +8.05% s+0.00 r50
+[22:30:21] R1221 t+24m | ANIME  -6.33% s+0.00 r50 | RITUAL  +1.06% s+0.00 r50 | POD  +2.92% s+0.00 r50
+[22:31:21] R1221 t+25m | ANIME  -7.79% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | POD  +6.34% s+0.00 r50
+[22:32:49] R1221 t+26m | ANIME  -6.33% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | POD  +6.34% s+0.00 r50
+[22:33:21] R1221 t+27m | ANIME  +5.33% s+0.00 r50 | RITUAL -25.43% s+0.00 r50 | POD +19.17% s+0.00 r50
