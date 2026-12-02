@@ -6865,3 +6865,36 @@
 [02:31:03] R207 t+12m | VANA  -6.30% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.80% s+0.00 r50 | RITUAL  -5.19% s+0.00 r50
 [02:32:03] R207 t+13m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.88% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
 [02:33:03] R207 t+14m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.40% s+0.00 r50 | RITUAL  -2.96% s+0.00 r50
+[02:34:05] R207 t+15m | VANA  -6.00% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.50% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
+[02:35:03] R207 t+16m | VANA  -5.79% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.34% s+0.00 r50 | RITUAL  -4.88% s+0.00 r50
+[02:36:03] R207 t+17m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +3.53% s+0.00 r50 | RITUAL  -2.65% s+0.00 r50
+[02:37:03] R207 t+18m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.90% s+0.00 r50 | RITUAL  -2.96% s+0.00 r50
+[02:38:03] R207 t+19m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.12% s+0.00 r50 | RITUAL  -2.33% s+0.00 r50
+[02:39:05] R207 t+20m | VANA  -5.79% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.58% s+0.00 r50 | RITUAL  -0.74% s+0.00 r50
+[02:40:03] R207 t+21m | VANA  -5.79% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.55% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
+[02:41:03] R207 t+22m | VANA  -5.79% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.85% s+0.00 r50 | RITUAL  -2.65% s+0.00 r50
+[02:42:03] R207 t+23m | VANA  -5.69% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.66% s+0.00 r50 | RITUAL  -2.65% s+0.00 r50
+[02:43:03] R207 t+24m | VANA  -5.59% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.90% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
+[02:44:05] R207 t+25m | VANA  -5.59% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +4.66% s+0.00 r50 | RITUAL  -2.96% s+0.00 r50
+[02:45:03] R207 t+26m | VANA  -5.59% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +4.53% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
+[02:46:03] R207 t+27m | VANA  -5.59% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.45% s+0.00 r50 | RITUAL  -3.92% s+0.00 r50
+[02:47:03] R207 t+28m | VANA  -5.49% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +5.39% s+0.00 r50 | RITUAL  -3.60% s+0.00 r50
+[02:48:03] R207 t+29m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +5.15% s+0.00 r50 | RITUAL  -3.28% s+0.00 r50
+[02:49:05] R207 t+30m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.74% s+0.00 r50 | RITUAL  -2.65% s+0.00 r50
+[02:49:05] === ROUND 207 REPORT: value $43.579 / invested $50.00 (-12.84%), round PnL +0.176$ ===
+[02:49:05] === ROUND 208 start ===
+[02:50:05] R208 t+01m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +4.99% s+0.00 r50 | RITUAL  -2.65% s+0.00 r50
+[02:51:05] R208 t+02m | VANA  -5.39% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +5.25% s+0.00 r50 | RITUAL  -2.33% s+0.00 r50
+[02:52:05] R208 t+03m | VANA  -5.69% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +5.20% s+0.00 r50 | RITUAL  -2.01% s+0.00 r50
+[02:53:05] R208 t+04m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +5.07% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
+[02:54:07] R208 t+05m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +4.77% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:55:05] R208 t+06m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +5.07% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:56:05] R208 t+07m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.36% s+0.00 r50 | RITUAL  -0.42% s+0.00 r50
+[02:57:05] R208 t+08m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.63% s+0.00 r50 | RITUAL  -0.42% s+0.00 r50
+[02:58:05] R208 t+09m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.54% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[02:59:07] R208 t+10m | VANA  -5.39% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.36% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[03:00:05] R208 t+11m | VANA  -5.59% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.52% s+0.00 r50 | RITUAL  -1.05% s+0.00 r50
+[03:01:05] R208 t+12m | VANA  -5.29% s+0.00 r50 | ELSA  -0.10% s+0.00 r50 | PIEVERSE  +6.73% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[03:02:05] R208 t+13m | VANA  -5.29% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +6.52% s+0.00 r50 | RITUAL  -1.37% s+0.00 r50
+[03:03:05] R208 t+14m | VANA  -5.29% s+0.00 r50 | ELSA  +0.72% s+0.00 r50 | PIEVERSE  +6.92% s+0.00 r50 | RITUAL  -1.69% s+0.00 r50
+[03:04:06] CLOSE LONG 1x   KRW-PIEVERSE @ 3,960.0000  ROE +6.49%  [급등 신호 매도 (2시간 +10.9% · 1시간 +6.9%, 수익 중 조기 정리)]
