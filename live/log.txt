@@ -84,3 +84,5 @@
 [12-03 00:08:49] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
 [12-03 00:15:16] DRY SELL KRW-RITUAL → 13,791원 (-8.24%) · 손절 (가격 -8%, 10초 점검)
 [12-03 00:16:37] DRY SELL KRW-EUL → 16,046원 (-8.17%) · 손절 (가격 -8%, 10초 점검)
+[12-03 00:18:29] DRY BUY KRW-RITUAL 15,741원 @ 346.0000 · 수량 45.470336 · dry-86744644
+[12-03 00:18:29] DRY BUY KRW-PIEVERSE 14,097원 @ 3,699.0000 · 수량 3.809113 · dry-d364d784

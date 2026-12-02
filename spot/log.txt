@@ -6696,3 +6696,10 @@
 [00:15:55] R202 t+28m | EUL  -7.77% s+0.00 r50 | VANA  -6.91% s+0.00 r50 | ELSA  -1.74% s+0.00 r50
 [00:16:36] CLOSE LONG 1x   KRW-EUL      @ 1,343.0000  ROE -8.11%  [손절 (가격 -8%, 10초 점검)]
 [00:16:55] R202 t+29m | VANA  -6.71% s+0.00 r50 | ELSA  -1.74% s+0.00 r50
+[00:18:24] OPEN LONG 1x   KRW-RITUAL   @ 339.0000  margin $11.15  liq 1.6950  (6시간 -31.9% 급락 → 반등 매수(현물 1배), score 31.93)
+[00:18:24] OPEN LONG 1x   KRW-PIEVERSE @ 3,715.0000  margin $10.18  liq 18.5750  (6시간 -16.0% 급락 → 반등 매수(현물 1배), score 15.95)
+[00:18:24] pump: RITUAL -31.9%, PIEVERSE -16.0%
+[00:18:24] R202 t+30m | VANA  -6.51% s+0.00 r50 | ELSA  -0.92% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50 | PIEVERSE  -0.10% s+0.00 r50
+[00:18:24] === ROUND 202 REPORT: value $44.571 / invested $50.00 (-10.86%), round PnL -1.641$ ===
+[00:18:24] === TUNE after round 202: no change · 익절/손절 후보 중 기존 기준(-2.78%)보다 0.05%p 넘게 나은 조합이 없어 유지.
+[00:18:24] === ROUND 203 start ===
