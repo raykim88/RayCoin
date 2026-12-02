@@ -19544,3 +19544,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [13:31:16] R1203 t+25m | FOLD +20.30% s+0.00 r50 | SANC -11.03% s+0.00 r50
 [13:32:19] pump skip VANA +30.9%: 30분 +14.2% 아직 가속 중 (기준 10%)
 [13:32:43] R1203 t+26m | FOLD +21.45% s+0.00 r50 | SANC  -7.93% s+0.00 r50
+[13:33:16] R1203 t+27m | FOLD +21.45% s+0.00 r50 | SANC -10.41% s+0.00 r50
