@@ -14952,3 +14952,4 @@
 [23:47:22] WATCHDOG restart aggr
 [08:47:27] === RESUME from round 1242 · 1 open positions ===
 [08:47:27] === ROUND 1242 continues at minute 10 ===
+[08:49:12] R1242 t+11m | NEAR +34.78% s+0.00 r50
