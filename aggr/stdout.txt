@@ -20110,3 +20110,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [21:08:21] R1219 t+02m | ANIME  +0.93% s+0.00 r50
 [21:09:02] CLOSE SHORT 5x  KRW-ANIME    @ 3.7700  ROE -37.56%  [손절 (가격 -6%, 10초 점검)]
 [21:09:21] R1219 t+03m | 
+[21:10:21] R1219 t+04m | 
+[21:11:21] R1219 t+05m | 
+[21:12:48] OPEN SHORT 5x  KRW-ANIME    @ 3.4600  margin $86.75  liq 4.1347  (2시간 +14.6% 급등 → 되돌림 숏 · 확신 1점(30분 +3.9%, 거래대금 563.4배, 24시간 +15.3%), score 14.57)
+[21:12:48] pump: ANIME +14.6%
+[21:12:48] R1219 t+06m | ANIME  -0.50% s+0.00 r50
