@@ -20385,3 +20385,11 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:37:50] R1226 t+01m | O  +4.20% s+0.00 r50
 [00:38:23] R1226 t+02m | O  +2.86% s+0.00 r50
 [00:39:23] R1226 t+03m | O  +4.20% s+0.00 r50
+[00:40:23] R1226 t+04m | O  +3.53% s+0.00 r50
+[00:41:23] R1226 t+05m | O  +2.86% s+0.00 r50
+[00:42:26] pump conviction KRW-RITUAL: list index out of range
+[00:42:41] pump skip SAHARA +12.9%: 30분 +13.1% 아직 가속 중 (기준 10%)
+[00:42:51] OPEN SHORT 5x  KRW-RITUAL   @ 372.0000  margin $116.58  liq 444.5400  (2시간 +13.8% 급등 → 되돌림 숏, score 13.80)
+[00:42:51] pump: RITUAL +13.8%
+[00:42:51] R1226 t+06m | O  +5.54% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[00:43:23] R1226 t+07m | O  +5.54% s+0.00 r50 | RITUAL +12.95% s+0.00 r50
