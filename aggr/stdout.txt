@@ -19691,3 +19691,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:24:18] R1207 t+18m | BARD +25.83% s+0.00 r50 | PIEVERSE +13.18% s+0.00 r50
 [15:25:18] R1207 t+19m | BARD +21.44% s+0.00 r50 | PIEVERSE  +6.16% s+0.00 r50
 [15:26:18] R1207 t+20m | BARD +21.44% s+0.00 r50 | PIEVERSE  +7.11% s+0.00 r50
+[15:27:44] R1207 t+21m | BARD +30.22% s+0.00 r50 | PIEVERSE  +5.92% s+0.00 r50
+[15:28:18] R1207 t+22m | BARD +25.83% s+0.00 r50 | PIEVERSE  +6.87% s+0.00 r50
+[15:29:18] R1207 t+23m | BARD +30.22% s+0.00 r50 | PIEVERSE  +8.18% s+0.00 r50
+[15:30:18] R1207 t+24m | BARD +25.83% s+0.00 r50 | PIEVERSE  +7.83% s+0.00 r50
+[15:31:18] R1207 t+25m | BARD +30.22% s+0.00 r50 | PIEVERSE  -0.26% s+0.00 r50
+[15:32:45] R1207 t+26m | BARD +30.22% s+0.00 r50 | PIEVERSE  -2.05% s+0.00 r50
+[15:33:18] R1207 t+27m | BARD +38.99% s+0.00 r50 | PIEVERSE -12.39% s+0.00 r50
