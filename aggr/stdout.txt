@@ -21574,3 +21574,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [17:15:12] R1259 t+06m | ALGO  -4.74% s+0.00 r50
 [17:15:44] R1259 t+07m | ALGO  -4.74% s+0.00 r50
 [17:16:44] R1259 t+08m | ALGO  -4.74% s+0.00 r50
+[17:17:44] R1259 t+09m | ALGO  -8.98% s+0.00 r50
