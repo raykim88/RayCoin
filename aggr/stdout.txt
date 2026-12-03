@@ -22075,3 +22075,10 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:19:01] CLOSE SHORT 5x  KRW-CASHCAT  @ 73.5000  ROE +12.75%  [추적 청산 (최고 +4.8%에서 2%p 반납, 10초 점검)]
 [00:19:22] CLOSE SHORT 5x  KRW-PONS     @ 146.0000  ROE +16.06%  [추적 청산 (최고 +6.0%에서 2%p 반납, 10초 점검)]
 [00:20:21] R1273 t+11m | TRUMP  -8.38% s+0.00 r50 | NEAR  -6.99% s+0.00 r50
+[00:20:50] R1273 t+12m | TRUMP  -6.19% s+0.00 r50 | NEAR  -5.61% s+0.00 r50
+[00:21:49] R1273 t+13m | TRUMP  -6.63% s+0.00 r50 | NEAR  -5.71% s+0.00 r50
+[00:22:49] R1273 t+14m | TRUMP  -7.94% s+0.00 r50 | NEAR  -6.46% s+0.00 r50
+[00:23:49] R1273 t+15m | TRUMP  -5.75% s+0.00 r50 | NEAR  -4.76% s+0.00 r50
+[00:25:19] OPEN SHORT 5x  KRW-CASHCAT  @ 74.1000  margin $147.99  liq 88.5495  (2시간 +10.1% 급등 → 되돌림 숏 · 확신 1점(30분 +1.1%, 거래대금 1.2배, 24시간 -4.9%), score 10.10)
+[00:25:19] pump: CASHCAT +10.1%
+[00:25:19] R1273 t+16m | TRUMP  -5.75% s+0.00 r50 | NEAR  -2.95% s+0.00 r50 | CASHCAT  -0.50% s+0.00 r50
