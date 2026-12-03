@@ -21992,3 +21992,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:10:18] pump: TRUMP +10.6%
 [23:10:18] R1271 t+01m | CKB +13.49% s+0.00 r50 | CASHCAT -11.85% s+0.00 r50 | TRUMP  -0.50% s+0.00 r50
 [23:10:49] R1271 t+02m | CKB +20.49% s+0.00 r50 | CASHCAT -15.40% s+0.00 r50 | TRUMP  +0.81% s+0.00 r50
+[23:11:49] R1271 t+03m | CKB +16.99% s+0.00 r50 | CASHCAT -18.24% s+0.00 r50 | TRUMP  -5.75% s+0.00 r50
+[23:12:49] R1271 t+04m | CKB +20.49% s+0.00 r50 | CASHCAT -16.11% s+0.00 r50 | TRUMP  -6.63% s+0.00 r50
+[23:13:49] R1271 t+05m | CKB +27.49% s+0.00 r50 | CASHCAT -11.14% s+0.00 r50 | TRUMP  -3.13% s+0.00 r50
+[23:14:49] CLOSE SHORT 5x  KRW-CKB      @ 1.3800  ROE +16.99%  [추적 청산 (최고 +5.6%에서 2%p 반납)]
+[23:15:17] R1271 t+06m | CASHCAT  -8.30% s+0.00 r50 | TRUMP  -0.94% s+0.00 r50
