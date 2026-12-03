@@ -22149,3 +22149,9 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [01:25:18] R1275 t+16m | TRUMP  -2.69% s+0.00 r50 | NEAR  +0.35% s+0.00 r50 | CASHCAT +20.43% s+0.00 r50
 [01:25:51] R1275 t+17m | TRUMP  -2.25% s+0.00 r50 | NEAR  -0.50% s+0.00 r50 | CASHCAT +23.13% s+0.00 r50
 [01:26:50] R1275 t+18m | TRUMP  -4.44% s+0.00 r50 | NEAR  +0.35% s+0.00 r50 | CASHCAT +23.80% s+0.00 r50
+[01:27:50] R1275 t+19m | TRUMP  -5.31% s+0.00 r50 | NEAR  +0.46% s+0.00 r50 | CASHCAT +25.83% s+0.00 r50
+[01:28:51] R1275 t+20m | TRUMP  -3.56% s+0.00 r50 | NEAR  +0.46% s+0.00 r50 | CASHCAT +23.80% s+0.00 r50
+[01:30:19] R1275 t+21m | TRUMP  -2.25% s+0.00 r50 | NEAR  -0.61% s+0.00 r50 | CASHCAT +23.13% s+0.00 r50
+[01:30:50] R1275 t+22m | TRUMP  -3.13% s+0.00 r50 | NEAR  -1.67% s+0.00 r50 | CASHCAT +23.80% s+0.00 r50
+[01:31:50] R1275 t+23m | TRUMP  -4.00% s+0.00 r50 | NEAR  -1.67% s+0.00 r50 | CASHCAT +22.45% s+0.00 r50
+[01:32:50] R1275 t+24m | TRUMP  -3.13% s+0.00 r50 | NEAR  -2.73% s+0.00 r50 | CASHCAT +23.80% s+0.00 r50
