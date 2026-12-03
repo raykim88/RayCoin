@@ -7334,3 +7334,6 @@
 [09:42:25] R221 t+19m | ANIME  +1.95% s+0.00 r50 | ELSA  +0.72% s+0.00 r50
 [09:43:53] R221 t+20m | ANIME  +1.95% s+0.00 r50 | ELSA  +0.72% s+0.00 r50
 [09:44:25] R221 t+21m | ANIME  +2.29% s+0.00 r50 | ELSA  +0.72% s+0.00 r50
+[09:45:36] === RESUME from round 221 · 2 open positions ===
+[09:45:36] === ROUND 221 continues at minute 21 ===
+[09:46:37] R221 t+22m | ANIME  +2.29% s+0.00 r50 | ELSA  +0.72% s+0.00 r50

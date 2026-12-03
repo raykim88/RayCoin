@@ -21042,3 +21042,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:43:55] pump: SANC +17.8%, CP +10.1%
 [09:43:55] R1244 t+06m | NEAR +32.81% s+0.00 r50 | AXIS  -0.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | SANC  -0.50% s+0.00 r50
 [09:44:29] R1244 t+07m | NEAR +33.35% s+0.00 r50 | AXIS  +4.00% s+0.00 r50 | RITUAL  -6.09% s+0.00 r50 | SANC  -3.54% s+0.00 r50
+[09:45:36] === RESUME from round 1244 · 4 open positions ===
+[09:45:36] === ROUND 1244 continues at minute 7 ===
+[09:46:37] R1244 t+08m | NEAR +32.48% s+0.00 r50 | AXIS  +9.01% s+0.00 r50 | SANC  -8.41% s+0.00 r50 | RITUAL  -1.90% s+0.00 r50
