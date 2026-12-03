@@ -21448,3 +21448,16 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:30:12] pump: SANC +18.3%, RITUAL +8.2%
 [15:30:12] R1255 t+21m | SANC  -0.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
 [15:30:42] R1255 t+22m | SANC  -3.73% s+0.00 r50 | RITUAL -10.65% s+0.00 r50
+[15:31:42] R1255 t+23m | SANC  -5.88% s+0.00 r50 | RITUAL  -3.40% s+0.00 r50
+[15:32:42] R1255 t+24m | SANC  -5.88% s+0.00 r50 | RITUAL  +3.85% s+0.00 r50
+[15:33:42] R1255 t+25m | SANC  -3.73% s+0.00 r50 | RITUAL  +6.75% s+0.00 r50
+[15:35:11] R1255 t+26m | SANC  -6.96% s+0.00 r50 | RITUAL  +6.75% s+0.00 r50
+[15:35:42] R1255 t+27m | SANC  -3.73% s+0.00 r50 | RITUAL  +3.85% s+0.00 r50
+[15:36:42] R1255 t+28m | SANC  +0.58% s+0.00 r50 | RITUAL  +0.95% s+0.00 r50
+[15:37:42] R1255 t+29m | SANC  -0.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[15:38:42] R1255 t+30m | SANC  -0.50% s+0.00 r50 | RITUAL  +5.30% s+0.00 r50
+[15:38:42] === ROUND 1255 REPORT: value $563.113 / invested $50.00 (+1026.23%), round PnL +7.205$ ===
+[15:38:42] === ROUND 1256 start ===
+[15:40:09] R1256 t+01m | SANC  -1.04% s+0.00 r50 | RITUAL  -3.40% s+0.00 r50
+[15:40:42] R1256 t+02m | SANC  -1.04% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[15:41:42] R1256 t+03m | SANC  +0.58% s+0.00 r50 | RITUAL  +3.85% s+0.00 r50
