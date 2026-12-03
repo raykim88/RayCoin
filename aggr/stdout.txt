@@ -21474,3 +21474,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [15:52:42] R1256 t+14m | SANC -25.24% s+0.00 r50 | RITUAL +14.00% s+0.00 r50
 [15:53:42] CLOSE SHORT 5x  KRW-SANC     @ 98.8000  ROE -31.70%  [손절 (가격 -6%)]
 [15:53:42] R1256 t+15m | RITUAL +16.90% s+0.00 r50
+[15:55:11] OPEN SHORT 5x  KRW-SANC     @ 97.9000  margin $138.99  liq 116.9905  (2시간 +23.3% 급등 → 되돌림 숏 · 확신 2점(30분 +3.7%, 거래대금 7.9배, 24시간 +32.3%), score 23.30)
+[15:55:11] pump: SANC +23.3%
+[15:55:11] R1256 t+16m | RITUAL +31.40% s+0.00 r50 | SANC  -0.50% s+0.00 r50
