@@ -8075,3 +8075,21 @@
 [20:56:05] R243 t+21m | PONS  -3.64% s+0.00 r50 | RITUAL  -4.94% s+0.00 r50 | MEME2  -7.48% s+0.00 r50 | CASHCAT  -4.89% s+0.00 r50
 [20:56:36] CLOSE LONG 1x   KRW-MEME2    @ 0.6430  ROE -8.76%  [손절 (가격 -8%, 10초 점검)]
 [20:57:05] R243 t+22m | PONS  -3.64% s+0.00 r50 | RITUAL  -4.94% s+0.00 r50 | CASHCAT  -4.89% s+0.00 r50
+[20:58:04] R243 t+23m | PONS  -3.64% s+0.00 r50 | RITUAL  -4.60% s+0.00 r50 | CASHCAT  -4.74% s+0.00 r50
+[20:59:04] R243 t+24m | PONS  -3.64% s+0.00 r50 | RITUAL  -5.63% s+0.00 r50 | CASHCAT  -4.74% s+0.00 r50
+[21:00:35] R243 t+25m | PONS  -3.64% s+0.00 r50 | RITUAL  -4.94% s+0.00 r50 | CASHCAT  -4.89% s+0.00 r50
+[21:01:05] R243 t+26m | PONS  -2.94% s+0.00 r50 | RITUAL  -5.29% s+0.00 r50 | CASHCAT  -4.89% s+0.00 r50
+[21:02:04] R243 t+27m | PONS  -3.64% s+0.00 r50 | RITUAL  -5.63% s+0.00 r50 | CASHCAT  -4.29% s+0.00 r50
+[21:03:04] R243 t+28m | PONS  -3.64% s+0.00 r50 | RITUAL  -5.98% s+0.00 r50 | CASHCAT  -4.14% s+0.00 r50
+[21:04:04] R243 t+29m | PONS  -2.94% s+0.00 r50 | RITUAL  -6.33% s+0.00 r50 | CASHCAT  -3.54% s+0.00 r50
+[21:05:37] R243 t+30m | PONS  -2.23% s+0.00 r50 | RITUAL  -7.71% s+0.00 r50 | CASHCAT  -3.54% s+0.00 r50
+[21:05:37] === ROUND 243 REPORT: value $40.317 / invested $50.00 (-19.37%), round PnL -0.938$ ===
+[21:05:37] === ROUND 244 start ===
+[21:06:38] R244 t+01m | PONS  -3.64% s+0.00 r50 | RITUAL  -6.67% s+0.00 r50 | CASHCAT  -5.04% s+0.00 r50
+[21:07:37] R244 t+02m | PONS  -3.64% s+0.00 r50 | RITUAL  -6.67% s+0.00 r50 | CASHCAT  -5.34% s+0.00 r50
+[21:08:37] R244 t+03m | PONS  -3.64% s+0.00 r50 | RITUAL  -7.36% s+0.00 r50 | CASHCAT  -5.19% s+0.00 r50
+[21:09:37] R244 t+04m | PONS  -4.35% s+0.00 r50 | RITUAL  -7.71% s+0.00 r50 | CASHCAT  -5.19% s+0.00 r50
+[21:09:48] CLOSE LONG 1x   KRW-RITUAL   @ 265.0000  ROE -8.40%  [손절 (가격 -8%, 10초 점검)]
+[21:10:37] === OVERRIDE spot-2p: {'pump_pause': [False, True]}
+[21:10:39] R244 t+05m | PONS  -5.06% s+0.00 r50 | CASHCAT  -4.44% s+0.00 r50
+[21:11:37] R244 t+06m | PONS  -4.35% s+0.00 r50 | CASHCAT  -3.69% s+0.00 r50
