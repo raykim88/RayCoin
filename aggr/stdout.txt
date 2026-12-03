@@ -21168,3 +21168,13 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [11:31:38] R1247 t+23m | NEAR +35.87% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  +4.98% s+0.00 r50 | RITUAL -11.32% s+0.00 r50
 [11:32:38] R1247 t+24m | NEAR +35.87% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  +4.98% s+0.00 r50 | RITUAL  -7.26% s+0.00 r50
 [11:33:38] R1247 t+25m | NEAR +35.98% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  +4.98% s+0.00 r50 | RITUAL  -7.26% s+0.00 r50
+[11:34:38] R1247 t+26m | NEAR +35.76% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  +6.19% s+0.00 r50 | RITUAL  -5.91% s+0.00 r50
+[11:35:38] R1247 t+27m | NEAR +36.20% s+0.00 r50 | AXIS  -0.50% s+0.00 r50 | SANC  +9.24% s+0.00 r50 | RITUAL  -5.91% s+0.00 r50
+[11:36:38] R1247 t+28m | NEAR +35.87% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  +8.63% s+0.00 r50 | RITUAL  -4.56% s+0.00 r50
+[11:37:38] R1247 t+29m | NEAR +34.56% s+0.00 r50 | AXIS  -0.50% s+0.00 r50 | SANC  +9.24% s+0.00 r50 | RITUAL  -4.56% s+0.00 r50
+[11:38:38] R1247 t+30m | NEAR +35.22% s+0.00 r50 | AXIS  +0.00% s+0.00 r50 | SANC  +8.63% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[11:38:38] === ROUND 1247 REPORT: value $503.742 / invested $50.00 (+907.48%), round PnL +0.477$ ===
+[11:38:38] === ROUND 1248 start ===
+[11:39:39] R1248 t+01m | NEAR +35.22% s+0.00 r50 | AXIS  +8.51% s+0.00 r50 | SANC  +8.63% s+0.00 r50 | RITUAL  -1.85% s+0.00 r50
+[11:40:39] R1248 t+02m | NEAR +35.22% s+0.00 r50 | AXIS  +4.50% s+0.00 r50 | SANC  +7.41% s+0.00 r50 | RITUAL  -4.56% s+0.00 r50
+[11:41:39] R1248 t+03m | NEAR +34.01% s+0.00 r50 | AXIS  +4.50% s+0.00 r50 | SANC  +7.41% s+0.00 r50 | RITUAL  +3.56% s+0.00 r50
