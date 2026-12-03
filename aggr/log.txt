@@ -15658,3 +15658,11 @@
 [18:35:44] R1261 t+27m | 
 [18:36:44] R1261 t+28m | 
 [18:37:44] R1261 t+29m | 
+[18:38:44] R1261 t+30m | 
+[18:38:44] === ROUND 1261 REPORT: value $630.134 / invested $50.00 (+1160.27%), round PnL +17.797$ ===
+[18:38:44] === ROUND 1262 start ===
+[18:39:48] pump conviction KRW-MEME2: list index out of range
+[18:40:15] OPEN SHORT 5x  KRW-MEME2    @ 0.7240  margin $157.53  liq 0.8652  (1시간 +9.2% 급등 → 되돌림 숏, score 9.20)
+[18:40:15] pump: MEME2 +9.2%
+[18:40:15] R1262 t+01m | MEME2  -0.50% s+0.00 r50
+[18:40:45] R1262 t+02m | MEME2  +5.72% s+0.00 r50
