@@ -21034,3 +21034,6 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:38:56] pump: RITUAL +11.5%
 [09:38:56] R1244 t+01m | NEAR +31.27% s+0.00 r50 | CP -20.07% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
 [09:39:29] R1244 t+02m | NEAR +30.73% s+0.00 r50 | CP -19.46% s+0.00 r50 | AXIS  +1.50% s+0.00 r50 | RITUAL  -8.88% s+0.00 r50
+[09:40:29] R1244 t+03m | NEAR +30.83% s+0.00 r50 | CP -23.74% s+0.00 r50 | AXIS  -0.50% s+0.00 r50 | RITUAL  -6.09% s+0.00 r50
+[09:41:10] CLOSE SHORT 5x  KRW-CP       @ 8.6900  ROE -31.69%  [손절 (가격 -6%, 10초 점검)]
+[09:41:29] R1244 t+04m | NEAR +31.60% s+0.00 r50 | AXIS  -0.50% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
