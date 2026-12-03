@@ -22083,3 +22083,39 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:25:19] pump: CASHCAT +10.1%
 [00:25:19] R1273 t+16m | TRUMP  -5.75% s+0.00 r50 | NEAR  -2.95% s+0.00 r50 | CASHCAT  -0.50% s+0.00 r50
 [00:25:50] R1273 t+17m | TRUMP  -7.07% s+0.00 r50 | NEAR  -1.99% s+0.00 r50 | CASHCAT  -1.18% s+0.00 r50
+[00:26:50] R1273 t+18m | TRUMP  -8.82% s+0.00 r50 | NEAR  -3.27% s+0.00 r50 | CASHCAT  -1.18% s+0.00 r50
+[00:27:50] R1273 t+19m | TRUMP -11.44% s+0.00 r50 | NEAR  -3.58% s+0.00 r50 | CASHCAT  +0.17% s+0.00 r50
+[00:28:49] R1273 t+20m | TRUMP -14.51% s+0.00 r50 | NEAR  -6.56% s+0.00 r50 | CASHCAT  +4.23% s+0.00 r50
+[00:30:16] R1273 t+21m | TRUMP  -8.38% s+0.00 r50 | NEAR  -5.39% s+0.00 r50 | CASHCAT  +3.55% s+0.00 r50
+[00:30:49] R1273 t+22m | TRUMP  -8.38% s+0.00 r50 | NEAR  -9.33% s+0.00 r50 | CASHCAT  +3.55% s+0.00 r50
+[00:31:50] R1273 t+23m | TRUMP  -9.25% s+0.00 r50 | NEAR  -7.42% s+0.00 r50 | CASHCAT  +2.88% s+0.00 r50
+[00:32:50] R1273 t+24m | TRUMP  -9.69% s+0.00 r50 | NEAR  -9.44% s+0.00 r50 | CASHCAT  +1.52% s+0.00 r50
+[00:33:50] R1273 t+25m | TRUMP -10.13% s+0.00 r50 | NEAR  -7.20% s+0.00 r50 | CASHCAT  +1.52% s+0.00 r50
+[00:35:18] R1273 t+26m | TRUMP -12.32% s+0.00 r50 | NEAR  -8.59% s+0.00 r50 | CASHCAT  -0.50% s+0.00 r50
+[00:35:49] R1273 t+27m | TRUMP  -7.94% s+0.00 r50 | NEAR  -5.08% s+0.00 r50 | CASHCAT  +2.20% s+0.00 r50
+[00:36:50] R1273 t+28m | TRUMP -10.13% s+0.00 r50 | NEAR  -3.37% s+0.00 r50 | CASHCAT  +0.17% s+0.00 r50
+[00:37:49] R1273 t+29m | TRUMP -10.57% s+0.00 r50 | NEAR  -1.99% s+0.00 r50 | CASHCAT  +1.52% s+0.00 r50
+[00:38:49] R1273 t+30m | TRUMP  -6.63% s+0.00 r50 | NEAR  -1.46% s+0.00 r50 | CASHCAT  +5.58% s+0.00 r50
+[00:38:50] === ROUND 1273 REPORT: value $601.102 / invested $50.00 (+1102.20%), round PnL -20.882$ ===
+[00:38:50] === ROUND 1274 start ===
+[00:40:17] R1274 t+01m | TRUMP  -8.38% s+0.00 r50 | NEAR  -2.10% s+0.00 r50 | CASHCAT  +7.60% s+0.00 r50
+[00:40:50] R1274 t+02m | TRUMP  -9.25% s+0.00 r50 | NEAR  -3.90% s+0.00 r50 | CASHCAT  +6.25% s+0.00 r50
+[00:41:50] R1274 t+03m | TRUMP -10.57% s+0.00 r50 | NEAR  -5.39% s+0.00 r50 | CASHCAT  +5.58% s+0.00 r50
+[00:42:50] R1274 t+04m | TRUMP  -9.25% s+0.00 r50 | NEAR  -4.33% s+0.00 r50 | CASHCAT  +9.63% s+0.00 r50
+[00:43:50] R1274 t+05m | TRUMP -10.13% s+0.00 r50 | NEAR  -5.71% s+0.00 r50 | CASHCAT  +7.60% s+0.00 r50
+[00:45:21] R1274 t+06m | TRUMP -11.88% s+0.00 r50 | NEAR  -5.61% s+0.00 r50 | CASHCAT  +4.90% s+0.00 r50
+[00:45:50] R1274 t+07m | TRUMP  -8.82% s+0.00 r50 | NEAR  -4.44% s+0.00 r50 | CASHCAT  +6.25% s+0.00 r50
+[00:46:50] R1274 t+08m | TRUMP  -7.07% s+0.00 r50 | NEAR  -6.25% s+0.00 r50 | CASHCAT  +8.28% s+0.00 r50
+[00:47:50] R1274 t+09m | TRUMP  -6.19% s+0.00 r50 | NEAR  -6.99% s+0.00 r50 | CASHCAT +10.98% s+0.00 r50
+[00:48:50] R1274 t+10m | TRUMP  -5.31% s+0.00 r50 | NEAR  -6.99% s+0.00 r50 | CASHCAT +11.65% s+0.00 r50
+[00:50:19] R1274 t+11m | TRUMP  -6.63% s+0.00 r50 | NEAR  -6.03% s+0.00 r50 | CASHCAT +11.65% s+0.00 r50
+[00:50:50] R1274 t+12m | TRUMP  -6.19% s+0.00 r50 | NEAR  -3.90% s+0.00 r50 | CASHCAT +15.03% s+0.00 r50
+[00:51:50] R1274 t+13m | TRUMP  -7.94% s+0.00 r50 | NEAR  -5.08% s+0.00 r50 | CASHCAT +13.68% s+0.00 r50
+[00:52:50] R1274 t+14m | TRUMP  -8.82% s+0.00 r50 | NEAR  -6.67% s+0.00 r50 | CASHCAT +10.98% s+0.00 r50
+[00:53:50] R1274 t+15m | TRUMP -10.13% s+0.00 r50 | NEAR  -6.14% s+0.00 r50 | CASHCAT +12.33% s+0.00 r50
+[00:55:19] R1274 t+16m | TRUMP -10.13% s+0.00 r50 | NEAR  -8.80% s+0.00 r50 | CASHCAT +12.33% s+0.00 r50
+[00:55:50] R1274 t+17m | TRUMP -12.32% s+0.00 r50 | NEAR  -7.20% s+0.00 r50 | CASHCAT +12.33% s+0.00 r50
+[00:56:50] R1274 t+18m | TRUMP -10.13% s+0.00 r50 | NEAR  -8.16% s+0.00 r50 | CASHCAT +12.33% s+0.00 r50
+[00:57:50] R1274 t+19m | TRUMP -11.88% s+0.00 r50 | NEAR  -7.10% s+0.00 r50 | CASHCAT +12.33% s+0.00 r50
+[00:58:50] R1274 t+20m | TRUMP -13.19% s+0.00 r50 | NEAR  -8.90% s+0.00 r50 | CASHCAT +11.65% s+0.00 r50
+[01:00:18] R1274 t+21m | TRUMP  -9.25% s+0.00 r50 | NEAR  -8.90% s+0.00 r50 | CASHCAT +11.65% s+0.00 r50
