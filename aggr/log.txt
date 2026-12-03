@@ -15061,3 +15061,11 @@
 [10:06:37] R1244 t+28m | NEAR +33.68% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  -9.63% s+0.00 r50 | RITUAL -25.65% s+0.00 r50
 [10:06:57] CLOSE SHORT 5x  KRW-RITUAL   @ 385.0000  ROE -38.23%  [손절 (가격 -6%, 10초 점검)]
 [10:07:37] R1244 t+29m | NEAR +33.68% s+0.00 r50 | AXIS  -5.50% s+0.00 r50 | SANC  -3.54% s+0.00 r50
+[10:08:37] R1244 t+30m | NEAR +33.79% s+0.00 r50 | AXIS  +1.00% s+0.00 r50 | SANC  -6.59% s+0.00 r50
+[10:08:37] === ROUND 1244 REPORT: value $479.516 / invested $50.00 (+859.03%), round PnL -42.130$ ===
+[10:08:37] === TUNE after round 1244: {'sl': [-10.0, -12.0], 'hard': [-20.0, -24.0], 'steep': [0.4, 0.3]} · 지난 1시간 7개 코인의 1분 경로로 시험해 보니 익절 +15% / 손절 -12%가 평균 +2.83%로 기존 기준(+1.68%)보다 좋음.
+[10:08:37] === ROUND 1245 start ===
+[10:09:40] pump conviction KRW-RITUAL: list index out of range
+[10:10:04] OPEN SHORT 5x  KRW-RITUAL   @ 379.0000  margin $51.83  liq 452.9050  (2시간 +11.5% 급등 → 되돌림 숏, score 11.47)
+[10:10:04] pump: RITUAL +11.5%
+[10:10:04] R1245 t+01m | NEAR +34.45% s+0.00 r50 | AXIS  +1.00% s+0.00 r50 | SANC  -7.80% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
