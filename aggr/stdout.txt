@@ -21485,3 +21485,8 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [16:00:42] R1256 t+22m | RITUAL +37.20% s+0.00 r50 | SANC +27.09% s+0.00 r50
 [16:01:42] CLOSE SHORT 5x  KRW-RITUAL   @ 317.0000  ROE +40.10%  [익절 (가격 +8%)]
 [16:01:42] R1256 t+23m | SANC +25.56% s+0.00 r50
+[16:02:42] R1256 t+24m | SANC +24.03% s+0.00 r50
+[16:03:42] R1256 t+25m | SANC +25.56% s+0.00 r50
+[16:05:11] R1256 t+26m | SANC +27.60% s+0.00 r50
+[16:05:42] R1256 t+27m | SANC +30.16% s+0.00 r50
+[16:06:42] R1256 t+28m | SANC +24.54% s+0.00 r50
