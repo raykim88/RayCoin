@@ -22223,3 +22223,16 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [02:31:51] R1277 t+23m | TRUMP  -0.94% s+0.00 r50 | NEAR  +8.12% s+0.00 r50 | CASHCAT +27.18% s+0.00 r50 | O  +9.46% s+0.00 r50
 [02:32:51] R1277 t+24m | TRUMP  +0.81% s+0.00 r50 | NEAR +10.14% s+0.00 r50 | CASHCAT +27.85% s+0.00 r50 | O +11.32% s+0.00 r50
 [02:33:51] R1277 t+25m | TRUMP  -0.06% s+0.00 r50 | NEAR  +9.29% s+0.00 r50 | CASHCAT +29.20% s+0.00 r50 | O +10.70% s+0.00 r50
+[02:34:51] R1277 t+26m | TRUMP  -0.06% s+0.00 r50 | NEAR  +9.82% s+0.00 r50 | CASHCAT +29.20% s+0.00 r50 | O +13.81% s+0.00 r50
+[02:35:51] R1277 t+27m | TRUMP  +1.25% s+0.00 r50 | NEAR  +9.71% s+0.00 r50 | CASHCAT +30.55% s+0.00 r50 | O +13.81% s+0.00 r50
+[02:36:51] R1277 t+28m | TRUMP  +1.25% s+0.00 r50 | NEAR +10.99% s+0.00 r50 | CASHCAT +31.91% s+0.00 r50 | O +13.81% s+0.00 r50
+[02:37:51] R1277 t+29m | TRUMP  +2.56% s+0.00 r50 | NEAR +11.52% s+0.00 r50 | CASHCAT +31.23% s+0.00 r50 | O +13.81% s+0.00 r50
+[02:38:51] R1277 t+30m | TRUMP  +3.88% s+0.00 r50 | NEAR +11.84% s+0.00 r50 | CASHCAT +35.28% s+0.00 r50 | O +13.81% s+0.00 r50
+[02:38:51] === ROUND 1277 REPORT: value $702.512 / invested $50.00 (+1305.02%), round PnL +65.050$ ===
+[02:38:51] === ROUND 1278 start ===
+[02:39:52] R1278 t+01m | TRUMP  +3.00% s+0.00 r50 | NEAR  +9.50% s+0.00 r50 | CASHCAT +35.28% s+0.00 r50 | O +12.57% s+0.00 r50
+[02:40:52] R1278 t+02m | TRUMP  +3.00% s+0.00 r50 | NEAR  +9.50% s+0.00 r50 | CASHCAT +29.88% s+0.00 r50 | O +12.57% s+0.00 r50
+[02:41:52] R1278 t+03m | TRUMP  +3.00% s+0.00 r50 | NEAR +10.35% s+0.00 r50 | CASHCAT +29.88% s+0.00 r50 | O +16.92% s+0.00 r50
+[02:42:52] === RESUME from round 1278 · 4 open positions ===
+[02:42:52] === ROUND 1278 continues at minute 3 ===
+[02:43:55] R1278 t+04m | CASHCAT +35.28% s+0.00 r50 | O +14.43% s+0.00 r50 | NEAR  +7.27% s+0.00 r50 | TRUMP  +1.69% s+0.00 r50
