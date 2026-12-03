@@ -21596,3 +21596,5 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [17:35:13] pump: ALGO +17.4%
 [17:35:13] R1259 t+26m | ALGO  -0.50% s+0.00 r50
 [17:35:44] R1259 t+27m | ALGO  +3.41% s+0.00 r50
+[17:36:44] R1259 t+28m | ALGO  -0.50% s+0.00 r50
+[17:37:44] R1259 t+29m | ALGO  -0.50% s+0.00 r50
