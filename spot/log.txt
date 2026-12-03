@@ -8055,3 +8055,18 @@
 [20:31:02] R242 t+26m | PONS  -5.06% s+0.00 r50 | RITUAL  -1.83% s+0.00 r50 | MEME2  -6.77% s+0.00 r50 | CASHCAT  -5.04% s+0.00 r50
 [20:32:02] R242 t+27m | PONS  -5.06% s+0.00 r50 | RITUAL  -2.52% s+0.00 r50 | MEME2  -6.49% s+0.00 r50 | CASHCAT  -4.14% s+0.00 r50
 [20:33:02] R242 t+28m | PONS  -5.06% s+0.00 r50 | RITUAL  -1.48% s+0.00 r50 | MEME2  -6.06% s+0.00 r50 | CASHCAT  -3.24% s+0.00 r50
+[20:34:02] R242 t+29m | PONS  -5.06% s+0.00 r50 | RITUAL  +0.94% s+0.00 r50 | MEME2  -6.06% s+0.00 r50 | CASHCAT  -2.79% s+0.00 r50
+[20:35:04] R242 t+30m | PONS  -6.48% s+0.00 r50 | RITUAL  +0.59% s+0.00 r50 | MEME2  -4.93% s+0.00 r50 | CASHCAT  -2.34% s+0.00 r50
+[20:35:04] === ROUND 242 REPORT: value $41.256 / invested $50.00 (-17.49%), round PnL -1.016$ ===
+[20:35:04] === TUNE after round 242: no change · 익절/손절 후보 중 기존 기준(-2.22%)보다 0.05%p 넘게 나은 조합이 없어 유지.
+[20:35:04] === ROUND 243 start ===
+[20:36:05] R243 t+01m | PONS  -6.48% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50 | MEME2  -5.50% s+0.00 r50 | CASHCAT  -2.34% s+0.00 r50
+[20:37:04] R243 t+02m | PONS  -6.48% s+0.00 r50 | RITUAL  -0.45% s+0.00 r50 | MEME2  -6.35% s+0.00 r50 | CASHCAT  -3.24% s+0.00 r50
+[20:38:04] R243 t+03m | PONS  -6.48% s+0.00 r50 | RITUAL  +0.25% s+0.00 r50 | MEME2  -6.49% s+0.00 r50 | CASHCAT  -3.84% s+0.00 r50
+[20:39:05] R243 t+04m | PONS  -5.06% s+0.00 r50 | RITUAL  +0.25% s+0.00 r50 | MEME2  -6.63% s+0.00 r50 | CASHCAT  -4.44% s+0.00 r50
+[20:40:07] R243 t+05m | PONS  -5.77% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50 | MEME2  -6.49% s+0.00 r50 | CASHCAT  -4.14% s+0.00 r50
+[20:41:04] R243 t+06m | PONS  -5.77% s+0.00 r50 | RITUAL  -2.17% s+0.00 r50 | MEME2  -5.92% s+0.00 r50 | CASHCAT  -3.69% s+0.00 r50
+[20:42:05] R243 t+07m | PONS  -5.77% s+0.00 r50 | RITUAL  -1.14% s+0.00 r50 | MEME2  -6.63% s+0.00 r50 | CASHCAT  -3.39% s+0.00 r50
+[20:43:05] R243 t+08m | PONS  -5.06% s+0.00 r50 | RITUAL  -0.10% s+0.00 r50 | MEME2  -5.78% s+0.00 r50 | CASHCAT  -3.84% s+0.00 r50
+[20:44:05] R243 t+09m | PONS  -5.06% s+0.00 r50 | RITUAL  -0.45% s+0.00 r50 | MEME2  -5.78% s+0.00 r50 | CASHCAT  -3.69% s+0.00 r50
+[20:45:06] R243 t+10m | PONS  -5.06% s+0.00 r50 | RITUAL  -0.79% s+0.00 r50 | MEME2  -6.06% s+0.00 r50 | CASHCAT  -3.24% s+0.00 r50
