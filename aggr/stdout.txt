@@ -21499,3 +21499,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [16:10:11] OPEN SHORT 5x  KRW-SANC     @ 94.8000  margin $148.77  liq 113.2860  (2시간 +12.4% 급등 → 되돌림 숏 · 확신 0점(30분 +1.2%, 거래대금 8.1배, 24시간 +28.4%), score 12.38)
 [16:10:11] pump: SANC +12.4%
 [16:10:11] R1257 t+01m | SANC  -0.50% s+0.00 r50
+[16:10:43] R1257 t+02m | SANC  +4.78% s+0.00 r50
