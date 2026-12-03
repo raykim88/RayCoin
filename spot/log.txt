@@ -8032,3 +8032,20 @@
 [20:10:35] OPEN LONG 1x   KRW-CASHCAT  @ 66.8000  margin $10.52  liq 0.3340  (6시간 -16.3% 급락 → 반등 매수(현물 1배), score 16.29)
 [20:10:35] pump: CASHCAT -16.3%
 [20:10:35] R242 t+05m | PONS  -5.77% s+0.00 r50 | RITUAL  +3.36% s+0.00 r50 | MEME2  -2.80% s+0.00 r50 | CASHCAT  -0.10% s+0.00 r50
+[20:11:02] R242 t+06m | PONS  -5.77% s+0.00 r50 | RITUAL  +3.01% s+0.00 r50 | MEME2  -3.08% s+0.00 r50 | CASHCAT  +0.05% s+0.00 r50
+[20:12:02] R242 t+07m | PONS  -5.77% s+0.00 r50 | RITUAL  +2.67% s+0.00 r50 | MEME2  -2.94% s+0.00 r50 | CASHCAT  -0.25% s+0.00 r50
+[20:13:02] R242 t+08m | PONS  -5.77% s+0.00 r50 | RITUAL  +2.67% s+0.00 r50 | MEME2  -2.09% s+0.00 r50 | CASHCAT  +0.35% s+0.00 r50
+[20:14:02] R242 t+09m | PONS  -5.77% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -2.23% s+0.00 r50 | CASHCAT  +0.35% s+0.00 r50
+[20:15:04] R242 t+10m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -2.51% s+0.00 r50 | CASHCAT  -0.10% s+0.00 r50
+[20:16:02] R242 t+11m | PONS  -4.35% s+0.00 r50 | RITUAL  +1.63% s+0.00 r50 | MEME2  -3.51% s+0.00 r50 | CASHCAT  +0.50% s+0.00 r50
+[20:17:02] R242 t+12m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -3.37% s+0.00 r50 | CASHCAT  +0.20% s+0.00 r50
+[20:18:02] R242 t+13m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -3.51% s+0.00 r50 | CASHCAT  -1.45% s+0.00 r50
+[20:19:02] R242 t+14m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.63% s+0.00 r50 | MEME2  -4.64% s+0.00 r50 | CASHCAT  -4.14% s+0.00 r50
+[20:20:04] R242 t+15m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -3.51% s+0.00 r50 | CASHCAT  -2.94% s+0.00 r50
+[20:21:02] R242 t+16m | PONS  -4.35% s+0.00 r50 | RITUAL  +2.67% s+0.00 r50 | MEME2  -4.64% s+0.00 r50 | CASHCAT  -4.14% s+0.00 r50
+[20:22:02] R242 t+17m | PONS  -5.06% s+0.00 r50 | RITUAL  +2.67% s+0.00 r50 | MEME2  -5.35% s+0.00 r50 | CASHCAT  -5.79% s+0.00 r50
+[20:23:02] R242 t+18m | PONS  -5.06% s+0.00 r50 | RITUAL  +2.32% s+0.00 r50 | MEME2  -5.07% s+0.00 r50 | CASHCAT  -6.68% s+0.00 r50
+[20:24:02] R242 t+19m | PONS  -5.77% s+0.00 r50 | RITUAL  +2.32% s+0.00 r50 | MEME2  -7.06% s+0.00 r50 | CASHCAT  -6.83% s+0.00 r50
+[20:25:04] R242 t+20m | PONS  -5.77% s+0.00 r50 | RITUAL  +1.28% s+0.00 r50 | MEME2  -6.49% s+0.00 r50 | CASHCAT  -6.24% s+0.00 r50
+[20:26:02] R242 t+21m | PONS  -5.77% s+0.00 r50 | RITUAL  +1.98% s+0.00 r50 | MEME2  -5.92% s+0.00 r50 | CASHCAT  -5.49% s+0.00 r50
+[20:27:02] R242 t+22m | PONS  -5.06% s+0.00 r50 | RITUAL  +1.63% s+0.00 r50 | MEME2  -5.35% s+0.00 r50 | CASHCAT  -5.64% s+0.00 r50
