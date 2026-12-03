@@ -21236,3 +21236,12 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [12:30:39] R1249 t+22m | AXIS  +3.00% s+0.00 r50 | RITUAL  +4.91% s+0.00 r50 | BIGTIME +23.59% s+0.00 r50
 [12:31:40] R1249 t+23m | AXIS  +3.00% s+0.00 r50 | RITUAL  +2.20% s+0.00 r50 | BIGTIME +24.39% s+0.00 r50
 [12:32:39] R1249 t+24m | AXIS  +3.00% s+0.00 r50 | RITUAL  +4.91% s+0.00 r50 | BIGTIME +23.59% s+0.00 r50
+[12:33:39] R1249 t+25m | AXIS  +3.00% s+0.00 r50 | RITUAL  +3.56% s+0.00 r50 | BIGTIME +26.80% s+0.00 r50
+[12:35:07] R1249 t+26m | AXIS  +3.00% s+0.00 r50 | RITUAL  +2.20% s+0.00 r50 | BIGTIME +26.80% s+0.00 r50
+[12:35:39] R1249 t+27m | AXIS  +2.50% s+0.00 r50 | RITUAL  -4.56% s+0.00 r50 | BIGTIME +27.60% s+0.00 r50
+[12:36:39] R1249 t+28m | AXIS  +3.00% s+0.00 r50 | RITUAL  -1.85% s+0.00 r50 | BIGTIME +25.20% s+0.00 r50
+[12:37:39] R1249 t+29m | AXIS  +3.00% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | BIGTIME +21.98% s+0.00 r50
+[12:38:40] R1249 t+30m | AXIS  +3.00% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50 | BIGTIME +20.38% s+0.00 r50
+[12:38:40] === ROUND 1249 REPORT: value $527.244 / invested $50.00 (+954.49%), round PnL +22.311$ ===
+[12:38:40] === ROUND 1250 start ===
+[12:38:50] CLOSE SHORT 5x  KRW-BIGTIME  @ 5.9900  ROE +18.77%  [추적 청산 (최고 +5.9%에서 2%p 반납, 10초 점검)]
