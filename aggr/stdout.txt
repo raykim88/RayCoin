@@ -22073,3 +22073,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [00:17:49] R1273 t+09m | TRUMP  -4.88% s+0.00 r50 | NEAR  -5.08% s+0.00 r50 | CASHCAT +15.40% s+0.00 r50 | PONS +22.69% s+0.00 r50
 [00:18:50] R1273 t+10m | TRUMP  -5.31% s+0.00 r50 | NEAR  -6.67% s+0.00 r50 | CASHCAT +15.40% s+0.00 r50 | PONS +19.38% s+0.00 r50
 [00:19:01] CLOSE SHORT 5x  KRW-CASHCAT  @ 73.5000  ROE +12.75%  [추적 청산 (최고 +4.8%에서 2%p 반납, 10초 점검)]
+[00:19:22] CLOSE SHORT 5x  KRW-PONS     @ 146.0000  ROE +16.06%  [추적 청산 (최고 +6.0%에서 2%p 반납, 10초 점검)]
