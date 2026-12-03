@@ -21941,3 +21941,13 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [22:35:17] pump: CKB +12.9%
 [22:35:17] R1269 t+26m | ALGO  +2.95% s+0.00 r50 | RITUAL +23.57% s+0.00 r50 | CKB  -0.50% s+0.00 r50
 [22:35:48] R1269 t+27m | ALGO  +2.95% s+0.00 r50 | RITUAL +20.13% s+0.00 r50 | CKB  -4.10% s+0.00 r50
+[22:36:48] R1269 t+28m | ALGO  +2.95% s+0.00 r50 | RITUAL +21.85% s+0.00 r50 | CKB  +3.10% s+0.00 r50
+[22:37:48] R1269 t+29m | ALGO  -0.50% s+0.00 r50 | RITUAL +27.00% s+0.00 r50 | CKB  +3.10% s+0.00 r50
+[22:38:48] R1269 t+30m | ALGO  -0.50% s+0.00 r50 | RITUAL +28.72% s+0.00 r50 | CKB  -0.50% s+0.00 r50
+[22:38:48] === ROUND 1269 REPORT: value $606.153 / invested $50.00 (+1112.31%), round PnL +22.355$ ===
+[22:38:48] === ROUND 1270 start ===
+[22:40:16] R1270 t+01m | ALGO  +2.95% s+0.00 r50 | RITUAL +27.00% s+0.00 r50 | CKB  -0.50% s+0.00 r50
+[22:40:48] R1270 t+02m | ALGO  -0.50% s+0.00 r50 | RITUAL +30.44% s+0.00 r50 | CKB  -0.50% s+0.00 r50
+[22:41:48] R1270 t+03m | ALGO  +2.95% s+0.00 r50 | RITUAL +35.60% s+0.00 r50 | CKB -14.90% s+0.00 r50
+[22:42:48] R1270 t+04m | ALGO  +2.95% s+0.00 r50 | RITUAL +33.88% s+0.00 r50 | CKB -29.29% s+0.00 r50
+[22:43:09] CLOSE SHORT 5x  KRW-CKB      @ 1.4800  ROE -32.89%  [손절 (가격 -6%, 10초 점검)]
