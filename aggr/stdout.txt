@@ -21997,3 +21997,21 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [23:13:49] R1271 t+05m | CKB +27.49% s+0.00 r50 | CASHCAT -11.14% s+0.00 r50 | TRUMP  -3.13% s+0.00 r50
 [23:14:49] CLOSE SHORT 5x  KRW-CKB      @ 1.3800  ROE +16.99%  [추적 청산 (최고 +5.6%에서 2%p 반납)]
 [23:15:17] R1271 t+06m | CASHCAT  -8.30% s+0.00 r50 | TRUMP  -0.94% s+0.00 r50
+[23:15:49] R1271 t+07m | CASHCAT  -9.72% s+0.00 r50 | TRUMP  +0.81% s+0.00 r50
+[23:16:49] R1271 t+08m | CASHCAT  -7.60% s+0.00 r50 | TRUMP  +1.25% s+0.00 r50
+[23:17:49] R1271 t+09m | CASHCAT  -7.60% s+0.00 r50 | TRUMP  +0.38% s+0.00 r50
+[23:18:49] R1271 t+10m | CASHCAT  -8.30% s+0.00 r50 | TRUMP  +2.13% s+0.00 r50
+[23:20:18] R1271 t+11m | CASHCAT -11.14% s+0.00 r50 | TRUMP  -7.50% s+0.00 r50
+[23:20:49] R1271 t+12m | CASHCAT -23.92% s+0.00 r50 | TRUMP  -7.50% s+0.00 r50
+[23:21:49] R1271 t+13m | CASHCAT -15.40% s+0.00 r50 | TRUMP  -0.94% s+0.00 r50
+[23:22:49] R1271 t+14m | CASHCAT -13.27% s+0.00 r50 | TRUMP  -0.94% s+0.00 r50
+[23:23:49] R1271 t+15m | CASHCAT -11.14% s+0.00 r50 | TRUMP  -2.69% s+0.00 r50
+[23:25:17] R1271 t+16m | CASHCAT  -9.72% s+0.00 r50 | TRUMP  -2.25% s+0.00 r50
+[23:25:49] R1271 t+17m | CASHCAT -11.14% s+0.00 r50 | TRUMP  +0.38% s+0.00 r50
+[23:26:49] R1271 t+18m | CASHCAT -13.98% s+0.00 r50 | TRUMP  -0.06% s+0.00 r50
+[23:27:49] R1271 t+19m | CASHCAT -10.43% s+0.00 r50 | TRUMP  -2.69% s+0.00 r50
+[23:28:49] R1271 t+20m | CASHCAT -14.69% s+0.00 r50 | TRUMP  -3.13% s+0.00 r50
+[23:30:17] OPEN SHORT 5x  KRW-NEAR     @ 4,702.0000  margin $147.60  liq 5,618.8900  (2시간 +10.9% 급등 → 되돌림 숏 · 확신 2점(30분 +4.7%, 거래대금 5.6배, 24시간 +11.9%), score 10.90)
+[23:30:17] pump: NEAR +10.9%
+[23:30:17] R1271 t+21m | CASHCAT -12.56% s+0.00 r50 | TRUMP  -2.69% s+0.00 r50 | NEAR  -0.50% s+0.00 r50
+[23:30:49] R1271 t+22m | CASHCAT -14.69% s+0.00 r50 | TRUMP  -4.00% s+0.00 r50 | NEAR  +0.03% s+0.00 r50
