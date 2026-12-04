@@ -237,7 +237,7 @@ footer{font-size:.75rem;color:var(--muted)}
 .mini button:hover{background:var(--chip)}
 .mini button.main{background:var(--ink);color:var(--bg)}
 .mini svg{width:16px;height:16px;fill:currentColor}
-#ytWrap{position:fixed;left:-10000px;top:0;width:320px;height:180px;pointer-events:none}
+#ytWrap{position:fixed;left:-10000px;top:0;width:320px;height:360px;pointer-events:none}
 </style>
 </head>
 <body>
@@ -568,12 +568,12 @@ footer{font-size:.75rem;color:var(--muted)}
       <p class="mmsg">노래 목록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서는 내보내기한 글을 가져오기에 붙여 넣으세요.</p>
       <div class="mctl"><button class="mbtn ghost" id="mExport">내보내기 (복사)</button><button class="mbtn ghost" id="mImport">가져오기</button></div>
     </details>
-    <footer>곡 사이에는 소리를 2.5초 동안 줄였다가 다음 곡에서 2초 동안 키웁니다. 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
+    <footer>다음 곡을 미리 불러 두었다가, 지금 곡 소리를 2.5초 동안 줄이면서 다음 곡을 이어 틀어 2.5초 동안 키웁니다(쉬는 틈 없음). 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
   </div>
   <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇 기록은 1분마다 GitHub(live-data 브랜치)에서, 시세는 5초마다 Upbit에서 직접 읽습니다. 투자 권유가 아닙니다.</footer></div>
 </div>
 
-<div id="ytWrap" aria-hidden="true"><div id="ytPlayer"></div></div>
+<div id="ytWrap" aria-hidden="true"><div id="ytPlayer"></div><div id="ytPlayer2"></div></div>
 <script>
 const $ = id => document.getElementById(id);
 // thin win/loss card under a SELL time: 익절 (profit, red) / 손절 (loss, blue), from the event text
@@ -1320,7 +1320,7 @@ setInterval(loadPrices, 5000);
 // ---- Music tab (12/4): YouTube segments, shuffle/repeat, header mini player, fade between songs ----
 {
   const $m = id => document.getElementById(id);
-  const KEY = "rt-music", FADE_OUT = 2.5, FADE_IN = 2.0;
+  const KEY = "rt-music";
   let switchAt = 0, userPaused = false, hiddenAt = 0;
   let st = {songs: [], queue: [], shuffle: false, rep: "all"};
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
@@ -1423,11 +1423,12 @@ setInterval(loadPrices, 5000);
   }
   $m("mSeq").onclick = () => { st.shuffle = false; save(); renderModes(); rebuildOrder(true); renderQueue(); };
   $m("mShuf").onclick = () => { st.shuffle = true; save(); renderModes(); rebuildOrder(true); renderQueue(); };
-  document.querySelectorAll("[data-rep]").forEach(b => b.onclick = () => { st.rep = b.dataset.rep; save(); renderModes(); });
+  document.querySelectorAll("[data-rep]").forEach(b => b.onclick = () => { st.rep = b.dataset.rep; save(); renderModes(); dropPre(); });
 
   // ---------- queue / order ----------
   const cur = () => (pos >= 0 && pos < order.length) ? song(order[pos]) : null;
   function rebuildOrder(keepCurrent) {
+    dropPre();
     const now = cur() && cur().id;
     order = st.queue.filter(id => song(id));
     if (st.shuffle) {
@@ -1464,116 +1465,168 @@ setInterval(loadPrices, 5000);
     const el = e.target; if (!el.matches || !el.matches("#mStart,#mEnd,.medit input")) return;
     const v = parseT(el.value); if (v != null && !Number.isNaN(v)) el.value = fmt(v);
   });
-  // ---------- YouTube player ----------
+  // ---------- YouTube players: two of them, so the next song is already loaded and can fade in with no silence ----------
+  // A = the player you hear; the other one ("standby") quietly preloads the next song, paused at its start time.
+  const OUT = 2.5, IN = 2.5, LEAD = 1.2;      // old song fades out over OUT s; the next starts LEAD s before silence and fades in over IN s
+  const P = [null, null], V = [0, 0], RT = [null, null];
+  let A = 0, pre = null, xf = false, xfTimer = null, oldBusy = false;   // oldBusy: the standby player is still fading the previous song out
   let apiP = null;
   function api() {
     if (apiP) return apiP;
     apiP = new Promise(res => {
       window.onYouTubeIframeAPIReady = () => res();
       const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(sc);
-    }).then(() => new Promise(res => {
-      player = new YT.Player("ytPlayer", {width: 320, height: 180, playerVars: {playsinline: 1, controls: 0, disablekb: 1, rel: 0},
-        events: {onReady: () => { ready = true; res(); }, onStateChange: onState, onError: () => { switching = false; fadeThen(() => advance(false), 0); }}});
-    }));
+    }).then(() => Promise.all([0, 1].map(k => new Promise(res => {
+      P[k] = new YT.Player(k ? "ytPlayer2" : "ytPlayer", {width: 320, height: 180, playerVars: {playsinline: 1, controls: 0, disablekb: 1, rel: 0},
+        events: {onReady: () => res(), onStateChange: e => onState(k, e.data), onError: () => onErr(k)}});
+    })))).then(() => { ready = true; player = P[A]; });
     return apiP;
   }
-  function ramp(to, sec, done) {
-    clearInterval(rampT);
+  function setV(k, v) { V[k] = v; try { P[k].setVolume(Math.round(v)); } catch (_) {} }
+  function rampK(k, to, sec, done) {
+    clearInterval(RT[k]);
     if (document.hidden) sec = 0;
-    const from = vol, t0 = Date.now(), ms = sec * 1000;
+    const from = V[k], t0 = Date.now(), ms = sec * 1000;
     const step = () => {
-      const k = ms ? Math.min(1, (Date.now() - t0) / ms) : 1;
-      vol = from + (to - from) * k;
-      try { player.setVolume(Math.round(vol)); } catch (_) {}
-      if (k >= 1) { clearInterval(rampT); done && done(); return true; }
+      const q = ms ? Math.min(1, (Date.now() - t0) / ms) : 1;
+      setV(k, from + (to - from) * q);
+      if (q >= 1) { clearInterval(RT[k]); RT[k] = null; done && done(); return true; }
     };
-    if (!step()) rampT = setInterval(step, 50);
+    if (!step()) RT[k] = setInterval(step, 50);
   }
-  async function go(i, userAction) {
+  // where playback goes next, without changing anything yet: {order, pos} or null (end of list)
+  function target(auto, back) {
+    if (!order.length) return null;
+    if (back) return {order, pos: (pos - 1 + order.length) % order.length};
+    if (auto && st.rep === "one") return {order, pos};
+    if (pos + 1 < order.length) return {order, pos: pos + 1};
+    if (st.rep === "off" && auto) return null;
+    if (!st.shuffle) return {order, pos: 0};
+    const o = order.slice(), last = order[pos];
+    for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+    if (o.length > 1 && o[0] === last) o.push(o.shift());
+    return {order: o, pos: 0};
+  }
+  const opts = s => { const o = {videoId: s.vid, startSeconds: s.start || 0}; if (s.end != null) o.endSeconds = s.end; return o; };
+  function dropPre() { if (!pre) return; const k = pre.k; pre = null; if (!oldBusy) try { P[k].stopVideo(); } catch (_) {} }
+  function preload() {
+    if (!ready || oldBusy || switching || !playing || userPaused || pre) return;
+    const t = target(true); if (!t) return;
+    const id = t.order[t.pos];
+    const k = 1 - A, s = song(id); if (!s) return;
+    pre = {k, order: t.order, pos: t.pos, id, ok: false};
+    try { clearInterval(RT[k]); P[k].mute(); setV(k, 0); P[k].loadVideoById(opts(s)); } catch (_) { pre = null; }
+  }
+  // switch to target t: fade the current song out, start the next one (preloaded when possible) just before silence
+  function crossTo(t, out, lead) {
+    if (!t) { stop(); return; }
+    const old = A, k = 1 - A, id = t.order[t.pos], s = song(id);
+    const warm = pre && pre.ok && pre.id === id && pre.k === k;
+    pre = null; clearTimeout(xfTimer);
+    order = t.order; pos = t.pos;
+    const wasPlaying = playing && !userPaused;
+    xf = true; A = k; player = P[k]; playing = true; userPaused = false;
+    renderQueue(); renderList(); media(s);
+    if (wasPlaying && out > 0) { oldBusy = true; rampK(old, 0, out, () => { try { P[old].stopVideo(); } catch (_) {} oldBusy = false; preload(); }); }
+    else { clearInterval(RT[old]); setV(old, 0); try { P[old].stopVideo(); } catch (_) {} }
+    const start = () => {
+      clearInterval(RT[k]); setV(k, 0);
+      try { P[k].unMute(); } catch (_) {}
+      if (warm) { switching = false; P[k].playVideo(); rampK(k, 100, IN, () => { xf = false; }); }
+      else { switching = true; switchAt = Date.now(); P[k].loadVideoById(opts(s)); }   // ramps up when it reports PLAYING
+    };
+    const wait = wasPlaying ? Math.max(0, out - lead) : 0;
+    if (wait && !document.hidden) xfTimer = setTimeout(start, wait * 1000); else start();
+  }
+  async function go(i) {
     if (!order.length) return;
-    pos = (i + order.length) % order.length;
-    const s = cur(); renderQueue(); renderList();
     await api();
-    fading = false; switching = true; vol = 0; player.setVolume(0); player.unMute();
-    const o = {videoId: s.vid, startSeconds: s.start || 0}; if (s.end != null) o.endSeconds = s.end;
-    player.loadVideoById(o); switchAt = Date.now();
-    playing = true; renderQueue(); media(s);
+    crossTo({order, pos: (i + order.length) % order.length}, 0.8, 0.4);
   }
-  function onState(e) {
-    if (e.data === YT.PlayerState.PLAYING) {
-      playing = true; switching = false; userPaused = false;
-      if (vol < 100 && !fading) ramp(100, FADE_IN);
-      const s = cur(); if (s && !s.title) { const t = player.getVideoData().title; if (t) { s.title = t; save(); renderList(); } }
-    } else if (e.data === YT.PlayerState.PAUSED) {
-      // the phone paused us because the page went to the background → resume
-      if (!userPaused && !fading && (document.hidden || Date.now() - hiddenAt < 1500)) { setTimeout(() => { try { player.playVideo(); } catch (_) {} }, 300); }
-      else playing = false;
-    }
-    else if (e.data === YT.PlayerState.ENDED && !fading) advance(true);
-    renderQueue();
-  }
-  function advance(auto) {
-    if (auto && st.rep === "one") return go(pos);
-    if (pos + 1 >= order.length) {
-      if (st.rep === "off" && auto) { stop(); return; }
-      if (st.shuffle) { const last = cur() && cur().id; rebuildOrder(false); if (order.length > 1 && order[0] === last) order.push(order.shift()); }
-      return go(0);
-    }
-    go(pos + 1);
-  }
-  function next(auto) { fadeThen(() => advance(auto), auto ? FADE_OUT : 0.8); }
-  function prev() {
-    const s = cur(); let t = 0; try { t = player.getCurrentTime(); } catch (_) {}
-    fadeThen(() => (s && t - (s.start || 0) > 3) ? go(pos) : go(pos - 1), 0.8);
-  }
-  function fadeThen(fn, sec) {
-    if (!ready || !playing) { fn(); return; }
-    fading = true; ramp(0, sec, () => { fading = false; fn(); });
-  }
-  function stop() { clearInterval(rampT); fading = false; playing = false; try { player.stopVideo(); } catch (_) {} renderQueue(); }
-  // watch the segment end: start fading FADE_OUT seconds early, then move on
-  setInterval(() => {
-    if (!ready) return;
-    // stuck while loading the next song (autoplay refused, slow network): nudge, then skip
-    if (switching && playing && switchAt) {
-      const w = Date.now() - switchAt;
-      if (w > 20000) { switchAt = 0; switching = false; advance(false); }
-      else if (w > 5000 && w % 5000 < 260) { try { player.playVideo(); } catch (_) {} }
+  function onState(k, d) {
+    const S = YT.PlayerState;
+    if (k !== A) {                                    // standby player
+      if (d === S.PLAYING) {
+        if (pre && pre.k === k && !pre.ok) {
+          const s = song(pre.id);
+          try { P[k].pauseVideo(); P[k].seekTo((s && s.start) || 0, true); } catch (_) {}
+          pre.ok = true;
+        } else if (!oldBusy && !(pre && pre.k === k)) { try { P[k].pauseVideo(); } catch (_) {} }   // stale preload: keep it silent
+      }
       return;
     }
-    if (!playing || fading || switching) return;
+    if (d === S.PLAYING) {
+      playing = true; userPaused = false;
+      if (switching) { switching = false; rampK(k, 100, IN, () => { xf = false; }); }
+      const s = cur(); if (s && !s.title) { try { const t = P[k].getVideoData().title; if (t) { s.title = t; save(); renderList(); } } catch (_) {} }
+      setTimeout(preload, 1500);
+    } else if (d === S.PAUSED) {
+      // the phone paused us because the page went to the background → resume
+      if (!userPaused && (document.hidden || Date.now() - hiddenAt < 1500)) setTimeout(() => { try { P[k].playVideo(); } catch (_) {} }, 300);
+      else if (!xf) playing = false;
+    } else if (d === S.ENDED && !xf && !switching) crossTo(target(true), 0, 0);
+    renderQueue();
+  }
+  function onErr(k) {
+    if (pre && pre.k === k) { pre = null; return; }
+    if (k === A) { switching = false; xf = false; crossTo(target(false), 0, 0); }
+  }
+  function next() { crossTo(target(false), 0.8, 0.4); }
+  function prev() {
+    const s = cur(); let t = 0; try { t = P[A].getCurrentTime(); } catch (_) {}
+    crossTo((s && t - (s.start || 0) > 3) ? {order, pos} : target(false, true), 0.8, 0.4);
+  }
+  function stop() {
+    clearTimeout(xfTimer); xf = false; oldBusy = false; switching = false; playing = false; pre = null;
+    [0, 1].forEach(k => { clearInterval(RT[k]); try { P[k].stopVideo(); } catch (_) {} });
+    renderQueue();
+  }
+  // watch the segment end: begin the crossfade OUT seconds early
+  setInterval(() => {
+    if (!ready) return;
+    if (switching && playing && switchAt) {          // next song stuck loading (autoplay refused, slow network): nudge, then skip
+      const w = Date.now() - switchAt;
+      if (w > 20000) { switchAt = 0; switching = false; xf = false; crossTo(target(false), 0, 0); }
+      else if (w > 5000 && w % 5000 < 260) { try { P[A].playVideo(); } catch (_) {} }
+      return;
+    }
+    if (!playing || switching || userPaused) return;
+    if (xf) { preload(); return; }
     const s = cur(); if (!s) return;
-    let t, d; try { t = player.getCurrentTime(); d = player.getDuration(); } catch (_) { return; }
-    try { const vd = player.getVideoData(); if (vd && vd.video_id && vd.video_id !== s.vid) return; } catch (_) {}
+    let t, d; try { t = P[A].getCurrentTime(); d = P[A].getDuration(); } catch (_) { return; }
+    try { const vd = P[A].getVideoData(); if (vd && vd.video_id && vd.video_id !== s.vid) return; } catch (_) {}
     if (t < (s.start || 0) - 1 || (d && d <= (s.start || 0) + 1)) return;   // an ad is playing: don't fade/skip on its clock
     const end = s.end != null ? Math.min(s.end, d || s.end) : d;
-    if (end && t >= end - FADE_OUT) next(true);
-  }, 250);
+    if (end && t >= end - OUT) crossTo(target(true), OUT, LEAD);
+    else if (!pre) preload();
+  }, 200);
 
   $m("miniPlay").onclick = async () => {
     if (!order.length) return;
-    if (pos < 0 || !ready) return go(Math.max(pos, 0), true);
-    if (playing) { userPaused = true; ramp(0, 0.4, () => player.pauseVideo()); }
-    else { userPaused = false; player.playVideo(); }
+    if (pos < 0 || !ready) return go(Math.max(pos, 0));
+    if (playing) { userPaused = true; playing = false; clearTimeout(xfTimer); rampK(A, 0, 0.4, () => { try { P[A].pauseVideo(); P[1 - A].pauseVideo(); } catch (_) {} }); renderQueue(); }
+    else { userPaused = false; playing = true; setV(A, 0); P[A].playVideo(); rampK(A, 100, 0.6); renderQueue(); }
   };
-  $m("miniNext").onclick = () => next(false);
+  $m("miniNext").onclick = () => next();
   // lock-screen / earphone controls (Android Chrome etc.)
   function media(s) {
-    if (!("mediaSession" in navigator)) return;
+    if (!("mediaSession" in navigator) || !s) return;
     try { navigator.mediaSession.metadata = new MediaMetadata({title: s.title || "RayTrade Music", artist: "RayTrade", artwork: [{src: `https://i.ytimg.com/vi/${s.vid}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg"}]}); } catch (_) {}
   }
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden || !ready || !playing || userPaused) return;
     hiddenAt = Date.now();
-    clearInterval(rampT); vol = 100; try { player.setVolume(100); } catch (_) {}
-    if (fading) { fading = false; advance(true); }
-    setTimeout(() => { try { if (player.getPlayerState() !== YT.PlayerState.PLAYING && !userPaused) player.playVideo(); } catch (_) {} }, 700);
+    // timers barely run in the background: finish any fade now
+    const o = 1 - A;
+    if (oldBusy) { clearInterval(RT[o]); setV(o, 0); try { P[o].stopVideo(); } catch (_) {} oldBusy = false; }
+    clearInterval(RT[A]); setV(A, 100);
+    setTimeout(() => { try { if (P[A].getPlayerState() !== YT.PlayerState.PLAYING && !userPaused) P[A].playVideo(); } catch (_) {} }, 700);
   });
   if ("mediaSession" in navigator) {
     try {
-      navigator.mediaSession.setActionHandler("play", () => { userPaused = false; if (ready) player.playVideo(); });
-      navigator.mediaSession.setActionHandler("pause", () => { userPaused = true; if (ready) player.pauseVideo(); });
-      navigator.mediaSession.setActionHandler("nexttrack", () => next(false));
+      navigator.mediaSession.setActionHandler("play", () => { userPaused = false; if (ready) P[A].playVideo(); });
+      navigator.mediaSession.setActionHandler("pause", () => { userPaused = true; if (ready) P[A].pauseVideo(); });
+      navigator.mediaSession.setActionHandler("nexttrack", () => next());
       navigator.mediaSession.setActionHandler("previoustrack", () => prev());
     } catch (_) {}
   }
