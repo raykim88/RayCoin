@@ -12,3 +12,5 @@
 [14:30:17] === RESUME from round 1 · 1 open positions ===
 [14:30:17] === ROUND 1 continues at minute 3 ===
 [14:31:18] R1 t+04m | BIGTIME  +8.14% s+0.00 r50
+[14:32:41] R1 t+05m | BIGTIME  +7.32% s+0.00 r50
+[14:33:18] R1 t+06m | BIGTIME  +9.79% s+0.00 r50
