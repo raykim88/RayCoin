@@ -22702,3 +22702,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:31:25] R1291 t+21m | PONS  +2.79% s+0.00 r50 | RITUAL  +6.88% s+0.00 r50
 [09:31:58] R1291 t+22m | PONS  +6.08% s+0.00 r50 | RITUAL  +3.19% s+0.00 r50
 [09:32:58] R1291 t+23m | PONS  +6.08% s+0.00 r50 | RITUAL  +1.35% s+0.00 r50
+[09:33:58] R1291 t+24m | PONS  +6.08% s+0.00 r50 | RITUAL  +8.73% s+0.00 r50
