@@ -22709,3 +22709,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:36:31] R1291 t+26m | PONS  +2.79% s+0.00 r50 | RITUAL -11.58% s+0.00 r50 | SANC  -0.50% s+0.00 r50
 [09:37:09] === RESUME from round 1291 · 3 open positions ===
 [09:37:09] === ROUND 1291 continues at minute 26 ===
+[09:38:09] R1291 t+27m | PONS  +6.08% s+0.00 r50 | SANC  -2.21% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
