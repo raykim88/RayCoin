@@ -434,3 +434,17 @@
 [20:51:19] R13 t+19m | PIEVERSE  -1.15% s+0.00 r50
 [20:52:43] R13 t+20m | PIEVERSE  -2.25% s+0.00 r50
 [20:53:19] R13 t+21m | PIEVERSE  -2.89% s+0.00 r50
+[20:54:19] R13 t+22m | PIEVERSE  +0.04% s+0.00 r50
+[20:55:19] R13 t+23m | PIEVERSE  -2.72% s+0.00 r50
+[20:56:19] R13 t+24m | PIEVERSE  -4.44% s+0.00 r50
+[20:57:42] R13 t+25m | PIEVERSE  -3.57% s+0.00 r50
+[20:58:18] R13 t+26m | PIEVERSE  -5.85% s+0.00 r50
+[20:59:19] R13 t+27m | PIEVERSE  -4.67% s+0.00 r50
+[21:00:19] R13 t+28m | PIEVERSE  -8.27% s+0.00 r50
+[21:01:19] R13 t+29m | PIEVERSE  -5.02% s+0.00 r50
+[21:02:45] R13 t+30m | PIEVERSE  -8.18% s+0.00 r50
+[21:02:45] === ROUND 13 REPORT: value $48.197 / invested $50.00 (-3.61%), round PnL -0.102$ ===
+[21:02:45] === ROUND 14 start ===
+[21:03:45] R14 t+01m | PIEVERSE  -5.02% s+0.00 r50
+[21:04:45] R14 t+02m | PIEVERSE  -6.75% s+0.00 r50
+[21:05:45] R14 t+03m | PIEVERSE  -7.06% s+0.00 r50
