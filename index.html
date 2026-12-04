@@ -1612,8 +1612,10 @@ window.addEventListener("beforeinstallprompt", e => {
   document.getElementById("installBtn").hidden = false;
 });
 window.addEventListener("appinstalled", () => { document.getElementById("installBtn").hidden = true; });
+// Brave may never fire the event: still show the button on Android (not already opened as the app) and explain the menu path
+if (/Android/i.test(navigator.userAgent) && !matchMedia("(display-mode: standalone)").matches) document.getElementById("installBtn").hidden = false;
 document.getElementById("installBtn").addEventListener("click", async () => {
-  if (!deferredInstall) return;
+  if (!deferredInstall) { alert("오른쪽 위 ⋮ 메뉴를 열고, 메뉴 안을 위로 끝까지 쓸어 올리면\n'번역…' → '읽기 모드' 아래에 '홈 화면에 추가'가 있어요.\n그걸 누르고 '추가'를 누르면 됩니다."); return; }
   deferredInstall.prompt();
   try { await deferredInstall.userChoice; } catch (_) {}
   deferredInstall = null; document.getElementById("installBtn").hidden = true;
