@@ -121,6 +121,63 @@ class FuturesBot(v2.Bot):
         q = self.okx_px()
         return {p["market"]: q[p["symbol"]] for p in opens if p.get("px_src") == "okx" and p["symbol"] in q}
 
+    def okx_ctval(self, sym):
+        if not hasattr(self, "_ctval"):
+            import urllib.request
+            try:
+                req = urllib.request.Request("https://www.okx.com/api/v5/public/instruments?instType=SWAP",
+                                             headers={"User-Agent": "curl/8.0"})
+                r = json.load(urllib.request.urlopen(req, timeout=15))
+                self._ctval = {d["instId"][:-10]: float(d["ctVal"]) for d in r.get("data", []) if d["instId"].endswith("-USDT-SWAP") and d.get("ctVal")}
+            except Exception as e:
+                self.log(f"WARN okx ctVal: {e!r}")
+                return None
+        return self._ctval.get(sym)
+
+    def okx_fill(self, sym, side, sizes):
+        """12/4 slippage record: walk the live OKX order book (400 levels) for a market order of each USD notional.
+        side 'sell' (short entry) eats bids, 'buy' (short exit) eats asks. Returns ({usd: (vwap, slip%)}, mid);
+        slip% < 0 means a worse fill than the mid price; None for a size the book cannot fill."""
+        import urllib.request
+        ct = self.okx_ctval(sym)
+        if not ct:
+            return None, None
+        try:
+            req = urllib.request.Request(f"https://www.okx.com/api/v5/market/books?instId={sym}-USDT-SWAP&sz=400",
+                                         headers={"User-Agent": "curl/8.0"})
+            b = json.load(urllib.request.urlopen(req, timeout=10))["data"][0]
+        except Exception as e:
+            self.log(f"WARN okx book {sym}: {e!r}")
+            return None, None
+        bids, asks = [(float(x[0]), float(x[1])) for x in b["bids"]], [(float(x[0]), float(x[1])) for x in b["asks"]]
+        if not bids or not asks:
+            return None, None
+        mid = (bids[0][0] + asks[0][0]) / 2
+        levels = bids if side == "sell" else asks
+        out = {}
+        for usd in sizes:
+            rem, qty = usd, 0.0
+            for px, sz in levels:
+                take = min(px * sz * ct, rem)
+                qty += take / px
+                rem -= take
+                if rem <= 1e-9:
+                    break
+            if rem > 1e-6:
+                out[usd] = None
+                continue
+            vwap = usd / qty
+            slip = (vwap / mid - 1) * 100 * (1 if side == "sell" else -1)
+            out[usd] = (vwap, round(slip, 3))
+        return out, mid
+
+    def slip_note(self, fills, own):
+        parts = []
+        for usd, v in fills.items():
+            tag = f"${usd:,.0f}" + ("(실제)" if usd == own else "")
+            parts.append(f"{tag} {v[1]:+.2f}%" if v else f"{tag} 호가 부족")
+        return "슬리피지 " + " · ".join(parts)
+
     def allowed(self):
         f = self.params.get("pump_allow_file")
         if not f:
@@ -149,6 +206,15 @@ class FuturesBot(v2.Bot):
         if margin < MIN_MARGIN:
             self.log(f"SKIP {m}: no free cash")
             return
+        slip = None
+        if src == "okx":     # fill at the order-book VWAP for our notional, not at the last trade
+            own = round(margin * lev, 2)
+            fills, mid = self.okx_fill(m[4:], "sell", [own, 500, 2000])
+            if fills and fills.get(own):
+                px = fills[own][0]
+                liq = px * (1 - 1 / lev + MMR) if side > 0 else px * (1 + 1 / lev - MMR)
+                slip = dict(entry_mid=mid, entry={str(k): (v[1] if v else None) for k, v in fills.items()})
+                why += " · " + self.slip_note(fills, own)
         self.pos[key] = dict(key=key, market=m, symbol=m[4:], entry=px, qty=margin * lev * self.usdkrw / px,
                              cost_usd=margin, usdkrw=self.usdkrw, side=row["side"], lev=lev, liq=round(liq, 6),
                              peak=px, peak_roe=-FEE * lev * 200, last=px, pnl=round(-FEE * lev * 200, 3),
@@ -157,10 +223,19 @@ class FuturesBot(v2.Bot):
                              bought_min=self.gmin, bought_time=v1.now_kst(), round=self.round, vol=row["vol"])
         if src:
             self.pos[key]["px_src"] = src
+        if slip:
+            self.pos[key]["slip"] = slip
         self.log(f"OPEN {label:<9} {m:<12} @ {px:,.6g}  margin ${margin:.2f}  liq {liq:,.6g}  ({why}, score {row['score']:.2f})")
         self.event("BUY", m, f"{label} 진입 @ {px:,.6g} · 증거금 ${margin:.2f} · 청산가 {liq:,.6g} · {why}")
 
     def sell(self, p, px, why, kind="SELL"):
+        if p.get("px_src") == "okx" and why != "청산":
+            own = round(p["cost_usd"] * p["lev"] * px / p["entry"], 2)
+            fills, mid = self.okx_fill(p["symbol"], "buy" if p.get("side") == "SHORT" else "sell", [own, 500, 2000])
+            if fills and fills.get(own):
+                px = fills[own][0]
+                p.setdefault("slip", {}).update(exit_mid=mid, exit={str(k): (v[1] if v else None) for k, v in fills.items()})
+                why += " · " + self.slip_note(fills, own)
         pnl = self.pnl(p, px) if why != "청산" else -1.0
         p.update(status="CLOSED", last=px, pnl=round(pnl * 100, 3), reason=why, exit_time=v1.now_kst(), exit_round=self.round)
         p["series"].append(round(pnl * 100, 3))
