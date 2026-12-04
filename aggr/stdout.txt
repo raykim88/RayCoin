@@ -22977,3 +22977,4 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [13:22:41] OPEN SHORT 5x  KRW-BIGTIME  @ 7.0100  margin $221.32  liq 8.3770  (2시간 +31.8% 급등 → 되돌림 숏 · 확신 1점(30분 +8.7%, 거래대금 18.4배, 24시간 +20.0%), score 31.77)
 [13:22:41] pump: BIGTIME +31.8%
 [13:22:41] R1299 t+11m | CKB  -4.05% s+0.00 r50 | BIGTIME  -0.50% s+0.00 r50
+[13:23:13] R1299 t+12m | CKB  +3.05% s+0.00 r50 | BIGTIME  -1.93% s+0.00 r50
