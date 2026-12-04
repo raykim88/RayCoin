@@ -271,3 +271,14 @@
 [18:25:35] pump: BIGTIME +9.0%
 [18:25:35] R8 t+25m | BIGTIME  -0.50% s+0.00 r50
 [18:26:10] R8 t+26m | BIGTIME  -0.20% s+0.00 r50
+[18:27:10] R8 t+27m | BIGTIME  +1.62% s+0.00 r50
+[18:28:10] R8 t+28m | BIGTIME  +2.08% s+0.00 r50
+[18:29:10] R8 t+29m | BIGTIME  +2.72% s+0.00 r50
+[18:29:42] WARN okx price: ValueError("could not convert string to float: ''")
+[18:29:53] WARN okx price: ValueError("could not convert string to float: ''")
+[18:30:33] R8 t+30m | BIGTIME  +4.72% s+0.00 r50
+[18:30:33] === ROUND 8 REPORT: value $47.778 / invested $50.00 (-4.44%), round PnL -0.892$ ===
+[18:30:33] === TUNE after round 8: {'tp': [15.0, 30.0], 'sl': [-10.0, -8.0], 'hard': [-20.0, -16.0], 'trail': [3.75, 7.5], 'steep': [0.4, 0.6]} · 지난 1시간 2개 코인의 1분 경로로 시험해 보니 익절 +30% / 손절 -8%가 평균 -1.64%로 기존 기준(-2.64%)보다 좋음.
+[18:30:33] === ROUND 9 start ===
+[18:31:34] R9 t+01m | BIGTIME  +1.71% s+0.00 r50
+[18:32:34] R9 t+02m | BIGTIME  -0.66% s+0.00 r50
