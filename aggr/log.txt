@@ -283,3 +283,62 @@
 [18:31:34] R9 t+01m | BIGTIME  +1.71% s+0.00 r50
 [18:32:34] R9 t+02m | BIGTIME  -0.66% s+0.00 r50
 [18:33:34] R9 t+03m | BIGTIME  +0.89% s+0.00 r50
+[18:34:34] R9 t+04m | BIGTIME  +3.54% s+0.00 r50
+[18:36:00] R9 t+05m | BIGTIME +11.02% s+0.00 r50
+[18:36:34] R9 t+06m | BIGTIME  +8.83% s+0.00 r50
+[18:37:34] R9 t+07m | BIGTIME  +8.65% s+0.00 r50
+[18:38:34] R9 t+08m | BIGTIME  +8.19% s+0.00 r50
+[18:39:34] R9 t+09m | BIGTIME +14.49% s+0.00 r50
+[18:40:59] R9 t+10m | BIGTIME +13.76% s+0.00 r50
+[18:41:34] R9 t+11m | BIGTIME +10.02% s+0.00 r50
+[18:42:34] R9 t+12m | BIGTIME +10.38% s+0.00 r50
+[18:43:34] R9 t+13m | BIGTIME +13.03% s+0.00 r50
+[18:44:34] WARN okx price: ValueError("could not convert string to float: ''")
+[18:44:34] R9 t+14m | BIGTIME +13.03% s+0.00 r50
+[18:44:45] WARN okx price: ValueError("could not convert string to float: ''")
+[18:44:56] WARN okx price: ValueError("could not convert string to float: ''")
+[18:46:00] R9 t+15m | BIGTIME +11.93% s+0.00 r50
+[18:46:35] R9 t+16m | BIGTIME +10.20% s+0.00 r50
+[18:47:35] R9 t+17m | BIGTIME +18.96% s+0.00 r50
+[18:48:34] R9 t+18m | BIGTIME +18.41% s+0.00 r50
+[18:49:35] R9 t+19m | BIGTIME +17.32% s+0.00 r50
+[18:50:58] R9 t+20m | BIGTIME +18.68% s+0.00 r50
+[18:51:35] R9 t+21m | BIGTIME +19.96% s+0.00 r50
+[18:52:34] R9 t+22m | BIGTIME +17.77% s+0.00 r50
+[18:53:34] R9 t+23m | BIGTIME +15.31% s+0.00 r50
+[18:54:34] R9 t+24m | BIGTIME +20.42% s+0.00 r50
+[18:55:58] R9 t+25m | BIGTIME +20.97% s+0.00 r50
+[18:56:34] R9 t+26m | BIGTIME +23.70% s+0.00 r50
+[18:57:34] R9 t+27m | BIGTIME +25.62% s+0.00 r50
+[18:58:34] R9 t+28m | BIGTIME +25.98% s+0.00 r50
+[18:59:34] R9 t+29m | BIGTIME +23.80% s+0.00 r50
+[19:01:01] R9 t+30m | BIGTIME +22.70% s+0.00 r50
+[19:01:01] === ROUND 9 REPORT: value $49.900 / invested $50.00 (-0.20%), round PnL +2.122$ ===
+[19:01:01] === ROUND 10 start ===
+[19:02:02] R10 t+01m | BIGTIME +23.70% s+0.00 r50
+[19:03:02] R10 t+02m | BIGTIME +23.98% s+0.00 r50
+[19:04:02] R10 t+03m | BIGTIME +23.43% s+0.00 r50
+[19:05:02] R10 t+04m | BIGTIME +23.61% s+0.00 r50
+[19:06:28] R10 t+05m | BIGTIME +23.70% s+0.00 r50
+[19:07:02] R10 t+06m | BIGTIME +25.07% s+0.00 r50
+[19:08:02] R10 t+07m | BIGTIME +26.90% s+0.00 r50
+[19:09:02] R10 t+08m | BIGTIME +28.27% s+0.00 r50
+[19:10:02] R10 t+09m | BIGTIME +28.72% s+0.00 r50
+[19:11:27] R10 t+10m | BIGTIME +29.09% s+0.00 r50
+[19:12:02] R10 t+11m | BIGTIME +26.17% s+0.00 r50
+[19:13:02] R10 t+12m | BIGTIME +26.99% s+0.00 r50
+[19:14:02] R10 t+13m | BIGTIME +26.90% s+0.00 r50
+[19:15:02] R10 t+14m | BIGTIME +26.71% s+0.00 r50
+[19:16:28] R10 t+15m | BIGTIME +26.81% s+0.00 r50
+[19:17:02] R10 t+16m | BIGTIME +24.62% s+0.00 r50
+[19:18:02] R10 t+17m | BIGTIME +23.70% s+0.00 r50
+[19:19:02] R10 t+18m | BIGTIME +22.52% s+0.00 r50
+[19:20:02] R10 t+19m | BIGTIME +24.25% s+0.00 r50
+[19:21:29] R10 t+20m | BIGTIME +23.98% s+0.00 r50
+[19:22:02] R10 t+21m | BIGTIME +22.34% s+0.00 r50
+[19:23:02] R10 t+22m | BIGTIME +22.34% s+0.00 r50
+[19:24:02] R10 t+23m | BIGTIME +22.79% s+0.00 r50
+[19:25:02] R10 t+24m | BIGTIME +27.54% s+0.00 r50
+[19:26:29] OPEN SHORT 5x  KRW-PIEVERSE @ 2.768  margin $12.54  liq 3.30776  (1시간 +8.1% 급등 → 되돌림 숏 · 확신 2점(30분 +7.4%, 거래대금 2.1배, 24시간 +1.1%) · OKX 선물 @ 2.7672 USDT · 슬리피지 $63(실제) -0.01% · $500 -0.02% · $2,000 -0.03%, score 8.05)
+[19:26:29] pump: PIEVERSE +8.1%
+[19:26:29] R10 t+25m | BIGTIME +24.80% s+0.00 r50 | PIEVERSE  -0.50% s+0.00 r50
