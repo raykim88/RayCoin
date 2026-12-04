@@ -514,3 +514,5 @@
 [22:03:32] === ROUND 15 REPORT: value $49.935 / invested $50.00 (-0.13%), round PnL +1.656$ ===
 [22:03:32] === ROUND 16 start ===
 [22:04:33] R16 t+01m | PIEVERSE  +9.38% s+0.00 r50
+[22:05:33] R16 t+02m | PIEVERSE  +9.42% s+0.00 r50
+[22:06:33] R16 t+03m | PIEVERSE +12.96% s+0.00 r50
