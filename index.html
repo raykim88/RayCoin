@@ -230,6 +230,7 @@ footer{font-size:.75rem;color:var(--muted)}
 .mq{margin-top:4px;font-size:.84rem;color:var(--muted)}
 .mq ol{margin:6px 0 0;padding-left:22px}
 .mq li.now{color:var(--ink);font-weight:600}
+.install{appearance:none;border:0;background:var(--ink);color:var(--bg);font:600 .85rem var(--f-body);padding:8px 14px;border-radius:999px;cursor:pointer}
 .mini{display:flex;align-items:center;gap:4px;margin-left:auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 6px 3px 14px;max-width:100%;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .mini .mtitle{font-size:.82rem;max-width:min(240px,46vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:4px}
 .mini button{appearance:none;background:none;border:0;color:var(--ink);cursor:pointer;width:32px;height:32px;border-radius:50%;display:inline-grid;place-items:center}
@@ -290,6 +291,7 @@ footer{font-size:.75rem;color:var(--muted)}
       <span class="pill" id="phase"><span class="dot"></span><span id="phaseText">연결 중</span></span>
       <span id="clock" class="num">–</span>
     </div>
+    <button class="install" id="installBtn" type="button" hidden>⤓ 홈 화면에 추가</button>
     <div class="mini" id="mini" hidden aria-label="플레이리스트">
       <span class="mtitle" id="miniTitle">–</span>
       <button id="miniPrev" aria-label="이전 곡"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
@@ -1601,6 +1603,21 @@ setInterval(loadPrices, 5000);
   $m("tabBtnMusic").addEventListener("click", () => api(), {once: true});
   st.songs.filter(s => !s.title).forEach(fetchTitle);
 }
+</script>
+<script>
+// one-tap "add to home screen" (Brave/Chrome on Android fire beforeinstallprompt when the page is installable)
+let deferredInstall = null;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); deferredInstall = e;
+  document.getElementById("installBtn").hidden = false;
+});
+window.addEventListener("appinstalled", () => { document.getElementById("installBtn").hidden = true; });
+document.getElementById("installBtn").addEventListener("click", async () => {
+  if (!deferredInstall) return;
+  deferredInstall.prompt();
+  try { await deferredInstall.userChoice; } catch (_) {}
+  deferredInstall = null; document.getElementById("installBtn").hidden = true;
+});
 </script>
 
 </body>
