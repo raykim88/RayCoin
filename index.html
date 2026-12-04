@@ -20,18 +20,18 @@
 :root{
   --bg:#f3f4f7; --panel:#ffffff; --ink:#151a24; --muted:#5d6577; --line:#dfe2ea;
   --accent:#3b4fd8; --up:#d8293a; --down:#1f62d6; --flat:#6b7385; --warn:#b26a00; --ag:#9b2fae; --base:#0f8a6a;
-  --up-bg:#fdecee; --down-bg:#e9f0fd; --warn-bg:#fff4e0; --chip:#eef0f6; --t-coin:#fff1dc; --t-stock:#e3eefc; --t-news:#e4f5ea; --t-edge:rgba(21,26,36,.18);
+  --up-bg:#fdecee; --down-bg:#e9f0fd; --warn-bg:#fff4e0; --chip:#eef0f6; --t-coin:#fff1dc; --t-stock:#e3eefc; --t-news:#e4f5ea; --t-music:#f6e6f5; --t-edge:rgba(21,26,36,.18);
   --f-body:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --f-num:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f131b; --panel:#171c27; --ink:#e7eaf2; --muted:#9aa2b5; --line:#283044;
   --accent:#8a98ff; --up:#ff5c6c; --down:#5c9bff; --flat:#8b93a6; --warn:#f0b04a; --ag:#d98cf0; --base:#3fcf9f;
-  --up-bg:#3a1a20; --down-bg:#16253f; --warn-bg:#3a2c12; --chip:#222a3a; --t-coin:#3a2e1c; --t-stock:#1c2b42; --t-news:#1d3326; --t-edge:rgba(231,234,242,.22); color-scheme:dark}}
+  --up-bg:#3a1a20; --down-bg:#16253f; --warn-bg:#3a2c12; --chip:#222a3a; --t-coin:#3a2e1c; --t-stock:#1c2b42; --t-news:#1d3326; --t-music:#3a2137; --t-edge:rgba(231,234,242,.22); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f131b; --panel:#171c27; --ink:#e7eaf2; --muted:#9aa2b5; --line:#283044;
   --accent:#8a98ff; --up:#ff5c6c; --down:#5c9bff; --flat:#8b93a6; --warn:#f0b04a; --ag:#d98cf0; --base:#3fcf9f;
-  --up-bg:#3a1a20; --down-bg:#16253f; --warn-bg:#3a2c12; --chip:#222a3a; --t-coin:#3a2e1c; --t-stock:#1c2b42; --t-news:#1d3326; --t-edge:rgba(231,234,242,.22); color-scheme:dark}
+  --up-bg:#3a1a20; --down-bg:#16253f; --warn-bg:#3a2c12; --chip:#222a3a; --t-coin:#3a2e1c; --t-stock:#1c2b42; --t-news:#1d3326; --t-music:#3a2137; --t-edge:rgba(231,234,242,.22); color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
@@ -195,6 +195,46 @@ footer{font-size:.75rem;color:var(--muted)}
   .newsitem:hover .ntitle{text-decoration:underline}
   .nmeta{display:inline-block;font-size:.75rem;color:var(--muted);margin-right:6px}
   .ntitle{display:block;margin-top:2px;line-height:1.45;overflow-wrap:anywhere}
+
+/* ---- Music tab + mini player (12/4) ---- */
+#tabBtnMusic{background:var(--t-music)}
+.madd{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px auto;gap:8px}
+.madd input,.medit input{min-width:0;font:inherit;font-size:.9rem;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.madd input:focus-visible,.medit input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (max-width:560px){.madd{grid-template-columns:1fr 1fr}.madd #mUrl{grid-column:1/-1}.madd button{grid-column:1/-1}}
+.mbtn{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 .88rem var(--f-body);padding:7px 16px;border-radius:8px;cursor:pointer;min-height:34px}
+.mbtn.ghost{background:none;color:var(--ink);border-color:var(--line)}
+.mbtn:disabled{opacity:.4;cursor:default}
+.mbtn:focus-visible,.mrow button:focus-visible,.mini button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mmsg{margin:8px 0 0;font-size:.82rem;color:var(--muted);min-height:1.2em}
+.mmsg.err{color:var(--up)}
+.mbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;font-size:.85rem;color:var(--muted)}
+.mbar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.mlist{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.mrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line)}
+.mrow:last-child{border-bottom:0}
+.mrow.now{background:var(--chip)}
+.mrow input[type=checkbox],.mbar input{width:18px;height:18px;accent-color:var(--accent)}
+.mt{min-width:0}
+.mt b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt span{font-size:.78rem;color:var(--muted)}
+.mrow .acts{display:flex;gap:2px}
+.mrow .acts button{background:none;border:0;color:var(--muted);cursor:pointer;padding:6px 8px;border-radius:6px;font:inherit;font-size:.8rem}
+.mrow .acts button:hover{background:var(--chip);color:var(--ink)}
+.medit{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.medit input{width:84px}
+.mctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.mctl .spacer{flex:1}
+.mq{margin-top:4px;font-size:.84rem;color:var(--muted)}
+.mq ol{margin:6px 0 0;padding-left:22px}
+.mq li.now{color:var(--ink);font-weight:600}
+.mini{display:flex;align-items:center;gap:4px;margin-left:auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 6px 3px 14px;max-width:100%;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.mini .mtitle{font-size:.82rem;max-width:min(240px,46vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:4px}
+.mini button{appearance:none;background:none;border:0;color:var(--ink);cursor:pointer;width:32px;height:32px;border-radius:50%;display:inline-grid;place-items:center}
+.mini button:hover{background:var(--chip)}
+.mini button.main{background:var(--ink);color:var(--bg)}
+.mini svg{width:16px;height:16px;fill:currentColor}
+#ytWrap{position:fixed;left:-10000px;top:0;width:320px;height:180px;pointer-events:none}
 </style>
 </head>
 <body>
@@ -248,11 +288,18 @@ footer{font-size:.75rem;color:var(--muted)}
       <span class="pill" id="phase"><span class="dot"></span><span id="phaseText">연결 중</span></span>
       <span id="clock" class="num">–</span>
     </div>
+    <div class="mini" id="mini" hidden aria-label="플레이리스트">
+      <span class="mtitle" id="miniTitle">–</span>
+      <button id="miniPrev" aria-label="이전 곡"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button id="miniPlay" class="main" aria-label="재생"><svg viewBox="0 0 24 24"><path id="miniIcon" d="M8 5v14l11-7z"/></svg></button>
+      <button id="miniNext" aria-label="다음 곡"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg></button>
+    </div>
   </header>
   <nav class="tabs" role="tablist" aria-label="시장">
     <button role="tab" id="tabBtnCoin" aria-controls="tabCoin" aria-selected="true">Coin</button>
     <button role="tab" id="tabBtnStock" aria-controls="tabStock" aria-selected="false">Stock</button>
     <button role="tab" id="tabBtnNews" aria-controls="tabNews" aria-selected="false">News</button>
+    <button role="tab" id="tabBtnMusic" aria-controls="tabMusic" aria-selected="false">Music</button>
   </nav>
   <div id="tabCoin" class="tabpane" role="tabpanel" aria-labelledby="tabBtnCoin">
   <section>
@@ -484,9 +531,45 @@ footer{font-size:.75rem;color:var(--muted)}
     </dialog>
     <footer>Google 뉴스(한국어·미국판), Cointelegraph·CoinDesk·MarketWatch, Yahoo Finance 헤드라인을 10분마다 모으고, 한국어 제목·요약은 Claude가 매시간 정리합니다. 흐름 파악용 참고 자료이며, 코인·주식 봇은 뉴스로 매매하지 않습니다.</footer>
   </div>
+  <div id="tabMusic" class="tabpane" role="tabpanel" aria-labelledby="tabBtnMusic" hidden>
+    <section>
+      <h2>노래 추가</h2>
+      <form id="mAdd" class="madd" autocomplete="off">
+        <input id="mUrl" type="url" placeholder="유튜브 링크 붙여넣기" aria-label="유튜브 링크" required>
+        <input id="mStart" placeholder="시작 1:33" aria-label="시작 시각 (분:초)" inputmode="decimal">
+        <input id="mEnd" placeholder="끝 2:50" aria-label="끝 시각 (분:초)" inputmode="decimal">
+        <button class="mbtn">추가</button>
+      </form>
+      <p class="mmsg" id="mMsg">시작·끝을 비우면 처음부터 끝까지 재생합니다.</p>
+    </section>
+    <section>
+      <h2>내 노래</h2>
+      <div class="mbar"><label><input type="checkbox" id="mAll"> 전체 선택</label><span id="mCount" class="num"></span></div>
+      <div class="mlist" id="mList"><div class="empty">아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요.</div></div>
+      <div class="mctl">
+        <div class="seg" role="group" aria-label="재생 순서"><button id="mSeq" aria-pressed="true">순서대로</button><button id="mShuf" aria-pressed="false">셔플</button></div>
+        <div class="seg" role="group" aria-label="반복"><button data-rep="off" aria-pressed="false">반복 없음</button><button data-rep="all" aria-pressed="true">전체 반복</button><button data-rep="one" aria-pressed="false">한 곡 반복</button></div>
+        <span class="spacer"></span>
+        <button class="mbtn ghost" id="mPlayNow" disabled>선택곡 바로 재생</button>
+        <button class="mbtn" id="mToQueue" disabled>플레이리스트 추가</button>
+      </div>
+    </section>
+    <section>
+      <h2>플레이리스트</h2>
+      <div class="mq" id="mQueue">비어 있습니다. 노래를 선택하고 ‘플레이리스트 추가’를 누르면 화면 오른쪽 위에 작은 플레이어가 생깁니다.</div>
+      <div class="mctl" id="mQueueCtl" hidden><button class="mbtn ghost" id="mClear">플레이리스트 비우기</button></div>
+    </section>
+    <details>
+      <summary>백업 · 다른 기기로 옮기기</summary>
+      <p class="mmsg">노래 목록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서는 내보내기한 글을 가져오기에 붙여 넣으세요.</p>
+      <div class="mctl"><button class="mbtn ghost" id="mExport">내보내기 (복사)</button><button class="mbtn ghost" id="mImport">가져오기</button></div>
+    </details>
+    <footer>곡 사이에는 소리를 2.5초 동안 줄였다가 다음 곡에서 2초 동안 키웁니다. 아이폰은 브라우저가 볼륨 조절을 막아 페이드가 적용되지 않고, 화면이 꺼지면 재생이 멈출 수 있습니다.</footer>
+  </div>
   <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇 기록은 1분마다 GitHub(live-data 브랜치)에서, 시세는 5초마다 Upbit에서 직접 읽습니다. 투자 권유가 아닙니다.</footer></div>
 </div>
 
+<div id="ytWrap" aria-hidden="true"><div id="ytPlayer"></div></div>
 <script>
 const $ = id => document.getElementById(id);
 // thin win/loss card under a SELL time: 익절 (profit, red) / 손절 (loss, blue), from the event text
@@ -499,10 +582,11 @@ function exitBadge(e) {
   return `<span class="xb ${win ? "win" : "loss"}">${win ? "익절" : "손절"}</span>`;
 }
 // ---- tabs: Coin (live bot) | Stock (setup). Remembered per viewer via the URL hash and localStorage.
-const SUB = {coin: "코인 모의매매 · 실전 업비트 + 연습 빗썸", stock: "미국 · 국내 주식 · 모의매매", news: "코인 · 주식 관련 뉴스"};
+const SUB = {coin: "코인 모의매매 · 실전 업비트 + 연습 빗썸", stock: "미국 · 국내 주식 · 모의매매", news: "코인 · 주식 관련 뉴스", music: "유튜브 구간 플레이리스트"};
 function showTab(t) {
-  const stock = t === "stock", news = t === "news", coin = !stock && !news;
+  const stock = t === "stock", news = t === "news", music = t === "music", coin = !stock && !news && !music;
   $("tabCoin").hidden = !coin; $("coinFooter").hidden = !coin; $("tabStock").hidden = !stock; $("tabNews").hidden = !news;
+  $("tabMusic").hidden = !music; $("tabBtnMusic").setAttribute("aria-selected", String(music));
   $("tabBtnCoin").setAttribute("aria-selected", String(coin)); $("tabBtnStock").setAttribute("aria-selected", String(stock));
   $("tabBtnNews").setAttribute("aria-selected", String(news));
   document.querySelector("header .meta").style.visibility = coin ? "" : "hidden";
@@ -515,6 +599,7 @@ function showTab(t) {
 $("tabBtnCoin").onclick = () => showTab("coin");
 $("tabBtnStock").onclick = () => showTab("stock");
 $("tabBtnNews").onclick = () => showTab("news");
+$("tabBtnMusic").onclick = () => showTab("music");
 // ---- News tab: headlines collected by news_bot.py, pushed with the live status
 let NEWS = null, NF = "all";
 async function loadNews() {
@@ -1226,6 +1311,243 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catc
 loadStatus().then(loadPrices);
 setInterval(loadStatus, 60000);
 setInterval(loadPrices, 5000);
+</script>
+<script>
+// ---- Music tab (12/4): YouTube segments, shuffle/repeat, header mini player, fade between songs ----
+{
+  const $m = id => document.getElementById(id);
+  const KEY = "rt-music", FADE_OUT = 2.5, FADE_IN = 2.0;
+  let st = {songs: [], queue: [], shuffle: false, rep: "all"};
+  try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
+  const sel = new Set();
+  let order = [], pos = -1, player = null, ready = false, playing = false, fading = false, vol = 100, rampT = null, switching = false;
+
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  function parseT(v) {
+    v = String(v || "").trim(); if (!v) return null;
+    if (!/^\d+(:\d{1,2}){0,2}(\.\d+)?$/.test(v)) return NaN;
+    return v.split(":").reduce((a, x) => a * 60 + parseFloat(x), 0);
+  }
+  const fmt = x => x == null ? "" : `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
+  function ytId(u) {
+    const m = /(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(u || "");
+    return m ? m[1] : (/^[\w-]{11}$/.test((u || "").trim()) ? u.trim() : null);
+  }
+  const song = id => st.songs.find(s => s.id === id);
+  const range = s => s.start == null && s.end == null ? "전체 재생" : `${fmt(s.start || 0)} – ${s.end == null ? "끝" : fmt(s.end)}`;
+
+  async function fetchTitle(s) {
+    try {
+      const r = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent("https://www.youtube.com/watch?v=" + s.vid)}`);
+      if (r.ok) { const j = await r.json(); if (j.title) { s.title = j.title; save(); renderList(); renderQueue(); } }
+    } catch (_) {}
+  }
+
+  // ---------- list ----------
+  function renderList() {
+    const box = $m("mList");
+    if (!st.songs.length) { box.innerHTML = '<div class="empty">아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요.</div>'; }
+    else box.innerHTML = st.songs.map(s => `
+      <div class="mrow${cur() && cur().id === s.id ? " now" : ""}" data-id="${s.id}">
+        <input type="checkbox" aria-label="${esc(s.title || s.vid)} 선택" ${sel.has(s.id) ? "checked" : ""}>
+        <div class="mt"><b>${esc(s.title || "제목 불러오는 중…")}</b><span class="num">${range(s)}</span></div>
+        <div class="acts"><button data-a="play">재생</button><button data-a="edit">구간</button><button data-a="del">삭제</button></div>
+      </div>`).join("");
+    $m("mAll").checked = st.songs.length > 0 && sel.size === st.songs.length;
+    $m("mCount").textContent = st.songs.length ? `${sel.size} / ${st.songs.length}곡 선택` : "";
+    $m("mPlayNow").disabled = $m("mToQueue").disabled = sel.size === 0;
+  }
+  $m("mList").addEventListener("change", e => {
+    const row = e.target.closest(".mrow"); if (!row || e.target.type !== "checkbox") return;
+    e.target.checked ? sel.add(row.dataset.id) : sel.delete(row.dataset.id); renderList();
+  });
+  $m("mList").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    const row = b.closest(".mrow"), s = song(row.dataset.id);
+    if (b.dataset.a === "del") {
+      if (!confirm(`‘${s.title || s.vid}’을(를) 삭제할까요?`)) return;
+      st.songs = st.songs.filter(x => x.id !== s.id); st.queue = st.queue.filter(x => x !== s.id); sel.delete(s.id);
+      rebuildOrder(true); save(); renderList(); renderQueue();
+    } else if (b.dataset.a === "play") {
+      if (!st.queue.includes(s.id)) st.queue.push(s.id);
+      rebuildOrder(false); save(); renderQueue(); go(order.indexOf(s.id), true);
+    } else if (b.dataset.a === "edit") {
+      if (row.querySelector(".medit")) return;
+      const ed = document.createElement("div"); ed.className = "medit";
+      ed.innerHTML = `<input value="${fmt(s.start)}" placeholder="시작" aria-label="시작"><input value="${fmt(s.end)}" placeholder="끝" aria-label="끝">
+        <button class="mbtn" type="button">저장</button><button class="mbtn ghost" type="button">취소</button>`;
+      row.appendChild(ed);
+      const [i1, i2, ok, no] = ed.children;
+      no.onclick = () => ed.remove();
+      ok.onclick = () => {
+        const a = parseT(i1.value), z = parseT(i2.value);
+        if (Number.isNaN(a) || Number.isNaN(z) || (a != null && z != null && z <= a)) { alert("시각은 1:33 처럼 적고, 끝은 시작보다 뒤여야 합니다."); return; }
+        s.start = a; s.end = z; save(); renderList();
+      };
+      i1.focus();
+    }
+  });
+  $m("mAll").onchange = e => { sel.clear(); if (e.target.checked) st.songs.forEach(s => sel.add(s.id)); renderList(); };
+
+  $m("mAdd").onsubmit = e => {
+    e.preventDefault();
+    const vid = ytId($m("mUrl").value), a = parseT($m("mStart").value), z = parseT($m("mEnd").value), msg = $m("mMsg");
+    msg.classList.add("err");
+    if (!vid) { msg.textContent = "유튜브 링크를 알아보지 못했습니다. 영상 주소 전체를 붙여 넣어 주세요."; return; }
+    if (Number.isNaN(a) || Number.isNaN(z)) { msg.textContent = "시각은 1:33 또는 93 처럼 적어 주세요."; return; }
+    if (a != null && z != null && z <= a) { msg.textContent = "끝 시각이 시작보다 뒤여야 합니다."; return; }
+    const s = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), vid, title: "", start: a, end: z};
+    st.songs.push(s); sel.add(s.id); save(); renderList(); fetchTitle(s);
+    msg.classList.remove("err"); msg.textContent = `추가했습니다 · ${range(s)}`;
+    $m("mUrl").value = $m("mStart").value = $m("mEnd").value = ""; $m("mUrl").focus();
+  };
+
+  // ---------- modes ----------
+  function renderModes() {
+    $m("mSeq").setAttribute("aria-pressed", String(!st.shuffle)); $m("mShuf").setAttribute("aria-pressed", String(st.shuffle));
+    document.querySelectorAll("[data-rep]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.rep === st.rep)));
+  }
+  $m("mSeq").onclick = () => { st.shuffle = false; save(); renderModes(); rebuildOrder(true); renderQueue(); };
+  $m("mShuf").onclick = () => { st.shuffle = true; save(); renderModes(); rebuildOrder(true); renderQueue(); };
+  document.querySelectorAll("[data-rep]").forEach(b => b.onclick = () => { st.rep = b.dataset.rep; save(); renderModes(); });
+
+  // ---------- queue / order ----------
+  const cur = () => (pos >= 0 && pos < order.length) ? song(order[pos]) : null;
+  function rebuildOrder(keepCurrent) {
+    const now = cur() && cur().id;
+    order = st.queue.filter(id => song(id));
+    if (st.shuffle) {
+      for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+      if (keepCurrent && now && order.includes(now)) { order.splice(order.indexOf(now), 1); order.unshift(now); }
+    }
+    pos = now ? order.indexOf(now) : (order.length ? Math.max(pos, -1) : -1);
+  }
+  function renderQueue() {
+    const box = $m("mQueue");
+    $m("mini").hidden = !order.length; $m("mQueueCtl").hidden = !order.length;
+    if (!order.length) { box.textContent = "비어 있습니다. 노래를 선택하고 ‘플레이리스트 추가’를 누르면 화면 오른쪽 위에 작은 플레이어가 생깁니다."; }
+    else box.innerHTML = `${order.length}곡 · ${st.shuffle ? "셔플" : "순서대로"} · ${{off: "반복 없음", all: "전체 반복", one: "한 곡 반복"}[st.rep]}<ol>` +
+      order.map((id, i) => `<li class="${i === pos ? "now" : ""}">${esc(song(id).title || song(id).vid)} <span class="num">(${range(song(id))})</span></li>`).join("") + "</ol>";
+    const c = cur();
+    $m("miniTitle").textContent = c ? (c.title || "제목 불러오는 중…") : (order.length ? `${order.length}곡 대기 중` : "–");
+    $m("miniTitle").title = $m("miniTitle").textContent;
+    $m("miniIcon").setAttribute("d", playing ? "M7 5h4v14H7zM13 5h4v14h-4z" : "M8 5v14l11-7z");
+    $m("miniPlay").setAttribute("aria-label", playing ? "일시정지" : "재생");
+    document.querySelectorAll(".mrow").forEach(r => r.classList.toggle("now", !!c && r.dataset.id === c.id));
+  }
+  function addSelected(replace) {
+    const ids = st.songs.filter(s => sel.has(s.id)).map(s => s.id);
+    if (replace) st.queue = ids; else ids.forEach(id => { if (!st.queue.includes(id)) st.queue.push(id); });
+    if (replace) pos = -1;
+    rebuildOrder(!replace); save(); renderQueue();
+    if (replace || !playing) go(Math.max(pos, 0), true);
+  }
+  $m("mToQueue").onclick = () => addSelected(false);
+  $m("mPlayNow").onclick = () => addSelected(true);
+  $m("mClear").onclick = () => { stop(); st.queue = []; order = []; pos = -1; save(); renderQueue(); };
+
+  // ---------- YouTube player ----------
+  let apiP = null;
+  function api() {
+    if (apiP) return apiP;
+    apiP = new Promise(res => {
+      window.onYouTubeIframeAPIReady = () => res();
+      const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(sc);
+    }).then(() => new Promise(res => {
+      player = new YT.Player("ytPlayer", {width: 320, height: 180, playerVars: {playsinline: 1, controls: 0, disablekb: 1, rel: 0},
+        events: {onReady: () => { ready = true; res(); }, onStateChange: onState, onError: () => { switching = false; fadeThen(() => advance(false), 0); }}});
+    }));
+    return apiP;
+  }
+  function ramp(to, sec, done) {
+    clearInterval(rampT);
+    const from = vol, steps = Math.max(1, Math.round(sec * 20)); let i = 0;
+    rampT = setInterval(() => {
+      i++; vol = from + (to - from) * i / steps;
+      try { player.setVolume(Math.round(vol)); } catch (_) {}
+      if (i >= steps) { clearInterval(rampT); done && done(); }
+    }, 50);
+  }
+  async function go(i, userAction) {
+    if (!order.length) return;
+    pos = (i + order.length) % order.length;
+    const s = cur(); renderQueue(); renderList();
+    await api();
+    fading = false; switching = true; vol = 0; player.setVolume(0); player.unMute();
+    player.loadVideoById({videoId: s.vid, startSeconds: s.start || 0});
+    playing = true; renderQueue();
+  }
+  function onState(e) {
+    if (e.data === YT.PlayerState.PLAYING) {
+      playing = true; switching = false;
+      if (vol < 100 && !fading) ramp(100, FADE_IN);
+      const s = cur(); if (s && !s.title) { const t = player.getVideoData().title; if (t) { s.title = t; save(); renderList(); } }
+    } else if (e.data === YT.PlayerState.PAUSED) playing = false;
+    else if (e.data === YT.PlayerState.ENDED && !fading) advance(true);
+    renderQueue();
+  }
+  function advance(auto) {
+    if (auto && st.rep === "one") return go(pos);
+    if (pos + 1 >= order.length) {
+      if (st.rep === "off" && auto) { stop(); return; }
+      if (st.shuffle) { const last = cur() && cur().id; rebuildOrder(false); if (order.length > 1 && order[0] === last) order.push(order.shift()); }
+      return go(0);
+    }
+    go(pos + 1);
+  }
+  function next(auto) { fadeThen(() => advance(auto), auto ? FADE_OUT : 0.8); }
+  function prev() {
+    const s = cur(); let t = 0; try { t = player.getCurrentTime(); } catch (_) {}
+    fadeThen(() => (s && t - (s.start || 0) > 3) ? go(pos) : go(pos - 1), 0.8);
+  }
+  function fadeThen(fn, sec) {
+    if (!ready || !playing) { fn(); return; }
+    fading = true; ramp(0, sec, () => { fading = false; fn(); });
+  }
+  function stop() { clearInterval(rampT); fading = false; playing = false; try { player.stopVideo(); } catch (_) {} renderQueue(); }
+  // watch the segment end: start fading FADE_OUT seconds early, then move on
+  setInterval(() => {
+    if (!ready || !playing || fading || switching) return;
+    const s = cur(); if (!s) return;
+    let t, d; try { t = player.getCurrentTime(); d = player.getDuration(); } catch (_) { return; }
+    const end = s.end != null ? Math.min(s.end, d || s.end) : d;
+    if (end && t >= end - FADE_OUT) next(true);
+  }, 250);
+
+  $m("miniPlay").onclick = async () => {
+    if (!order.length) return;
+    if (pos < 0 || !ready) return go(Math.max(pos, 0), true);
+    if (playing) { ramp(0, 0.4, () => player.pauseVideo()); }
+    else { player.playVideo(); }
+  };
+  $m("miniNext").onclick = () => next(false);
+  $m("miniPrev").onclick = () => prev();
+
+  // ---------- backup ----------
+  $m("mExport").onclick = async () => {
+    const txt = JSON.stringify(st.songs.map(({vid, title, start, end}) => ({vid, title, start, end})));
+    try { await navigator.clipboard.writeText(txt); alert(`${st.songs.length}곡을 복사했습니다. 다른 기기의 가져오기에 붙여 넣으세요.`); }
+    catch (_) { prompt("아래 글을 복사하세요", txt); }
+  };
+  $m("mImport").onclick = () => {
+    const txt = prompt("내보내기한 글을 붙여 넣으세요"); if (!txt) return;
+    try {
+      const arr = JSON.parse(txt); let n = 0;
+      for (const x of arr) if (x && /^[\w-]{11}$/.test(x.vid)) {
+        st.songs.push({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), vid: x.vid, title: String(x.title || ""),
+          start: Number.isFinite(x.start) ? x.start : null, end: Number.isFinite(x.end) ? x.end : null}); n++;
+      }
+      save(); renderList(); alert(`${n}곡을 가져왔습니다.`);
+    } catch (_) { alert("형식이 맞지 않습니다."); }
+  };
+
+  rebuildOrder(false); pos = -1; renderModes(); renderList(); renderQueue();
+  // load the player early so a tap can start sound right away (mobile browsers need the tap to reach play directly)
+  if (st.songs.length) api();
+  $m("tabBtnMusic").addEventListener("click", () => api(), {once: true});
+  st.songs.filter(s => !s.title).forEach(fetchTitle);
+}
 </script>
 
 </body>
