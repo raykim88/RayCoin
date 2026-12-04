@@ -157,6 +157,7 @@ tr.pick td:first-child::after{content:" 매수";font-size:.68rem;color:var(--acc
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;font-size:.84rem}
 [hidden]{display:none !important}
 .tabs{display:flex;gap:6px;width:max-content;max-width:100%}
+@media (max-width:480px){.tabs{width:100%}.tabs button{flex:1 1 0;padding:4px 0;min-width:0}}
 .tabs button{appearance:none;border:1px solid transparent;color:var(--muted);font:600 .88rem var(--f-body);
   padding:4px 24px;border-radius:8px;cursor:pointer;min-height:30px;opacity:.75}
 #tabBtnCoin{background:var(--t-coin)} #tabBtnStock{background:var(--t-stock)} #tabBtnNews{background:var(--t-news)}
@@ -219,6 +220,7 @@ footer{font-size:.75rem;color:var(--muted)}
 .mt b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mt span{font-size:.78rem;color:var(--muted)}
 .mrow .acts{display:flex;gap:2px}
+@media (max-width:480px){.mrow{grid-template-columns:auto minmax(0,1fr);padding:8px 10px}.mrow .acts{grid-column:2;margin-left:-8px}.mrow .acts button{padding:4px 8px}.mctl .spacer{display:none}.mctl .mbtn{flex:1 1 auto}.mini{margin-left:0;width:100%}.mini .mtitle{flex:1;max-width:none}}
 .mrow .acts button{background:none;border:0;color:var(--muted);cursor:pointer;padding:6px 8px;border-radius:6px;font:inherit;font-size:.8rem}
 .mrow .acts button:hover{background:var(--chip);color:var(--ink)}
 .medit{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -536,8 +538,8 @@ footer{font-size:.75rem;color:var(--muted)}
       <h2>노래 추가</h2>
       <form id="mAdd" class="madd" autocomplete="off">
         <input id="mUrl" type="url" placeholder="유튜브 링크 붙여넣기" aria-label="유튜브 링크" required>
-        <input id="mStart" placeholder="시작 1:33" aria-label="시작 시각 (분:초)" inputmode="decimal">
-        <input id="mEnd" placeholder="끝 2:50" aria-label="끝 시각 (분:초)" inputmode="decimal">
+        <input id="mStart" placeholder="시작 1:33 (133)" aria-label="시작 시각 (분:초)" inputmode="numeric" autocomplete="off">
+        <input id="mEnd" placeholder="끝 2:50 (250)" aria-label="끝 시각 (분:초)" inputmode="numeric" autocomplete="off">
         <button class="mbtn">추가</button>
       </form>
       <p class="mmsg" id="mMsg">시작·끝을 비우면 처음부터 끝까지 재생합니다.</p>
@@ -564,7 +566,7 @@ footer{font-size:.75rem;color:var(--muted)}
       <p class="mmsg">노래 목록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서는 내보내기한 글을 가져오기에 붙여 넣으세요.</p>
       <div class="mctl"><button class="mbtn ghost" id="mExport">내보내기 (복사)</button><button class="mbtn ghost" id="mImport">가져오기</button></div>
     </details>
-    <footer>곡 사이에는 소리를 2.5초 동안 줄였다가 다음 곡에서 2초 동안 키웁니다. 아이폰은 브라우저가 볼륨 조절을 막아 페이드가 적용되지 않고, 화면이 꺼지면 재생이 멈출 수 있습니다.</footer>
+    <footer>곡 사이에는 소리를 1.5초 동안 줄였다가 다음 곡에서 1.5초 동안 키웁니다. 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
   </div>
   <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇 기록은 1분마다 GitHub(live-data 브랜치)에서, 시세는 5초마다 Upbit에서 직접 읽습니다. 투자 권유가 아닙니다.</footer></div>
 </div>
@@ -1316,7 +1318,8 @@ setInterval(loadPrices, 5000);
 // ---- Music tab (12/4): YouTube segments, shuffle/repeat, header mini player, fade between songs ----
 {
   const $m = id => document.getElementById(id);
-  const KEY = "rt-music", FADE_OUT = 2.5, FADE_IN = 2.0;
+  const KEY = "rt-music", FADE_OUT = 1.5, FADE_IN = 1.5;
+  let switchAt = 0, userPaused = false, hiddenAt = 0;
   let st = {songs: [], queue: [], shuffle: false, rep: "all"};
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
@@ -1326,7 +1329,15 @@ setInterval(loadPrices, 5000);
   const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
   function parseT(v) {
     v = String(v || "").trim(); if (!v) return null;
-    if (!/^\d+(:\d{1,2}){0,2}(\.\d+)?$/.test(v)) return NaN;
+    v = v.replace(/[.,;\s]+/g, ":");                 // 1.33 / 1,33 / 1 33 → 1:33
+    if (/^\d+$/.test(v)) {                              // digits only: 133 → 1:33, 10215 → 1:02:15, 45 → 0:45
+      if (v.length <= 2) return +v;
+      const sec = +v.slice(-2), rest = v.slice(0, -2);
+      if (sec >= 60) return NaN;
+      if (rest.length <= 2) return +rest * 60 + sec;
+      return +rest.slice(0, -2) * 3600 + +rest.slice(-2) * 60 + sec;
+    }
+    if (!/^\d+(:\d{1,2}){1,2}$/.test(v)) return NaN;
     return v.split(":").reduce((a, x) => a * 60 + parseFloat(x), 0);
   }
   const fmt = x => x == null ? "" : `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
@@ -1447,6 +1458,10 @@ setInterval(loadPrices, 5000);
   $m("mPlayNow").onclick = () => addSelected(true);
   $m("mClear").onclick = () => { stop(); st.queue = []; order = []; pos = -1; save(); renderQueue(); };
 
+  document.addEventListener("focusout", e => {
+    const el = e.target; if (!el.matches || !el.matches("#mStart,#mEnd,.medit input")) return;
+    const v = parseT(el.value); if (v != null && !Number.isNaN(v)) el.value = fmt(v);
+  });
   // ---------- YouTube player ----------
   let apiP = null;
   function api() {
@@ -1462,12 +1477,15 @@ setInterval(loadPrices, 5000);
   }
   function ramp(to, sec, done) {
     clearInterval(rampT);
-    const from = vol, steps = Math.max(1, Math.round(sec * 20)); let i = 0;
-    rampT = setInterval(() => {
-      i++; vol = from + (to - from) * i / steps;
+    if (document.hidden) sec = 0;
+    const from = vol, t0 = Date.now(), ms = sec * 1000;
+    const step = () => {
+      const k = ms ? Math.min(1, (Date.now() - t0) / ms) : 1;
+      vol = from + (to - from) * k;
       try { player.setVolume(Math.round(vol)); } catch (_) {}
-      if (i >= steps) { clearInterval(rampT); done && done(); }
-    }, 50);
+      if (k >= 1) { clearInterval(rampT); done && done(); return true; }
+    };
+    if (!step()) rampT = setInterval(step, 50);
   }
   async function go(i, userAction) {
     if (!order.length) return;
@@ -1475,15 +1493,20 @@ setInterval(loadPrices, 5000);
     const s = cur(); renderQueue(); renderList();
     await api();
     fading = false; switching = true; vol = 0; player.setVolume(0); player.unMute();
-    player.loadVideoById({videoId: s.vid, startSeconds: s.start || 0});
-    playing = true; renderQueue();
+    const o = {videoId: s.vid, startSeconds: s.start || 0}; if (s.end != null) o.endSeconds = s.end;
+    player.loadVideoById(o); switchAt = Date.now();
+    playing = true; renderQueue(); media(s);
   }
   function onState(e) {
     if (e.data === YT.PlayerState.PLAYING) {
-      playing = true; switching = false;
+      playing = true; switching = false; userPaused = false;
       if (vol < 100 && !fading) ramp(100, FADE_IN);
       const s = cur(); if (s && !s.title) { const t = player.getVideoData().title; if (t) { s.title = t; save(); renderList(); } }
-    } else if (e.data === YT.PlayerState.PAUSED) playing = false;
+    } else if (e.data === YT.PlayerState.PAUSED) {
+      // the phone paused us because the page went to the background → resume
+      if (!userPaused && !fading && (document.hidden || Date.now() - hiddenAt < 1500)) { setTimeout(() => { try { player.playVideo(); } catch (_) {} }, 300); }
+      else playing = false;
+    }
     else if (e.data === YT.PlayerState.ENDED && !fading) advance(true);
     renderQueue();
   }
@@ -1508,9 +1531,19 @@ setInterval(loadPrices, 5000);
   function stop() { clearInterval(rampT); fading = false; playing = false; try { player.stopVideo(); } catch (_) {} renderQueue(); }
   // watch the segment end: start fading FADE_OUT seconds early, then move on
   setInterval(() => {
-    if (!ready || !playing || fading || switching) return;
+    if (!ready) return;
+    // stuck while loading the next song (autoplay refused, slow network): nudge, then skip
+    if (switching && playing && switchAt) {
+      const w = Date.now() - switchAt;
+      if (w > 20000) { switchAt = 0; switching = false; advance(false); }
+      else if (w > 5000 && w % 5000 < 260) { try { player.playVideo(); } catch (_) {} }
+      return;
+    }
+    if (!playing || fading || switching) return;
     const s = cur(); if (!s) return;
     let t, d; try { t = player.getCurrentTime(); d = player.getDuration(); } catch (_) { return; }
+    try { const vd = player.getVideoData(); if (vd && vd.video_id && vd.video_id !== s.vid) return; } catch (_) {}
+    if (t < (s.start || 0) - 1 || (d && d <= (s.start || 0) + 1)) return;   // an ad is playing: don't fade/skip on its clock
     const end = s.end != null ? Math.min(s.end, d || s.end) : d;
     if (end && t >= end - FADE_OUT) next(true);
   }, 250);
@@ -1518,10 +1551,30 @@ setInterval(loadPrices, 5000);
   $m("miniPlay").onclick = async () => {
     if (!order.length) return;
     if (pos < 0 || !ready) return go(Math.max(pos, 0), true);
-    if (playing) { ramp(0, 0.4, () => player.pauseVideo()); }
-    else { player.playVideo(); }
+    if (playing) { userPaused = true; ramp(0, 0.4, () => player.pauseVideo()); }
+    else { userPaused = false; player.playVideo(); }
   };
   $m("miniNext").onclick = () => next(false);
+  // lock-screen / earphone controls (Android Chrome etc.)
+  function media(s) {
+    if (!("mediaSession" in navigator)) return;
+    try { navigator.mediaSession.metadata = new MediaMetadata({title: s.title || "RayTrade Music", artist: "RayTrade", artwork: [{src: `https://i.ytimg.com/vi/${s.vid}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg"}]}); } catch (_) {}
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden || !ready || !playing || userPaused) return;
+    hiddenAt = Date.now();
+    clearInterval(rampT); vol = 100; try { player.setVolume(100); } catch (_) {}
+    if (fading) { fading = false; advance(true); }
+    setTimeout(() => { try { if (player.getPlayerState() !== YT.PlayerState.PLAYING && !userPaused) player.playVideo(); } catch (_) {} }, 700);
+  });
+  if ("mediaSession" in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler("play", () => { userPaused = false; if (ready) player.playVideo(); });
+      navigator.mediaSession.setActionHandler("pause", () => { userPaused = true; if (ready) player.pauseVideo(); });
+      navigator.mediaSession.setActionHandler("nexttrack", () => next(false));
+      navigator.mediaSession.setActionHandler("previoustrack", () => prev());
+    } catch (_) {}
+  }
   $m("miniPrev").onclick = () => prev();
 
   // ---------- backup ----------
