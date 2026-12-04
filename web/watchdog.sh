@@ -15,7 +15,7 @@ while true; do
     RC_API=https://api.bithumb.com/v1 RC_FEE=0.0025 RC_OVERRIDES=shadow/overrides.json nohup python3 paper_futures.py --resume shadow/bithumb_status.json \
       --log shadow/bithumb_log.txt --status shadow/bithumb_status.json >> shadow/stdout.txt 2>&1 &
   fi
-  # 11-25 (user): aggressive $50 — 2h +10% pump fade with fast exits on Upbit prices, own status/log
+  # 11-25 (user): aggressive $50 pump fade. 12/4 aggr-5: OKX-perp coins only, priced on OKX (old account in aggr_v1/)
   if [ -f aggr/status.json ] && ! pgrep -f "paper_futures.py --resume aggr/status.json" >/dev/null; then
     echo "[$(date +%H:%M:%S)] WATCHDOG restart aggr" >> aggr/log.txt
     RC_OVERRIDES=aggr/overrides.json nohup python3 paper_futures.py --resume aggr/status.json \

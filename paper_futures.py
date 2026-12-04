@@ -99,8 +99,48 @@ class FuturesBot(v2.Bot):
         fees = FEE * lev * (1 + px / p["entry"])
         return lev * ret - fees
 
+    # ---------- 12/4 (user): aggr-5 trades only coins with an OKX USDT perpetual, priced on OKX ----------
+    def okx_on(self):
+        return self.params.get("price_src") == "okx"
+
+    def okx_px(self):
+        """Last price of every OKX USDT perpetual, keyed by base symbol (one public call). {} on failure."""
+        import urllib.request
+        try:
+            req = urllib.request.Request("https://www.okx.com/api/v5/market/tickers?instType=SWAP",
+                                         headers={"User-Agent": "curl/8.0"})
+            r = json.load(urllib.request.urlopen(req, timeout=10))
+            return {d["instId"][:-10]: float(d["last"]) for d in r.get("data", []) if d["instId"].endswith("-USDT-SWAP")}
+        except Exception as e:
+            self.log(f"WARN okx price: {e!r}")
+            return {}
+
+    def okx_prices(self, opens):
+        """market -> OKX price for open OKX-priced positions; positions without a quote are left out (never
+        mixed with Upbit KRW prices, whose units differ)."""
+        q = self.okx_px()
+        return {p["market"]: q[p["symbol"]] for p in opens if p.get("px_src") == "okx" and p["symbol"] in q}
+
+    def allowed(self):
+        f = self.params.get("pump_allow_file")
+        if not f:
+            return None
+        try:
+            return set(json.load(open(f, encoding="utf-8"))["symbols"])
+        except Exception as e:
+            self.log(f"WARN allow list: {e!r}")
+            return set()
+
     def buy(self, row, why):
         m, px = row["market"], row["price"]
+        src = None
+        if self.okx_on() and row.get("force_side") == "SHORT":
+            q = self.okx_px().get(m[4:])
+            if not q:
+                self.log(f"SKIP {m}: OKX 선물 시세 없음")
+                return
+            px, src = q, "okx"
+            why += f" · OKX 선물 @ {q:g} USDT"
         side, lev = self.decide(row)
         key = f"{m}#{sum(1 for k in self.pos if k.startswith(m + '#')) + 1}"
         liq = px * (1 - 1 / lev + MMR) if side > 0 else px * (1 + 1 / lev - MMR)
@@ -115,8 +155,10 @@ class FuturesBot(v2.Bot):
                              status="OPEN", mode="normal", reason=None, exit_time=None,
                              series=[round(-FEE * lev * 200, 3)], slope=0.0, rsi=50, score=round(row["score"], 2),
                              bought_min=self.gmin, bought_time=v1.now_kst(), round=self.round, vol=row["vol"])
-        self.log(f"OPEN {label:<9} {m:<12} @ {px:,.4f}  margin ${margin:.2f}  liq {liq:,.4f}  ({why}, score {row['score']:.2f})")
-        self.event("BUY", m, f"{label} 진입 @ {px:,.4f} · 증거금 ${margin:.2f} · 청산가 {liq:,.4f} · {why}")
+        if src:
+            self.pos[key]["px_src"] = src
+        self.log(f"OPEN {label:<9} {m:<12} @ {px:,.6g}  margin ${margin:.2f}  liq {liq:,.6g}  ({why}, score {row['score']:.2f})")
+        self.event("BUY", m, f"{label} 진입 @ {px:,.6g} · 증거금 ${margin:.2f} · 청산가 {liq:,.6g} · {why}")
 
     def sell(self, p, px, why, kind="SELL"):
         pnl = self.pnl(p, px) if why != "청산" else -1.0
@@ -127,8 +169,8 @@ class FuturesBot(v2.Bot):
             self.stopped_at = getattr(self, "stopped_at", {})
             self.stopped_at[p["market"]] = self.gmin   # no re-entry for STOP_BAN minutes
         tag = f"{p.get('side', 'SPOT')} {p.get('lev', 1)}x"
-        self.log(f"CLOSE {tag:<9} {p['market']:<12} @ {px:,.4f}  ROE {pnl*100:+.2f}%  [{why}]")
-        self.event(kind, p["market"], f"{tag} 종료 @ {px:,.4f} · ROE {pnl*100:+.2f}% · {why}")
+        self.log(f"CLOSE {tag:<9} {p['market']:<12} @ {px:,.6g}  ROE {pnl*100:+.2f}%  [{why}]")
+        self.event(kind, p["market"], f"{tag} 종료 @ {px:,.6g} · ROE {pnl*100:+.2f}% · {why}")
 
     # ---------- switching from spot ----------
     def convert_from_spot(self):
@@ -406,6 +448,9 @@ class FuturesBot(v2.Bot):
                 if not opens:
                     continue
                 px = {t["market"]: t["trade_price"] for t in v1.get("ticker", markets=",".join(sorted({p["market"] for p in opens})))}
+                if any(p.get("px_src") == "okx" for p in opens):
+                    px = {k: v for k, v in px.items() if not any(p["market"] == k and p.get("px_src") == "okx" for p in opens)}
+                    px.update(self.okx_prices(opens))
                 sl = float(self.params.get("xs_sl", XS_SL))
                 for p in opens:
                     if p["market"] not in px or "side" not in p:
@@ -429,6 +474,11 @@ class FuturesBot(v2.Bot):
                 self.log(f"WARN fast stop: {e!r}")
 
     def xs_exits(self, prices):
+        if any(p.get("px_src") == "okx" for p in self.open_pos()):
+            okx = self.okx_prices(self.open_pos())
+            prices = {k: v for k, v in prices.items()
+                      if not any(p["market"] == k and p.get("px_src") == "okx" for p in self.open_pos())}
+            prices.update(okx)
         sl = float(self.params.get("xs_sl", XS_SL))
         for p in self.open_pos():
             if "side" not in p or p["market"] not in prices:
@@ -483,6 +533,9 @@ class FuturesBot(v2.Bot):
         tickers.sort(key=lambda t: t["acc_trade_price_24h"], reverse=True)
         n = int(self.params.get("pump_universe", 40))
         pool = [t for t in tickers if t["market"] not in warned and t["market"] != "KRW-BTC"][:n]
+        allow = self.allowed()
+        if allow is not None:      # 12/4 aggr-5: only coins shortable on an OKX USDT perpetual
+            pool = [t for t in pool if t["market"][4:] in allow]
         held = {p["market"] for p in self.open_pos()}
         look = int(round(float(self.params.get("pump_look_h", 2)) * 12))      # 5-minute bars
         th = float(self.params.get("pump_th", 20.0))
