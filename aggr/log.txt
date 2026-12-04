@@ -16698,3 +16698,10 @@
 [09:31:58] R1291 t+22m | PONS  +6.08% s+0.00 r50 | RITUAL  +3.19% s+0.00 r50
 [09:32:58] R1291 t+23m | PONS  +6.08% s+0.00 r50 | RITUAL  +1.35% s+0.00 r50
 [09:33:58] R1291 t+24m | PONS  +6.08% s+0.00 r50 | RITUAL  +8.73% s+0.00 r50
+[09:34:58] R1291 t+25m | PONS  +6.08% s+0.00 r50 | RITUAL  +3.19% s+0.00 r50
+[09:36:31] OPEN SHORT 5x  KRW-SANC     @ 87.5000  margin $172.58  liq 104.5625  (2시간 +16.1% 급등 → 되돌림 숏 · 확신 1점(30분 +4.7%, 거래대금 1.4배, 24시간 +7.5%), score 16.09)
+[09:36:31] pump: SANC +16.1%
+[09:36:31] R1291 t+26m | PONS  +2.79% s+0.00 r50 | RITUAL -11.58% s+0.00 r50 | SANC  -0.50% s+0.00 r50
+[00:37:05] WATCHDOG restart aggr
+[09:37:09] === RESUME from round 1291 · 3 open positions ===
+[09:37:09] === ROUND 1291 continues at minute 26 ===
