@@ -512,7 +512,7 @@ footer{font-size:.75rem;color:var(--muted)}
       <p class="mmsg">노래 목록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서는 내보내기한 글을 가져오기에 붙여 넣으세요.</p>
       <div class="mctl"><button class="mbtn ghost" id="mExport">내보내기 (복사)</button><button class="mbtn ghost" id="mImport">가져오기</button></div>
     </details>
-    <footer>곡 사이에는 소리를 1.5초 동안 줄였다가 다음 곡에서 1.5초 동안 키웁니다. 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
+    <footer>곡 사이에는 소리를 2.5초 동안 줄였다가 다음 곡에서 2초 동안 키웁니다. 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
   </div>
   <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇이 1분마다 Upbit 시세를 읽고, Claude가 그 결과를 이 페이지로 보냅니다. 투자 권유가 아닙니다.</footer></div>
 </div>
@@ -1206,7 +1206,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
 // ---- Music tab (12/4): YouTube segments, shuffle/repeat, header mini player, fade between songs ----
 {
   const $m = id => document.getElementById(id);
-  const KEY = "rt-music", FADE_OUT = 1.5, FADE_IN = 1.5;
+  const KEY = "rt-music", FADE_OUT = 2.5, FADE_IN = 2.0;
   let switchAt = 0, userPaused = false, hiddenAt = 0;
   let st = {songs: [], queue: [], shuffle: false, rep: "all"};
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
