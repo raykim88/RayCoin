@@ -22935,3 +22935,7 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [12:52:43] pump: BIGTIME +13.2%
 [12:52:43] R1298 t+11m | BIGTIME  -0.50% s+0.00 r50
 [12:53:13] R1298 t+12m | BIGTIME  -4.61% s+0.00 r50
+[12:54:13] R1298 t+13m | BIGTIME -21.86% s+0.00 r50
+[12:55:13] R1298 t+14m | BIGTIME -17.75% s+0.00 r50
+[12:56:13] R1298 t+15m | BIGTIME -20.21% s+0.00 r50
+[12:57:05] CLOSE SHORT 5x  KRW-BIGTIME  @ 6.5200  ROE -35.82%  [손절 (가격 -6%, 10초 점검)]
