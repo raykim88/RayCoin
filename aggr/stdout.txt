@@ -22673,3 +22673,9 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:11:30] pump: SANC +10.5%
 [09:11:30] R1291 t+01m | PONS  +9.37% s+0.00 r50 | RITUAL +13.18% s+0.00 r50 | SANC  -0.50% s+0.00 r50
 [09:11:58] R1291 t+02m | PONS  +9.37% s+0.00 r50 | RITUAL +24.90% s+0.00 r50 | SANC  -3.47% s+0.00 r50
+[09:12:59] R1291 t+03m | PONS  +9.37% s+0.00 r50 | RITUAL +24.90% s+0.00 r50 | SANC  -1.69% s+0.00 r50
+[09:13:58] R1291 t+04m | PONS  +9.37% s+0.00 r50 | RITUAL +24.90% s+0.00 r50 | SANC  +8.42% s+0.00 r50
+[09:14:58] R1291 t+05m | PONS  +9.37% s+0.00 r50 | RITUAL +21.00% s+0.00 r50 | SANC  -5.26% s+0.00 r50
+[09:15:40] CLOSE SHORT 5x  KRW-RITUAL   @ 249.0000  ROE +13.18%  [추적 청산 (최고 +5.1%에서 2%p 반납, 10초 점검)]
+[09:15:40] CLOSE SHORT 5x  KRW-SANC     @ 89.2000  ROE -30.84%  [손절 (가격 -6%, 10초 점검)]
+[09:16:03] pump skip SANC +16.7%: 30분 +15.5% 아직 가속 중 (기준 10%)
