@@ -22710,3 +22710,14 @@ ValueError: not enough values to unpack (expected 2, got 1)
 [09:37:09] === RESUME from round 1291 · 3 open positions ===
 [09:37:09] === ROUND 1291 continues at minute 26 ===
 [09:38:09] R1291 t+27m | PONS  +6.08% s+0.00 r50 | SANC  -2.21% s+0.00 r50 | RITUAL  -0.50% s+0.00 r50
+[09:39:09] R1291 t+28m | PONS  +9.37% s+0.00 r50 | SANC  -2.21% s+0.00 r50 | RITUAL  -7.88% s+0.00 r50
+[09:40:09] R1291 t+29m | PONS  +9.37% s+0.00 r50 | SANC  -2.79% s+0.00 r50 | RITUAL  -7.88% s+0.00 r50
+[09:41:09] R1291 t+30m | PONS  +9.37% s+0.00 r50 | SANC  -2.21% s+0.00 r50 | RITUAL  -4.19% s+0.00 r50
+[09:41:10] === ROUND 1291 REPORT: value $711.670 / invested $50.00 (+1323.34%), round PnL -71.730$ ===
+[09:41:10] === ROUND 1292 start ===
+[09:42:40] R1292 t+01m | PONS  +9.37% s+0.00 r50 | SANC  +0.64% s+0.00 r50 | RITUAL  -2.35% s+0.00 r50
+[09:43:10] R1292 t+02m | PONS  +9.37% s+0.00 r50 | SANC  +1.22% s+0.00 r50 | RITUAL  +3.19% s+0.00 r50
+[09:44:11] R1292 t+03m | PONS  +9.37% s+0.00 r50 | SANC  +1.22% s+0.00 r50 | RITUAL  +6.88% s+0.00 r50
+[09:45:10] R1292 t+04m | PONS  +9.37% s+0.00 r50 | SANC +15.51% s+0.00 r50 | RITUAL +14.27% s+0.00 r50
+[09:46:10] R1292 t+05m | PONS  +9.37% s+0.00 r50 | SANC +19.51% s+0.00 r50 | RITUAL +10.58% s+0.00 r50
+[09:46:52] CLOSE SHORT 5x  KRW-SANC     @ 86.0000  ROE +8.08%  [추적 청산 (최고 +4.0%에서 2%p 반납, 10초 점검)]
