@@ -187,10 +187,20 @@ footer{font-size:.75rem;color:var(--muted)}
 
 /* ---- Music tab + mini player (12/4) ---- */
 #tabBtnMusic{background:var(--t-music)}
-.madd{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px auto;gap:8px}
+.madd{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px 130px auto;gap:8px}
+.madd select{min-width:0;font:inherit;font-size:.9rem;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.mfolds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.mfolds button{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 .85rem var(--f-body);padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.mfolds button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mfolds button .num{font-weight:400;opacity:.7;margin-left:4px}
+.mfolds button.add{border-style:dashed;color:var(--muted)}
+.mfctl{display:flex;gap:4px;margin-bottom:8px}
+.mfctl button{background:none;border:0;color:var(--muted);cursor:pointer;padding:4px 8px;border-radius:6px;font:inherit;font-size:.8rem}
+.mfctl button:hover{background:var(--chip);color:var(--ink)}
+.medit select{font:inherit;font-size:.9rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 .madd input,.medit input{min-width:0;font:inherit;font-size:.9rem;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 .madd input:focus-visible,.medit input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
-@media (max-width:560px){.madd{grid-template-columns:1fr 1fr}.madd #mUrl{grid-column:1/-1}.madd button{grid-column:1/-1}}
+@media (max-width:560px){.madd{grid-template-columns:1fr 1fr}.madd #mUrl{grid-column:1/-1}.madd select{grid-column:1/-1}.madd button{grid-column:1/-1}}
 .mbtn{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 .88rem var(--f-body);padding:7px 16px;border-radius:8px;cursor:pointer;min-height:34px}
 .mbtn.ghost{background:none;color:var(--ink);border-color:var(--line)}
 .mbtn:disabled{opacity:.4;cursor:default}
@@ -486,12 +496,15 @@ footer{font-size:.75rem;color:var(--muted)}
         <input id="mUrl" type="url" placeholder="유튜브 링크 붙여넣기" aria-label="유튜브 링크" required>
         <input id="mStart" placeholder="시작 1:33 (133)" aria-label="시작 시각 (분:초)" inputmode="numeric" autocomplete="off">
         <input id="mEnd" placeholder="끝 2:50 (250)" aria-label="끝 시각 (분:초)" inputmode="numeric" autocomplete="off">
+        <select id="mFolder" aria-label="넣을 폴더"></select>
         <button class="mbtn">추가</button>
       </form>
-      <p class="mmsg" id="mMsg">시작·끝을 비우면 처음부터 끝까지 재생합니다.</p>
+      <p class="mmsg" id="mMsg">시작·끝을 비우면 처음부터 끝까지 재생합니다. 넣을 폴더를 고르고 추가하세요.</p>
     </section>
     <section>
       <h2>내 노래</h2>
+      <div class="mfolds" id="mFolds" role="group" aria-label="폴더"></div>
+      <div class="mfctl"><button type="button" id="mFRen">폴더 이름 바꾸기</button><button type="button" id="mFDel">폴더 삭제</button></div>
       <div class="mbar"><label><input type="checkbox" id="mAll"> 전체 선택</label><span id="mCount" class="num"></span></div>
       <div class="mlist" id="mList"><div class="empty">아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요.</div></div>
       <div class="mctl">
@@ -1212,6 +1225,19 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (_) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (_) {} };
   const sel = new Set();
+  const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  // folders (12/5): every song lives in one folder; existing songs go to "k발라드"
+  if (!Array.isArray(st.folders) || !st.folders.length) st.folders = [{id: "f-kballad", name: "k발라드"}];
+  st.songs.forEach(s => { if (!st.folders.some(f => f.id === s.folder)) s.folder = st.folders[0].id; });
+  if (!st.folders.some(f => f.id === st.cur)) st.cur = st.folders[0].id;
+  save();
+  const folder = id => st.folders.find(f => f.id === id);
+  const visible = () => st.songs.filter(s => s.folder === st.cur);
+  function addFolder(name) {
+    name = String(name || "").trim().slice(0, 30); if (!name) return null;
+    const ex = st.folders.find(f => f.name === name); if (ex) return ex.id;
+    const f = {id: "f-" + newId(), name}; st.folders.push(f); return f.id;
+  }
   let order = [], pos = -1, player = null, ready = false, playing = false, fading = false, vol = 100, rampT = null, switching = false;
 
   const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -1244,17 +1270,48 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
   }
 
   // ---------- list ----------
+  function renderFolders() {
+    $m("mFolds").innerHTML = st.folders.map(f => `<button type="button" data-f="${f.id}" aria-pressed="${f.id === st.cur}">${esc(f.name)}<span class="num">${st.songs.filter(s => s.folder === f.id).length}</span></button>`).join("") +
+      '<button type="button" class="add" data-f="__new">+ 새 폴더</button>';
+    $m("mFolder").innerHTML = st.folders.map(f => `<option value="${f.id}"${f.id === st.cur ? " selected" : ""}>${esc(f.name)}</option>`).join("") + '<option value="__new">+ 새 폴더…</option>';
+  }
+  function askNewFolder() { const n = prompt("새 폴더 이름"); return n ? addFolder(n) : null; }
+  $m("mFolds").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    let id = b.dataset.f;
+    if (id === "__new") { id = askNewFolder(); if (!id) return; }
+    st.cur = id; sel.clear(); save(); renderList();
+  });
+  $m("mFolder").onchange = e => {
+    if (e.target.value !== "__new") return;
+    const id = askNewFolder(); if (id) st.cur = id; save(); renderList();
+  };
+  $m("mFRen").onclick = () => {
+    const f = folder(st.cur), n = prompt("폴더 이름", f.name); if (!n || !n.trim()) return;
+    f.name = n.trim().slice(0, 30); save(); renderList(); renderQueue();
+  };
+  $m("mFDel").onclick = () => {
+    const f = folder(st.cur), n = visible().length;
+    if (st.folders.length === 1) { alert("폴더가 하나뿐이라 삭제할 수 없습니다. 이름을 바꿔 쓰세요."); return; }
+    if (!confirm(n ? `‘${f.name}’ 폴더와 안의 노래 ${n}곡을 삭제할까요?` : `‘${f.name}’ 폴더를 삭제할까요?`)) return;
+    const gone = new Set(visible().map(s => s.id));
+    st.songs = st.songs.filter(s => !gone.has(s.id)); st.queue = st.queue.filter(x => !gone.has(x));
+    st.folders = st.folders.filter(x => x.id !== f.id); st.cur = st.folders[0].id; sel.clear();
+    rebuildOrder(true); save(); renderList(); renderQueue();
+  };
   function renderList() {
-    const box = $m("mList");
-    if (!st.songs.length) { box.innerHTML = '<div class="empty">아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요.</div>'; }
-    else box.innerHTML = st.songs.map(s => `
+    renderFolders();
+    const box = $m("mList"), vis = visible();
+    [...sel].forEach(id => { if (!vis.some(s => s.id === id)) sel.delete(id); });
+    if (!vis.length) { box.innerHTML = `<div class="empty">${st.songs.length ? "이 폴더에 노래가 없습니다. 위에서 이 폴더를 골라 추가하거나, 다른 폴더의 노래를 ‘이동’으로 옮겨 오세요." : "아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요."}</div>`; }
+    else box.innerHTML = vis.map(s => `
       <div class="mrow${cur() && cur().id === s.id ? " now" : ""}" data-id="${s.id}">
         <input type="checkbox" aria-label="${esc(s.title || s.vid)} 선택" ${sel.has(s.id) ? "checked" : ""}>
         <div class="mt"><b>${esc(s.title || "제목 불러오는 중…")}</b><span class="num">${range(s)}</span></div>
-        <div class="acts"><button data-a="play">재생</button><button data-a="edit">구간</button><button data-a="del">삭제</button></div>
+        <div class="acts"><button data-a="play">재생</button><button data-a="edit">구간</button><button data-a="move">이동</button><button data-a="del">삭제</button></div>
       </div>`).join("");
-    $m("mAll").checked = st.songs.length > 0 && sel.size === st.songs.length;
-    $m("mCount").textContent = st.songs.length ? `${sel.size} / ${st.songs.length}곡 선택` : "";
+    $m("mAll").checked = vis.length > 0 && sel.size === vis.length;
+    $m("mCount").textContent = vis.length ? `${sel.size} / ${vis.length}곡 선택` : "";
     $m("mPlayNow").disabled = $m("mToQueue").disabled = sel.size === 0;
   }
   $m("mList").addEventListener("change", e => {
@@ -1271,6 +1328,18 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     } else if (b.dataset.a === "play") {
       if (!st.queue.includes(s.id)) st.queue.push(s.id);
       rebuildOrder(false); save(); renderQueue(); go(order.indexOf(s.id), true);
+    } else if (b.dataset.a === "move") {
+      if (row.querySelector(".medit")) return;
+      const ed = document.createElement("div"); ed.className = "medit";
+      ed.innerHTML = `<select aria-label="옮길 폴더">${st.folders.map(f => `<option value="${f.id}"${f.id === s.folder ? " selected" : ""}>${esc(f.name)}</option>`).join("")}<option value="__new">+ 새 폴더…</option></select>
+        <button class="mbtn" type="button">이동</button><button class="mbtn ghost" type="button">취소</button>`;
+      row.appendChild(ed);
+      const [sl, ok, no] = ed.children;
+      no.onclick = () => ed.remove();
+      ok.onclick = () => {
+        let id = sl.value; if (id === "__new") { id = askNewFolder(); if (!id) return; }
+        s.folder = id; sel.delete(s.id); save(); renderList();
+      };
     } else if (b.dataset.a === "edit") {
       if (row.querySelector(".medit")) return;
       const ed = document.createElement("div"); ed.className = "medit";
@@ -1287,7 +1356,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
       i1.focus();
     }
   });
-  $m("mAll").onchange = e => { sel.clear(); if (e.target.checked) st.songs.forEach(s => sel.add(s.id)); renderList(); };
+  $m("mAll").onchange = e => { sel.clear(); if (e.target.checked) visible().forEach(s => sel.add(s.id)); renderList(); };
 
   $m("mAdd").onsubmit = e => {
     e.preventDefault();
@@ -1296,9 +1365,11 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     if (!vid) { msg.textContent = "유튜브 링크를 알아보지 못했습니다. 영상 주소 전체를 붙여 넣어 주세요."; return; }
     if (Number.isNaN(a) || Number.isNaN(z)) { msg.textContent = "시각은 1:33 또는 93 처럼 적어 주세요."; return; }
     if (a != null && z != null && z <= a) { msg.textContent = "끝 시각이 시작보다 뒤여야 합니다."; return; }
-    const s = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), vid, title: "", start: a, end: z};
+    let fid = $m("mFolder").value; if (!folder(fid)) fid = st.cur;
+    const s = {id: newId(), vid, title: "", start: a, end: z, folder: fid};
+    if (fid !== st.cur) { st.cur = fid; sel.clear(); }
     st.songs.push(s); sel.add(s.id); save(); renderList(); fetchTitle(s);
-    msg.classList.remove("err"); msg.textContent = `추가했습니다 · ${range(s)}`;
+    msg.classList.remove("err"); msg.textContent = `‘${folder(fid).name}’에 추가했습니다 · ${range(s)}`;
     $m("mUrl").value = $m("mStart").value = $m("mEnd").value = ""; $m("mUrl").focus();
   };
 
@@ -1520,7 +1591,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
 
   // ---------- backup ----------
   $m("mExport").onclick = async () => {
-    const txt = JSON.stringify(st.songs.map(({vid, title, start, end}) => ({vid, title, start, end})));
+    const txt = JSON.stringify(st.songs.map(({vid, title, start, end, folder: f}) => ({vid, title, start, end, folder: (folder(f) || {}).name})));
     try { await navigator.clipboard.writeText(txt); alert(`${st.songs.length}곡을 복사했습니다. 다른 기기의 가져오기에 붙여 넣으세요.`); }
     catch (_) { prompt("아래 글을 복사하세요", txt); }
   };
@@ -1529,8 +1600,9 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     try {
       const arr = JSON.parse(txt); let n = 0;
       for (const x of arr) if (x && /^[\w-]{11}$/.test(x.vid)) {
-        st.songs.push({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), vid: x.vid, title: String(x.title || ""),
-          start: Number.isFinite(x.start) ? x.start : null, end: Number.isFinite(x.end) ? x.end : null}); n++;
+        const fid = (x.folder && addFolder(x.folder)) || st.cur;
+        st.songs.push({id: newId(), vid: x.vid, title: String(x.title || ""),
+          start: Number.isFinite(x.start) ? x.start : null, end: Number.isFinite(x.end) ? x.end : null, folder: fid}); n++;
       }
       save(); renderList(); alert(`${n}곡을 가져왔습니다.`);
     } catch (_) { alert("형식이 맞지 않습니다."); }
