@@ -512,7 +512,7 @@ footer{font-size:.75rem;color:var(--muted)}
       <p class="mmsg">노래 목록은 이 기기의 브라우저에만 저장됩니다. 다른 기기에서는 내보내기한 글을 가져오기에 붙여 넣으세요.</p>
       <div class="mctl"><button class="mbtn ghost" id="mExport">내보내기 (복사)</button><button class="mbtn ghost" id="mImport">가져오기</button></div>
     </details>
-    <footer>다음 곡을 미리 불러 두었다가, 지금 곡 소리를 2.5초 동안 줄이면서 다음 곡을 이어 틀어 2.5초 동안 키웁니다(쉬는 틈 없음). 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
+    <footer>다음 곡을 미리 불러 두었다가, 지금 곡 소리를 3초 동안 서서히 줄이고 소리가 0이 되는 순간 다음 곡을 0에서 3초 동안 서서히 키웁니다(겹침·쉬는 틈 없음). 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
   </div>
   <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇이 1분마다 Upbit 시세를 읽고, Claude가 그 결과를 이 페이지로 보냅니다. 투자 권유가 아닙니다.</footer></div>
 </div>
@@ -1353,7 +1353,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
   });
   // ---------- YouTube players: two of them, so the next song is already loaded and can fade in with no silence ----------
   // A = the player you hear; the other one ("standby") quietly preloads the next song, paused at its start time.
-  const OUT = 2.5, IN = 2.5, LEAD = 1.2;      // old song fades out over OUT s; the next starts LEAD s before silence and fades in over IN s
+  const OUT = 3, IN = 3, LEAD = 0;      // old song fades out over OUT s; the next (already loaded) starts the moment it is silent and fades in over IN s — no overlap, no gap
   const P = [null, null], V = [0, 0], RT = [null, null];
   let A = 0, pre = null, xf = false, xfTimer = null, oldBusy = false;   // oldBusy: the standby player is still fading the previous song out
   let apiP = null;
@@ -1375,7 +1375,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     const from = V[k], t0 = Date.now(), ms = sec * 1000;
     const step = () => {
       const q = ms ? Math.min(1, (Date.now() - t0) / ms) : 1;
-      setV(k, from + (to - from) * q);
+      setV(k, from + (to - from) * (1 - Math.cos(Math.PI * q)) / 2);   // eased curve: gentle at both ends
       if (q >= 1) { clearInterval(RT[k]); RT[k] = null; done && done(); return true; }
     };
     if (!step()) RT[k] = setInterval(step, 50);
@@ -1427,7 +1427,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
   async function go(i) {
     if (!order.length) return;
     await api();
-    crossTo({order, pos: (i + order.length) % order.length}, 0.8, 0.4);
+    crossTo({order, pos: (i + order.length) % order.length}, 1.2, 0);
   }
   function onState(k, d) {
     const S = YT.PlayerState;
@@ -1457,10 +1457,10 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     if (pre && pre.k === k) { pre = null; return; }
     if (k === A) { switching = false; xf = false; crossTo(target(false), 0, 0); }
   }
-  function next() { crossTo(target(false), 0.8, 0.4); }
+  function next() { crossTo(target(false), 1.2, 0); }
   function prev() {
     const s = cur(); let t = 0; try { t = P[A].getCurrentTime(); } catch (_) {}
-    crossTo((s && t - (s.start || 0) > 3) ? {order, pos} : target(false, true), 0.8, 0.4);
+    crossTo((s && t - (s.start || 0) > 3) ? {order, pos} : target(false, true), 1.2, 0);
   }
   function stop() {
     clearTimeout(xfTimer); xf = false; oldBusy = false; switching = false; playing = false; pre = null;
