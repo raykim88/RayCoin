@@ -258,7 +258,7 @@ footer{font-size:.75rem;color:var(--muted)}
   <nav class="tabs" role="tablist" aria-label="시장">
     <button role="tab" id="tabBtnCoin" aria-controls="tabCoin" aria-selected="true">Coin</button>
     <button role="tab" id="tabBtnStock" aria-controls="tabStock" aria-selected="false">Stock</button>
-    <button role="tab" id="tabBtnNews" aria-controls="tabNews" aria-selected="false">News</button>
+    <button role="tab" id="tabBtnNews" aria-controls="tabNews" aria-selected="false" hidden>News</button>
     <button role="tab" id="tabBtnMusic" aria-controls="tabMusic" aria-selected="false">Music</button>
   </nav>
   <div id="tabCoin" class="tabpane" role="tabpanel" aria-labelledby="tabBtnCoin">
@@ -545,7 +545,7 @@ function exitBadge(e) {
   return `<span class="xb ${win ? "win" : "loss"}">${win ? "익절" : "손절"}</span>`;
 }
 // ---- tabs: Coin (live bot) | Stock (setup). Remembered per viewer via the URL hash and localStorage.
-const SUB = {coin: "코인 모의매매 · 실전 업비트 + 연습 빗썸", stock: "미국 · 국내 주식 · 모의매매", news: "코인 · 주식 관련 뉴스", music: "유튜브 구간 플레이리스트"};
+const SUB = {coin: "코인 모의매매 · 실전 업비트 + 연습 빗썸", stock: "미국 · 국내 주식 · 모의매매", music: "유튜브 구간 플레이리스트"};
 function showTab(t) {
   const stock = t === "stock", news = t === "news", music = t === "music", coin = !stock && !news && !music;
   $("tabCoin").hidden = !coin; $("coinFooter").hidden = !coin; $("tabStock").hidden = !stock; $("tabNews").hidden = !news;
