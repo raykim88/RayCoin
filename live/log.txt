@@ -129,3 +129,4 @@
 [12-04 02:42:50] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
 [12-04 09:37:08] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
 [12-05 08:25:37] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
+[12-06 02:20:19] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
