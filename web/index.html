@@ -194,7 +194,9 @@ footer{font-size:.75rem;color:var(--muted)}
 .mfolds button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mfolds button .num{font-weight:400;opacity:.7;margin-left:4px}
 .mfolds button.add{border-style:dashed;color:var(--muted)}
-.mfctl{display:flex;gap:4px;margin-bottom:8px}
+.mfctl{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-bottom:8px}
+.mfctl #mFPlay{margin-right:6px;padding:6px 14px;color:var(--bg);font-weight:600}
+.mfctl #mFPlay:hover{background:var(--ink);color:var(--bg);opacity:.9}
 .mfctl button{background:none;border:0;color:var(--muted);cursor:pointer;padding:4px 8px;border-radius:6px;font:inherit;font-size:.8rem}
 .mfctl button:hover{background:var(--chip);color:var(--ink)}
 .medit select{font:inherit;font-size:.9rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
@@ -504,7 +506,7 @@ footer{font-size:.75rem;color:var(--muted)}
     <section>
       <h2>내 노래</h2>
       <div class="mfolds" id="mFolds" role="group" aria-label="폴더"></div>
-      <div class="mfctl"><button type="button" id="mFRen">폴더 이름 바꾸기</button><button type="button" id="mFDel">폴더 삭제</button></div>
+      <div class="mfctl"><button type="button" class="mbtn" id="mFPlay">▶ 이 폴더 전체 재생</button><button type="button" id="mFRen">폴더 이름 바꾸기</button><button type="button" id="mFDel">폴더 삭제</button></div>
       <div class="mbar"><label><input type="checkbox" id="mAll"> 전체 선택</label><span id="mCount" class="num"></span></div>
       <div class="mlist" id="mList"><div class="empty">아직 노래가 없습니다. 위에 유튜브 링크를 넣어 주세요.</div></div>
       <div class="mctl">
@@ -1286,6 +1288,10 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
     if (e.target.value !== "__new") return;
     const id = askNewFolder(); if (id) st.cur = id; save(); renderList();
   };
+  $m("mFPlay").onclick = () => {
+    const ids = visible().map(s => s.id); if (!ids.length) { alert("이 폴더에 노래가 없습니다."); return; }
+    st.queue = ids; pos = -1; rebuildOrder(false); save(); renderQueue(); go(0, true);
+  };
   $m("mFRen").onclick = () => {
     const f = folder(st.cur), n = prompt("폴더 이름", f.name); if (!n || !n.trim()) return;
     f.name = n.trim().slice(0, 30); save(); renderList(); renderQueue();
@@ -1310,6 +1316,7 @@ setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-G
         <div class="mt"><b>${esc(s.title || "제목 불러오는 중…")}</b><span class="num">${range(s)}</span></div>
         <div class="acts"><button data-a="play">재생</button><button data-a="edit">구간</button><button data-a="move">이동</button><button data-a="del">삭제</button></div>
       </div>`).join("");
+    $m("mFPlay").disabled = !vis.length;
     $m("mAll").checked = vis.length > 0 && sel.size === vis.length;
     $m("mCount").textContent = vis.length ? `${sel.size} / ${vis.length}곡 선택` : "";
     $m("mPlayNow").disabled = $m("mToQueue").disabled = sel.size === 0;
