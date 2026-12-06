@@ -3247,3 +3247,68 @@
 [14:31:10] === ROUND 96 start ===
 [14:32:10] R96 t+01m | VANA  +3.54% s+0.00 r50 | BIGTIME +31.99% s+0.00 r50 | SAHARA  -3.06% s+0.00 r50 | AZTEC  -2.14% s+0.00 r50
 [14:33:10] R96 t+02m | VANA  +5.70% s+0.00 r50 | BIGTIME +30.87% s+0.00 r50 | SAHARA  -5.22% s+0.00 r50 | AZTEC  +3.35% s+0.00 r50
+[14:34:10] R96 t+03m | VANA  +4.95% s+0.00 r50 | BIGTIME +31.09% s+0.00 r50 | SAHARA  -3.74% s+0.00 r50 | AZTEC  +1.07% s+0.00 r50
+[14:35:10] R96 t+04m | VANA  +5.45% s+0.00 r50 | BIGTIME +30.76% s+0.00 r50 | SAHARA  -3.20% s+0.00 r50 | AZTEC  +0.35% s+0.00 r50
+[14:36:10] R96 t+05m | VANA  +4.20% s+0.00 r50 | BIGTIME +30.76% s+0.00 r50 | SAHARA  -4.41% s+0.00 r50 | AZTEC  +1.85% s+0.00 r50
+[14:37:10] R96 t+06m | VANA  +4.37% s+0.00 r50 | BIGTIME +30.42% s+0.00 r50 | SAHARA  -3.06% s+0.00 r50 | AZTEC  +3.35% s+0.00 r50
+[14:38:11] R96 t+07m | VANA  +3.62% s+0.00 r50 | BIGTIME +29.75% s+0.00 r50 | SAHARA  -6.16% s+0.00 r50 | AZTEC  +2.85% s+0.00 r50
+[14:39:10] R96 t+08m | VANA  +4.12% s+0.00 r50 | BIGTIME +30.09% s+0.00 r50 | SAHARA  -5.89% s+0.00 r50 | AZTEC  +3.13% s+0.00 r50
+[14:40:10] R96 t+09m | VANA  +4.78% s+0.00 r50 | BIGTIME +30.09% s+0.00 r50 | SAHARA  -4.14% s+0.00 r50 | AZTEC  +3.13% s+0.00 r50
+[14:41:10] R96 t+10m | VANA  +3.79% s+0.00 r50 | BIGTIME +30.20% s+0.00 r50 | SAHARA  -3.87% s+0.00 r50 | AZTEC  +2.56% s+0.00 r50
+[14:42:10] R96 t+11m | VANA  +2.87% s+0.00 r50 | BIGTIME +29.30% s+0.00 r50 | SAHARA  -6.97% s+0.00 r50 | AZTEC  +0.35% s+0.00 r50
+[14:43:10] R96 t+12m | VANA  +2.87% s+0.00 r50 | BIGTIME +30.65% s+0.00 r50 | SAHARA  -6.43% s+0.00 r50 | AZTEC  +1.64% s+0.00 r50
+[14:44:11] R96 t+13m | VANA  +1.95% s+0.00 r50 | BIGTIME +30.76% s+0.00 r50 | SAHARA  -5.89% s+0.00 r50 | AZTEC  -0.43% s+0.00 r50
+[14:45:10] R96 t+14m | VANA  +2.20% s+0.00 r50 | BIGTIME +30.31% s+0.00 r50 | SAHARA  -5.76% s+0.00 r50 | AZTEC  +1.56% s+0.00 r50
+[14:46:10] R96 t+15m | VANA  +2.37% s+0.00 r50 | BIGTIME +30.98% s+0.00 r50 | SAHARA  -4.54% s+0.00 r50 | AZTEC  +2.21% s+0.00 r50
+[14:47:11] R96 t+16m | VANA  +2.12% s+0.00 r50 | BIGTIME +31.43% s+0.00 r50 | SAHARA  -6.43% s+0.00 r50 | AZTEC  +2.85% s+0.00 r50
+[14:48:10] R96 t+17m | VANA  +2.37% s+0.00 r50 | BIGTIME +31.32% s+0.00 r50 | SAHARA  -4.28% s+0.00 r50 | AZTEC  +3.35% s+0.00 r50
+[14:49:10] R96 t+18m | VANA  +2.04% s+0.00 r50 | BIGTIME +33.33% s+0.00 r50 | SAHARA  -3.06% s+0.00 r50 | AZTEC  +4.20% s+0.00 r50
+[14:50:10] R96 t+19m | VANA  +2.45% s+0.00 r50 | BIGTIME +33.78% s+0.00 r50 | SAHARA  -3.06% s+0.00 r50 | AZTEC  +4.13% s+0.00 r50
+[14:51:10] R96 t+20m | VANA  +2.87% s+0.00 r50 | BIGTIME +33.56% s+0.00 r50 | SAHARA  -4.01% s+0.00 r50 | AZTEC  +4.34% s+0.00 r50
+[14:52:10] R96 t+21m | VANA  +2.29% s+0.00 r50 | BIGTIME +32.88% s+0.00 r50 | SAHARA  -4.14% s+0.00 r50 | AZTEC  +3.20% s+0.00 r50
+[14:53:10] R96 t+22m | VANA  +1.87% s+0.00 r50 | BIGTIME +33.00% s+0.00 r50 | SAHARA  -5.22% s+0.00 r50 | AZTEC  +3.35% s+0.00 r50
+[14:54:11] R96 t+23m | VANA  +1.95% s+0.00 r50 | BIGTIME +32.77% s+0.00 r50 | SAHARA  -6.84% s+0.00 r50 | AZTEC  +3.06% s+0.00 r50
+[14:55:10] R96 t+24m | VANA  +2.04% s+0.00 r50 | BIGTIME +33.22% s+0.00 r50 | SAHARA  -7.38% s+0.00 r50 | AZTEC  +2.92% s+0.00 r50
+[14:56:10] R96 t+25m | VANA  +1.29% s+0.00 r50 | BIGTIME +33.33% s+0.00 r50 | SAHARA  -5.89% s+0.00 r50 | AZTEC  +6.05% s+0.00 r50
+[14:57:10] R96 t+26m | VANA  +0.62% s+0.00 r50 | BIGTIME +33.56% s+0.00 r50 | SAHARA  -3.60% s+0.00 r50 | AZTEC  +6.83% s+0.00 r50
+[14:58:11] R96 t+27m | VANA  +1.45% s+0.00 r50 | BIGTIME +34.56% s+0.00 r50 | SAHARA  -1.04% s+0.00 r50 | AZTEC  +5.13% s+0.00 r50
+[14:59:10] R96 t+28m | VANA  +1.12% s+0.00 r50 | BIGTIME +33.78% s+0.00 r50 | SAHARA  -2.66% s+0.00 r50 | AZTEC  +6.55% s+0.00 r50
+[15:00:10] R96 t+29m | VANA  +1.29% s+0.00 r50 | BIGTIME +34.45% s+0.00 r50 | SAHARA  -1.85% s+0.00 r50 | AZTEC  +9.40% s+0.00 r50
+[15:01:10] R96 t+30m | VANA  +0.62% s+0.00 r50 | BIGTIME +33.45% s+0.00 r50 | SAHARA  -0.10% s+0.00 r50 | AZTEC +10.89% s+0.00 r50
+[15:01:10] === ROUND 96 REPORT: value $33.159 / invested $50.00 (-33.68%), round PnL +0.893$ ===
+[15:01:10] === TUNE after round 96: {'tp': [15.0, 30.0], 'sl': [-10.0, -25.0], 'hard': [-20.0, -50.0], 'trail': [3.75, 7.5], 'steep': [0.4, 0.6]} · 지난 1시간 4개 코인의 1분 경로로 시험해 보니 익절 +30% / 손절 -25%가 평균 +1.48%로 기존 기준(+0.07%)보다 좋음.
+[15:01:10] === ROUND 97 start ===
+[15:02:11] R97 t+01m | VANA  +0.79% s+0.00 r50 | BIGTIME +33.22% s+0.00 r50 | SAHARA  +0.17% s+0.00 r50 | AZTEC +10.75% s+0.00 r50
+[15:03:11] R97 t+02m | VANA  +1.04% s+0.00 r50 | BIGTIME +31.99% s+0.00 r50 | SAHARA  -0.10% s+0.00 r50 | AZTEC +10.89% s+0.00 r50
+[15:04:11] R97 t+03m | VANA  +0.12% s+0.00 r50 | BIGTIME +31.43% s+0.00 r50 | SAHARA  +0.04% s+0.00 r50 | AZTEC +12.53% s+0.00 r50
+[15:05:11] R97 t+04m | VANA  +0.54% s+0.00 r50 | BIGTIME +30.98% s+0.00 r50 | SAHARA  +1.39% s+0.00 r50 | AZTEC +11.53% s+0.00 r50
+[15:06:11] R97 t+05m | VANA  +1.95% s+0.00 r50 | BIGTIME +30.53% s+0.00 r50 | SAHARA  +2.47% s+0.00 r50 | AZTEC  +9.61% s+0.00 r50
+[15:07:11] R97 t+06m | VANA  +1.12% s+0.00 r50 | BIGTIME +31.09% s+0.00 r50 | SAHARA  +3.27% s+0.00 r50 | AZTEC  +9.33% s+0.00 r50
+[15:08:11] R97 t+07m | VANA  +1.29% s+0.00 r50 | BIGTIME +30.31% s+0.00 r50 | SAHARA  +3.01% s+0.00 r50 | AZTEC  +7.97% s+0.00 r50
+[15:09:11] R97 t+08m | VANA  +0.45% s+0.00 r50 | BIGTIME +31.65% s+0.00 r50 | SAHARA  +3.68% s+0.00 r50 | AZTEC  +7.55% s+0.00 r50
+[15:10:11] R97 t+09m | VANA  +0.12% s+0.00 r50 | BIGTIME +32.10% s+0.00 r50 | SAHARA  +4.89% s+0.00 r50 | AZTEC  +9.11% s+0.00 r50
+[15:11:11] R97 t+10m | VANA  +0.54% s+0.00 r50 | BIGTIME +32.21% s+0.00 r50 | SAHARA  +5.70% s+0.00 r50 | AZTEC  +8.47% s+0.00 r50
+[15:12:11] R97 t+11m | VANA  +0.62% s+0.00 r50 | BIGTIME +32.10% s+0.00 r50 | SAHARA  +5.16% s+0.00 r50 | AZTEC +10.18% s+0.00 r50
+[15:13:11] R97 t+12m | VANA  +0.45% s+0.00 r50 | BIGTIME +32.44% s+0.00 r50 | SAHARA  +5.03% s+0.00 r50 | AZTEC  +9.04% s+0.00 r50
+[15:14:11] R97 t+13m | VANA  +0.45% s+0.00 r50 | BIGTIME +31.65% s+0.00 r50 | SAHARA  +5.16% s+0.00 r50 | AZTEC  +8.90% s+0.00 r50
+[15:15:11] R97 t+14m | VANA  -2.63% s+0.00 r50 | BIGTIME +31.77% s+0.00 r50 | SAHARA  +5.30% s+0.00 r50 | AZTEC  +7.12% s+0.00 r50
+[15:16:11] R97 t+15m | VANA  -0.80% s+0.00 r50 | BIGTIME +33.33% s+0.00 r50 | SAHARA  +5.43% s+0.00 r50 | AZTEC  +9.33% s+0.00 r50
+[15:17:11] R97 t+16m | VANA  +1.04% s+0.00 r50 | BIGTIME +33.33% s+0.00 r50 | SAHARA  +4.76% s+0.00 r50 | AZTEC  +9.04% s+0.00 r50
+[15:18:11] R97 t+17m | VANA  +0.79% s+0.00 r50 | BIGTIME +33.33% s+0.00 r50 | SAHARA  +5.03% s+0.00 r50 | AZTEC  +9.33% s+0.00 r50
+[15:19:11] R97 t+18m | VANA  +1.04% s+0.00 r50 | BIGTIME +33.00% s+0.00 r50 | SAHARA  +5.57% s+0.00 r50 | AZTEC  +7.76% s+0.00 r50
+[15:20:11] R97 t+19m | VANA  +1.12% s+0.00 r50 | BIGTIME +32.77% s+0.00 r50 | SAHARA  +5.30% s+0.00 r50 | AZTEC  +7.55% s+0.00 r50
+[15:21:11] R97 t+20m | VANA  +1.70% s+0.00 r50 | BIGTIME +33.11% s+0.00 r50 | SAHARA  +5.16% s+0.00 r50 | AZTEC  +7.83% s+0.00 r50
+[15:22:11] R97 t+21m | VANA  +0.04% s+0.00 r50 | BIGTIME +32.33% s+0.00 r50 | SAHARA  +3.81% s+0.00 r50 | AZTEC  +7.12% s+0.00 r50
+[15:23:11] R97 t+22m | VANA  +0.29% s+0.00 r50 | BIGTIME +32.66% s+0.00 r50 | SAHARA  +3.95% s+0.00 r50 | AZTEC  +7.97% s+0.00 r50
+[15:24:11] R97 t+23m | VANA  -0.80% s+0.00 r50 | BIGTIME +32.10% s+0.00 r50 | SAHARA  -0.23% s+0.00 r50 | AZTEC  +7.69% s+0.00 r50
+[15:25:11] R97 t+24m | VANA  -0.88% s+0.00 r50 | BIGTIME +31.88% s+0.00 r50 | SAHARA  +0.44% s+0.00 r50 | AZTEC  +5.05% s+0.00 r50
+[15:26:11] R97 t+25m | VANA  -0.38% s+0.00 r50 | BIGTIME +31.88% s+0.00 r50 | SAHARA  -0.77% s+0.00 r50 | AZTEC  +2.21% s+0.00 r50
+[15:27:11] R97 t+26m | VANA  -1.29% s+0.00 r50 | BIGTIME +32.21% s+0.00 r50 | SAHARA  +0.04% s+0.00 r50 | AZTEC  +3.35% s+0.00 r50
+[15:28:11] R97 t+27m | VANA  -1.04% s+0.00 r50 | BIGTIME +30.87% s+0.00 r50 | SAHARA  +1.25% s+0.00 r50 | AZTEC  +2.56% s+0.00 r50
+[15:29:11] R97 t+28m | VANA  -1.21% s+0.00 r50 | BIGTIME +31.43% s+0.00 r50 | SAHARA  -0.36% s+0.00 r50 | AZTEC  +2.06% s+0.00 r50
+[15:30:11] R97 t+29m | VANA  -0.80% s+0.00 r50 | BIGTIME +31.54% s+0.00 r50 | SAHARA  -0.23% s+0.00 r50 | AZTEC  +2.13% s+0.00 r50
+[15:31:11] R97 t+30m | VANA  -1.38% s+0.00 r50 | BIGTIME +30.98% s+0.00 r50 | SAHARA  +0.04% s+0.00 r50 | AZTEC  +2.56% s+0.00 r50
+[15:31:11] === ROUND 97 REPORT: value $32.253 / invested $50.00 (-35.49%), round PnL -0.906$ ===
+[15:31:11] === ROUND 98 start ===
+[15:32:12] R98 t+01m | VANA  -2.04% s+0.00 r50 | BIGTIME +30.42% s+0.00 r50 | SAHARA  -0.91% s+0.00 r50 | AZTEC  +0.71% s+0.00 r50
+[15:33:12] R98 t+02m | VANA  -3.46% s+0.00 r50 | BIGTIME +30.65% s+0.00 r50 | SAHARA  -0.36% s+0.00 r50 | AZTEC  +1.21% s+0.00 r50
