@@ -3183,3 +3183,5 @@
 [13:31:08] R93 t+30m | VANA  -4.79% s+0.00 r50 | BIGTIME +23.93% s+0.00 r50 | SAHARA  +9.34% s+0.00 r50 | AZTEC  -0.50% s+0.00 r50
 [13:31:08] === ROUND 93 REPORT: value $32.062 / invested $50.00 (-35.88%), round PnL +5.277$ ===
 [13:31:08] === ROUND 94 start ===
+[13:32:09] R94 t+01m | VANA  +3.37% s+0.00 r50 | BIGTIME +21.80% s+0.00 r50 | SAHARA +11.23% s+0.00 r50 | AZTEC  +3.77% s+0.00 r50
+[13:33:09] R94 t+02m | VANA  +1.70% s+0.00 r50 | BIGTIME +22.59% s+0.00 r50 | SAHARA +10.96% s+0.00 r50 | AZTEC  +3.56% s+0.00 r50
