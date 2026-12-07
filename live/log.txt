@@ -132,3 +132,9 @@
 [12-06 02:20:19] WARN URLError(ConnectionResetError(104, 'Connection reset by peer'))
 [12-07 15:12:58] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
 [12-07 16:11:35] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
+[12-08 07:48:59] WARN URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))
+[12-08 07:49:42] WARN URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))
+[12-08 07:52:34] WARN URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))
+[12-08 07:54:14] WARN URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))
+[12-08 08:28:13] WARN URLError(ConnectionRefusedError(111, 'Connection refused'))
+[12-08 08:28:30] === EXECUTOR start · DRY RUN · 예산 70,000원 · 바닥선 49,000원 ===
