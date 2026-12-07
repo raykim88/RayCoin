@@ -3713,3 +3713,6 @@
 [21:35:31] R109 t+30m | RAY  -0.50% s+0.00 r50
 [21:35:31] === ROUND 109 REPORT: value $33.953 / invested $50.00 (-32.09%), round PnL -0.719$ ===
 [21:35:31] === ROUND 110 start ===
+[06:12:58] WATCHDOG restart aggr
+[15:12:59] === RESUME from round 110 · 1 open positions ===
+[15:12:59] === ROUND 110 continues at minute 5 ===
