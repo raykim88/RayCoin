@@ -5998,3 +5998,106 @@
 [22:30:23] R171 t+27m | 
 [22:31:23] R171 t+28m | 
 [22:32:23] R171 t+29m | 
+[22:33:48] SKIP KRW-TRUST: no free cash
+[22:33:48] pump: TRUST +27.7%
+[22:33:48] R171 t+30m | 
+[22:33:48] === ROUND 171 REPORT: value $11.799 / invested $50.00 (-76.40%), round PnL +0.000$ ===
+[22:33:48] === ROUND 172 start ===
+[22:34:13] SKIP KRW-TRUST: no free cash
+[22:34:13] pump: TRUST +27.6%
+[22:34:48] R172 t+01m | 
+[22:35:48] R172 t+02m | 
+[22:36:48] R172 t+03m | 
+[22:37:48] R172 t+04m | 
+[22:39:13] SKIP KRW-TRUST: no free cash
+[22:39:13] pump: TRUST +34.3%
+[22:39:13] R172 t+05m | 
+[22:39:48] R172 t+06m | 
+[22:40:48] R172 t+07m | 
+[22:41:48] R172 t+08m | 
+[22:42:48] R172 t+09m | 
+[22:43:51] pump skip ZETA +11.3%: 30분 +15.5% 아직 가속 중 (기준 10%)
+[22:44:13] SKIP KRW-TRUST: no free cash
+[22:44:13] pump: TRUST +31.1%
+[22:44:13] R172 t+10m | 
+[22:44:48] R172 t+11m | 
+[22:45:48] R172 t+12m | 
+[22:46:48] R172 t+13m | 
+[22:47:48] R172 t+14m | 
+[22:48:51] pump skip ZETA +23.2%: 30분 +21.0% 아직 가속 중 (기준 10%)
+[22:49:13] SKIP KRW-TRUST: no free cash
+[22:49:13] pump: TRUST +29.9%
+[22:49:13] R172 t+15m | 
+[22:49:48] R172 t+16m | 
+[22:50:48] R172 t+17m | 
+[22:51:48] R172 t+18m | 
+[22:52:48] R172 t+19m | 
+[22:53:51] pump skip ZETA +23.1%: 30분 +13.7% 아직 가속 중 (기준 10%)
+[22:54:13] SKIP KRW-TRUST: no free cash
+[22:54:13] pump: TRUST +29.0%
+[22:54:13] R172 t+20m | 
+[22:54:48] R172 t+21m | 
+[22:55:48] R172 t+22m | 
+[22:56:48] R172 t+23m | 
+[22:57:48] R172 t+24m | 
+[22:58:51] pump skip ZETA +14.2%: 30분 +11.1% 아직 가속 중 (기준 10%)
+[22:59:13] SKIP KRW-TRUST: no free cash
+[22:59:13] pump: TRUST +32.9%
+[22:59:13] R172 t+25m | 
+[22:59:48] R172 t+26m | 
+[23:00:48] R172 t+27m | 
+[23:01:48] R172 t+28m | 
+[23:02:48] R172 t+29m | 
+[23:04:13] SKIP KRW-TRUST: no free cash
+[23:04:14] SKIP KRW-ZETA: no free cash
+[23:04:14] pump: TRUST +35.2%, ZETA +14.2%
+[23:04:14] R172 t+30m | 
+[23:04:14] === ROUND 172 REPORT: value $11.799 / invested $50.00 (-76.40%), round PnL +0.000$ ===
+[23:04:14] === TUNE after round 172: {'steep': [0.4, 0.3]} · 익절/손절 후보 중 기존 기준(+0.00%)보다 0.05%p 넘게 나은 조합이 없어 유지. 교체 없이 평균 움직임이 0.00%로 작아 더 활발한 코인으로 갈아타도록 교체 기준 완화 (0.4→0.4).
+[23:04:14] === ROUND 173 start ===
+[23:04:40] SKIP KRW-TRUST: no free cash
+[23:04:40] SKIP KRW-ZETA: no free cash
+[23:04:40] pump: TRUST +34.6%, ZETA +15.2%
+[23:05:14] R173 t+01m | 
+[23:06:14] R173 t+02m | 
+[23:07:14] R173 t+03m | 
+[23:08:14] R173 t+04m | 
+[23:09:39] SKIP KRW-TRUST: no free cash
+[23:09:40] SKIP KRW-ZETA: no free cash
+[23:09:40] pump: TRUST +31.5%, ZETA +16.5%
+[23:09:40] R173 t+05m | 
+[23:10:14] R173 t+06m | 
+[23:11:14] R173 t+07m | 
+[23:12:14] R173 t+08m | 
+[23:13:14] R173 t+09m | 
+[23:14:38] SKIP KRW-TRUST: no free cash
+[23:14:39] SKIP KRW-ZETA: no free cash
+[23:14:39] pump: TRUST +25.2%, ZETA +21.1%
+[23:14:39] R173 t+10m | 
+[23:15:14] R173 t+11m | 
+[23:16:14] R173 t+12m | 
+[23:17:14] R173 t+13m | 
+[23:18:14] R173 t+14m | 
+[23:19:39] SKIP KRW-TRUST: no free cash
+[23:19:39] SKIP KRW-ZETA: no free cash
+[23:19:39] pump: TRUST +20.6%, ZETA +10.2%
+[23:19:39] R173 t+15m | 
+[23:20:14] R173 t+16m | 
+[23:21:14] R173 t+17m | 
+[23:22:14] R173 t+18m | 
+[23:23:14] R173 t+19m | 
+[23:24:39] SKIP KRW-TRUST: no free cash
+[23:24:39] SKIP KRW-ZETA: no free cash
+[23:24:39] pump: TRUST +21.4%, ZETA +9.2%
+[23:24:39] R173 t+20m | 
+[23:25:14] R173 t+21m | 
+[23:26:14] R173 t+22m | 
+[23:27:14] R173 t+23m | 
+[23:28:14] R173 t+24m | 
+[23:29:38] SKIP KRW-TRUST: no free cash
+[23:29:38] SKIP KRW-ZETA: no free cash
+[23:29:38] pump: TRUST +14.5%, ZETA +10.8%
+[23:29:38] R173 t+25m | 
+[23:30:14] R173 t+26m | 
+[23:31:14] R173 t+27m | 
+[23:32:14] R173 t+28m | 
