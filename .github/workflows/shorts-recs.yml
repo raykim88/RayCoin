@@ -5,6 +5,11 @@ on:
     - cron: "7 3 * * *"    # 12:07 KST
     - cron: "7 9 * * *"    # 18:07 KST
     - cron: "7 13 * * *"   # 22:07 KST
+    # backup: GitHub sometimes drops scheduled runs; the script skips if a pick was already made
+    - cron: "41 0 * * *"
+    - cron: "41 4 * * *"
+    - cron: "41 10 * * *"
+    - cron: "41 14 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +20,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: python3 music/recommend.py
+      - run: python3 music/recommend.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
       - run: |
           git config user.name "raymusic-bot"
           git config user.email "raymusic-bot@users.noreply.github.com"

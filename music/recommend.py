@@ -14,6 +14,9 @@ data = json.loads(OUT.read_text()) if OUT.exists() else {"slots": []}
 slots = [s for s in data["slots"] if s["at"] >= (now - datetime.timedelta(days=7)).strftime("%Y-%m-%d %H:%M")]
 recent = {(x["t"], x["a"]) for s in slots if s["at"] >= (now - datetime.timedelta(days=3)).strftime("%Y-%m-%d %H:%M") for x in s["items"]}
 
+# scheduled runs come twice per slot (backup cron); skip if a pick was made in the last 3 hours
+if "--force" not in sys.argv and slots and slots[-1]["at"] >= (now - datetime.timedelta(hours=3)).strftime("%Y-%m-%d %H:%M"):
+    print("recent pick exists, skip"); sys.exit(0)
 cands = []
 try:
     cands = [dict(r, src=f"멜론 TOP100 {i + 1}위") for i, r in enumerate(melon.now())]
