@@ -1,5 +1,5 @@
-// Minimal service worker so Chrome offers "Install" for RayTrade.
-// Network-only and cache-bypassing: the app always loads the latest page and live data.
+// Minimal service worker so Chrome offers "Install" for RayMusic.
+// Network-only and cache-bypassing: the app always loads the latest page and data.
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {

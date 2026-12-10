@@ -9,9 +9,9 @@
 <meta name="theme-color" content="#151a24">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="RayTrade">
+<meta name="apple-mobile-web-app-title" content="RayMusic">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>RayTrade</title>
+<title>RayMusic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
@@ -250,25 +250,53 @@ footer{font-size:.75rem;color:var(--muted)}
 .mini button.main{background:var(--ink);color:var(--bg)}
 .mini svg{width:16px;height:16px;fill:currentColor}
 #ytWrap{position:fixed;left:-10000px;top:0;width:320px;height:360px;pointer-events:none}
+
+/* ---- RayMusic (12/10): tabs 내 노래 | 연도별 TOP20 | Shorts 추천 ---- */
+.tabs button{background:var(--t-music)}
+.tabs button#tabBtnChart{background:var(--t-stock)}
+.tabs button#tabBtnRecs{background:var(--t-coin)}
+.ctop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ctop select{font:inherit;font-size:.95rem;font-weight:600;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.ctop .arrow{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:34px;height:34px;border-radius:8px;cursor:pointer;font-size:1rem}
+.ctop .arrow:disabled{opacity:.35;cursor:default}
+.ctop .spacer{flex:1}
+.ctop label{font-size:.82rem;color:var(--muted);display:inline-flex;gap:6px;align-items:center}
+.ctop label select{font-size:.85rem;font-weight:500;padding:5px 8px}
+.crow{display:grid;grid-template-columns:2.2em 64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+.crow:last-child{border-bottom:0}
+.crow.now{background:var(--chip)}
+.crow .rk{font:600 1rem var(--f-num);text-align:center;color:var(--muted)}
+.crow .rk.top{color:var(--ink)}
+.crow img{width:64px;height:48px;object-fit:cover;border-radius:6px;background:var(--chip);display:block}
+.crow .mt b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.crow .tag{display:inline-block;font-size:.68rem;font-weight:600;padding:0 6px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.crow .tag.s{background:var(--up-bg);color:var(--up)}
+.crow .tag.v{background:var(--chip);color:var(--muted)}
+.crow .acts{display:flex;gap:2px}
+.crow .acts button{appearance:none;background:none;border:0;color:var(--muted);cursor:pointer;width:38px;height:38px;border-radius:8px;font-size:1.15rem;line-height:1}
+.crow .acts button:hover{background:var(--chip);color:var(--ink)}
+.crow .acts button.fav[aria-pressed=true]{color:#e0a400}
+.crow .acts button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (max-width:480px){.crow{grid-template-columns:1.6em 52px minmax(0,1fr) auto;gap:8px;padding:8px}.crow img{width:52px;height:40px}.crow .acts button{width:34px}}
+.rslot h3{font-size:1rem;margin:0 0 8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.rslot h3 span{font-size:.8rem;font-weight:500;color:var(--muted)}
+.rmore{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+.cnote{font-size:.78rem;color:var(--muted);margin:8px 2px 0}
+.mfctl #mFPlay{background:var(--ink);border-radius:8px}
+.tabs button{white-space:nowrap}
+@media (max-width:480px){.tabs button{font-size:.82rem;padding:4px 2px}}
 </style>
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" fill="#151a24"/>
-  <g transform="translate(46 30) scale(0.82)">
-  <!-- candles: fall (blue) then rise (red) -->
-  <line x1="150" y1="130" x2="150" y2="300" stroke="#5c9bff" stroke-width="10" stroke-linecap="round"/>
-  <rect x="122" y="160" width="56" height="110" rx="8" fill="#5c9bff"/>
-  <line x1="236" y1="190" x2="236" y2="395" stroke="#ff5c6c" stroke-width="10" stroke-linecap="round"/>
-  <rect x="208" y="215" width="56" height="150" rx="8" fill="#ff5c6c"/>
-  <!-- R -->
-  <text x="372" y="372" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700"
-        font-size="230" fill="#ffffff">R</text>
-  <!-- rising line -->
-  <polyline points="100,450 190,425 260,440 330,405" fill="none" stroke="#8a98ff" stroke-width="12"
-            stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
-  </g>
-</svg><span>RayTrade</span></div></div>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#2a3246" stroke-width="10"/>
+  <path d="M206 140v190" stroke="#ff5c6c" stroke-width="22" stroke-linecap="round"/>
+  <path d="M206 140l130 -30v190" fill="none" stroke="#ff5c6c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="176" cy="336" rx="44" ry="34" fill="#ff5c6c"/>
+  <ellipse cx="306" cy="306" rx="44" ry="34" fill="#8a98ff"/>
+  <text x="256" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="70" fill="#ffffff" letter-spacing="2">RAY</text>
+</svg><span>RayMusic</span></div></div>
 <style>
 #splash{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:#151a24;
   transition:opacity .21s ease, visibility 0s linear .21s}
@@ -295,14 +323,9 @@ footer{font-size:.75rem;color:var(--muted)}
 })();
 </script>
 
-
 <div class="wrap">
   <header>
-    <h1><small id="sub">Upbit KRW · 모의매매</small>RayTrade</h1>
-    <div class="meta">
-      <span class="pill" id="phase"><span class="dot"></span><span id="phaseText">연결 중</span></span>
-      <span id="clock" class="num">–</span>
-    </div>
+    <h1><small id="sub">유튜브 구간 플레이리스트</small>RayMusic</h1>
     <button class="install" id="installBtn" type="button" hidden>⤓ 홈 화면에 추가</button>
     <div class="mini" id="mini" hidden aria-label="플레이리스트">
       <span class="mtitle" id="miniTitle">–</span>
@@ -311,243 +334,12 @@ footer{font-size:.75rem;color:var(--muted)}
       <button id="miniNext" aria-label="다음 곡"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg></button>
     </div>
   </header>
-  <nav class="tabs" role="tablist" aria-label="시장">
-    <button role="tab" id="tabBtnCoin" aria-controls="tabCoin" aria-selected="true">Coin</button>
-    <button role="tab" id="tabBtnStock" aria-controls="tabStock" aria-selected="false">Stock</button>
-    <button role="tab" id="tabBtnNews" aria-controls="tabNews" aria-selected="false" hidden>News</button>
-    <button role="tab" id="tabBtnMusic" aria-controls="tabMusic" aria-selected="false">Music</button>
+  <nav class="tabs" role="tablist" aria-label="메뉴">
+    <button role="tab" id="tabBtnMy" aria-controls="tabMy" aria-selected="true">내 노래</button>
+    <button role="tab" id="tabBtnChart" aria-controls="tabChart" aria-selected="false">연도별 TOP20</button>
+    <button role="tab" id="tabBtnRecs" aria-controls="tabRecs" aria-selected="false">Shorts 추천</button>
   </nav>
-  <div id="tabCoin" class="tabpane" role="tabpanel" aria-labelledby="tabBtnCoin">
-  <section>
-    <h2>한눈에 보기</h2>
-    <div class="simple">
-      <div><label>현물 급락 매수 · 실제 투자 후보</label><b id="smSp" class="num">–</b><p id="smSpTxt">불러오는 중</p></div>
-      <div><label>공격형 · 업비트 $50</label><b id="smAg" class="num">–</b><p id="smAgTxt">불러오는 중</p></div>
-      <div><label>업비트 실행기 · 연습 70,000원</label><b id="smEx" class="num">–</b><p id="smExTxt">현물 계좌를 그대로 따라 업비트 주문을 계산만 하는 연습 기록입니다(실제 주문 없음).</p></div>
-      <div><label>다음 단계</label><b id="smNext" class="num">12/5~12/12 판단</b><p id="smNextTxt">현물 계좌를 1~2주 실시간으로 지켜본 뒤, 성적이 백테스트와 비슷하면 업비트 키를 넣어 실행기를 실주문으로 바꿀지 정합니다.</p></div>
-    </div>
-  </section>
-
-  <section id="curveBox" hidden>
-    <h2>평가 금액 추이 · 지금 운영 중인 계좌 <span class="num" id="cvState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-    <div class="chart" id="curve"></div>
-    <div class="chartnote" id="curveNote"></div>
-  </section>
-
-  <section id="spotBox" hidden>
-    <h2>현물 급락 매수 $50 <span class="num" id="spState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-    <div class="summary">
-      <div><label>현물 수익률</label><b id="spPnl" class="num">–</b><span id="spVal">$50 기준</span></div>
-      <div><label>청산 / 승률</label><b id="spCnt" class="num">–</b><span id="spWin">–</span></div>
-      <div><label>보유 중</label><b id="spOpen" class="num">–</b><span id="spOpenTxt">최대 4개</span></div>
-      <div><label>배수 · 상태</label><b class="num">1배</b><span>실제 투자 후보 · 11/28 시작</span></div>
-    </div>
-    <div class="panel" style="margin-top:8px"><ul class="timeline" id="spTimeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">업비트 현물에서 실제로 주문할 수 있는 방식(매수만, 1배)의 모의 계좌입니다. 거래대금 상위 60개 중 6시간 -15% 넘게 급락한 코인을 사서 손절 -8% · 익절 +15% · 최고 +8% 뒤 4%p 반납 시 청산 · 최대 12시간, 동시에 최대 4개. 백테스트(비관적 손절, 수수료·슬리피지 반영): 업비트 41일 +53%(낙폭 22%), 빗썸 30일 +17%(낙폭 12%). 1~2주 실시간 검증 뒤 실제 투자 여부를 판단합니다.</p>
-    <h2 style="margin-top:16px">업비트 실주문 실행기 <span class="num" id="exState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-    <div class="summary">
-      <div><label>모드</label><b id="exMode" class="num">–</b><span>실제 주문 전 연습</span></div>
-      <div><label>평가 금액</label><b id="exEq" class="num">–</b><span id="exEqTxt">예산 70,000원</span></div>
-      <div><label>청산 / 승률</label><b id="exCnt" class="num">–</b><span id="exWin">–</span></div>
-      <div><label>보유 중</label><b id="exOpen" class="num">–</b><span id="exOpenTxt">–</span></div>
-    </div>
-    <div class="panel" style="margin-top:8px"><ul class="timeline" id="exLog"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">위 모의 계좌를 그대로 따라 업비트에 시장가로 사고파는 프로그램(live/upbit_exec.py)입니다. 지금은 키 없이 연습 모드라 실제 주문은 나가지 않고, 실제였다면 넣었을 주문을 시세·수수료(0.05%)로 계산해 기록합니다. 1회 최대 20,000원 · 바닥선 49,000원 · 실행 전 보유분은 따라 사지 않음.</p>
-  </section>
-
-  <section id="aggrBox" hidden>
-    <h2>공격형 $50 <span class="num" id="agState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-    <div class="summary">
-      <div><label>공격형 수익률</label><b id="agPnl" class="num">–</b><span id="agVal">$50 기준</span></div>
-      <div><label>청산 / 승률</label><b id="agCnt" class="num">–</b><span id="agWin">–</span></div>
-      <div><label>보유 중</label><b id="agOpen" class="num">–</b><span id="agOpenTxt">최대 4개</span></div>
-      <div><label>배수 · 바닥선</label><b class="num">5배</b><span id="agFloor">바닥선 없음</span></div>
-    </div>
-    <div class="panel" style="margin-top:8px"><ul class="timeline" id="agTimeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">자주 사고파는 실험용 모의 계좌입니다. 업비트 시세로 2시간 +10% 또는 1시간 +8% 넘게 오른 코인을 되돌림 숏(5배), 손절 -6% · 익절 +8% · 최고 +4% 뒤 2%p 반납 시 청산 · 최대 6시간 보유, 동시에 최대 4개. 30일 백테스트(비관적 손절, 5배) 업비트 +10500%, 빗썸 +375%, 최대 낙폭 72~78% · 바닥선 없음, 하루 27회 안팎. 숏이라 국내에서는 실제 주문이 안 돼서, 시장 흐름을 보는 연구용으로 계속 돌립니다.</p>
-  </section>
-
-  <section id="coinRevBox" hidden>
-    <h2>최근 판단 기록</h2>
-    <div class="reports" id="coinRev"></div>
-  </section>
-
-  <details class="fold" id="archive" style="margin-top:24px">
-  <summary><h2 style="color:var(--muted)">지난 기록 (11/28 정지)</h2></summary>
-  <p style="margin:6px 2px 10px;color:var(--muted);font-size:.8rem">실전 $50 · 빗썸 연습 마지막 값: <span class="num" id="smStop">–</span><br>숏(하락 베팅)은 국내 현물 거래소에서 실제 주문이 안 돼 11/28에 멈춘 계좌들입니다. 아래 값과 규칙은 정지 시점 기록이라 지금 운영과 무관합니다.</p>
-  <section id="chartBox" hidden>
-    <h2>평가 금액 추이 · 실전 vs 빗썸 연습 vs 공격형 (11/28까지)</h2>
-    <div class="zoom" id="zoomCoin" role="group" aria-label="조회 단위"></div>
-    <div class="chart hscroll" id="chart"></div>
-    <div class="chartnote" id="chartNote"></div>
-  </section>
-
-  <details class="fold" id="coinMore">
-  <summary><h2>실전 계좌 상세 (정지)</h2></summary>
-  <div class="morebody">
-  <div>
-    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
-    <div class="meta" style="margin-top:6px;justify-content:space-between">
-      <span id="minuteText">경과 – / 30분</span><span id="updated">업데이트 대기</span>
-    </div>
-  </div>
-
-  <div class="summary">
-    <div><label>총 수익률</label><b id="sPnl" class="num">–</b><span id="sNote">수수료 0.05% 양방향 반영</span></div>
-    <div><label>평가 금액</label><b id="sVal" class="num">–</b><span id="sCost">투입 –</span></div>
-    <div><label>보유 / 매도</label><b id="sCnt" class="num">–</b><span id="sCntNote">코인당 $10</span></div>
-    <div><label>최고 / 최저 종목</label><b id="sBest" class="num">–</b><span id="sWorst">–</span></div>
-  </div>
-
-  <section id="shadowBox" hidden>
-    <h2>빗썸 섀도 <span class="num" id="shState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-    <div class="summary">
-      <div><label>섀도 수익률</label><b id="shPnl" class="num">–</b><span id="shVal">$50 기준</span></div>
-      <div><label>업비트 실전 (같은 기간)</label><b id="shUp" class="num">–</b><span id="shUpNote">11/18 16:00 이후 · 신규 진입 중단</span></div>
-      <div><label>청산 / 승률</label><b id="shCnt" class="num">–</b><span id="shWin">–</span></div>
-      <div><label>실전 전환 기준</label><b id="shGo" class="num">–</b><span>10건 이상 청산 + 누적 플러스</span></div>
-    </div>
-    <div class="panel" style="margin-top:8px"><ul class="timeline" id="shTimeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    <p style="margin:8px 2px 0;color:var(--muted);font-size:.8rem">같은 규칙(2시간 +20% 급등 되돌림 숏, 1배, 손절 -7% · 익절 +12% · 추적 6/3)을 빗썸 시세로 돌리는 비교용 모의 봇입니다. 빗썸 기본 수수료 0.25%를 양방향 반영합니다.</p>
-  </section>
-
-  <section id="reportsBox" hidden>
-    <details class="fold" id="reportsFold">
-      <summary><h2>라운드 보고서 <span id="reportsCount" class="num"></span></h2></summary>
-      <div class="reports" id="reports"></div>
-    </details>
-  </section>
-
-  <div class="board">
-    <section>
-      <h2>보유 포지션</h2>
-      <div class="cards" id="cards"><div class="empty">봇이 Top 5를 고르는 중입니다. 매수가 끝나면 여기에 카드가 나타납니다.</div></div>
-    </section>
-    <section>
-      <h2>매매 기록</h2>
-      <div class="panel"><ul class="timeline" id="timeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-    </section>
-  </div>
-
-  <section id="candBox">
-    <h2>후보 랭킹 (거래대금 상위 40개 중 상위 10)</h2>
-    <div class="tablebox"><table>
-      <thead><tr><th>마켓</th><th>방향</th><th>점수</th><th>1분 변동성</th><th>거래 급증</th><th>15분 모멘텀</th><th>24h 등락</th><th>24h 고저폭</th><th>RSI</th></tr></thead>
-      <tbody id="cand"><tr><td colspan="8" style="text-align:center;color:var(--muted)">랭킹 대기 중</td></tr></tbody>
-    </table></div>
-  </section>
-
-  <section>
-    <h2>매매 규칙</h2>
-    <div class="rules" id="rulesXs" hidden>
-      <div><b>12시간마다 교체 (09:00 · 21:00)</b>거래대금 상위 <span id="xsU">30</span>개 코인을 지난 <span id="xsL">24</span>시간 수익률로 줄 세웁니다. 가장 많이 내린 <span class="xsK">3</span>개는 롱, 가장 많이 오른 <span class="xsK">3</span>개는 숏으로 잡습니다(과열·과매도 되돌림에 베팅). 같은 방향으로 다시 뽑힌 코인은 그대로 둬서 수수료를 아낍니다.</div>
-      <div><b>1배 · 같은 금액</b>레버리지 없이 자산을 <span id="xsN">6</span>등분해 한 종목씩 담습니다. 롱과 숏이 같은 금액이라 장 전체가 오르거나 내려도 덜 흔들립니다.</div>
-      <div><b class="down">가격 -<span id="xsSl">5</span>% 손절</b>교체 사이에는 1분마다 손절과 익절을 확인합니다. 손절한 자리는 다음 교체까지 현금으로 둡니다.</div>
-      <div><b>근거</b>3주 백테스트(28개 코인, 5분봉, 수수료+슬리피지 편도 0.1%)에서 3주 +10.2%, 비용 2배 +1.7%. 단, 1주는 손실이었고 상위 3개 코인을 빼면 손실이라 견고한 우위는 아닙니다. 실전 모의로 검증 중입니다.</div>
-    </div>
-    <div class="rules" id="rulesMom">
-      <div><b class="up" id="ruleTp">+20% 익절</b><span id="ruleTpText">수익 20%에서 매도. 직전 5분 기울기가 분당 +1% 이상이면 보유하고, 고점 대비 -5% 또는 기울기 0 이하에서 매도.</span></div>
-      <div><b class="down" id="ruleSl">-20% 손절</b><span id="ruleSlText">손실 20%에서 매도. RSI 30 이하 + 양봉/아래꼬리 같은 반등 신호가 있으면 보유. -30%는 무조건 매도.</span></div>
-      <div><b>1시간마다 자동 조정</b>30분 라운드 2개가 끝날 때마다 지난 1시간의 1분 단위 수익률 경로에 익절·손절 조합을 대입해 보고, 수수료를 뺀 결과가 가장 좋은 조합으로 바꿉니다. 교체가 손해였으면 교체 기준을 높이고, 움직임이 작으면 낮춥니다. <span id="nextTune"></span></div>
-      <div><b>교체 매매</b>1분마다 후보를 다시 평가합니다. 보유 중 가장 약한 코인보다 점수가 <span id="ruleMargin">0.8</span> 이상 높고, 10분 기대 변동 차이가 수수료(매도+매수 0.10%)의 3배 이상이면 교체합니다. 약한 코인이 아직 상승 중이면 팔지 않고 추가 매수만 합니다(최대 8개).</div>
-      <div><b>레버리지 선물 (라운드 3부터)</b>업비트 시세로 무기한 선물을 시뮬레이션합니다. 방향은 15분 모멘텀 + 5분 기울기로 정하고 RSI 과열이면 숏, 과매도면 롱. 배수는 2·3·5·10x 중 청산가가 30분 예상 변동폭의 4배보다 먼 최대값. 수수료는 거래금액의 0.05%, 익절·손절은 증거금 대비 수익률(ROE) 기준. 신호가 강하게 뒤집히면 방향을 바꿉니다.</div>
-      <div><b>선정 점수</b>1분 변동성 35% · 거래대금 급증 30% · 15분 모멘텀 20% · 24시간 고저폭 15%. RSI 80 초과는 감점, 거래소 유의종목은 제외.</div>
-    </div>
-  </section>
-
-  <details>
-    <summary>봇 원본 로그 (최근 40줄)</summary>
-    <pre id="log">–</pre>
-  </details>
-  </div>
-  </details>
-  </details>
-
-  </div>
-
-  <div id="tabStock" class="tabpane" role="tabpanel" aria-labelledby="tabBtnStock" hidden>
-    <div class="summary">
-      <div><label>총 수익률</label><b id="kPnl" class="num">+0.00%</b><span id="kStart">시작 $100</span></div>
-      <div><label>평가 금액</label><b id="kVal" class="num">$100.00</b><span id="kCost">투입 $100.00</span></div>
-      <div><label>보유 / 거래</label><b id="kCnt" class="num">0 / 0</b><span id="kCntNote">아직 매매 없음</span></div>
-      <div><label>상태</label><b id="kPhase">전략 검토</b><span id="kPhaseNote">전략 확정 전 · 매수 안 함</span></div>
-    </div>
-    <section>
-      <h2>두 계좌</h2>
-      <div class="simple">
-        <div><label>기본 · $100</label><b id="kBase" class="num">–</b><p id="kBaseTxt">불러오는 중</p></div>
-        <div><label>공격형 · $100</label><b id="kAgg" class="num">–</b><p id="kAggTxt">불러오는 중</p></div>
-      </div>
-    </section>
-    <section>
-      <h2>수익률 · 평가 금액 추이</h2>
-      <div class="zoom" id="zoomStock" role="group" aria-label="조회 단위"></div>
-      <div class="empty" id="kChart">첫 매매가 시작되면 여기에 그래프가 나타납니다.</div>
-    </section>
-    <section>
-      <h2>신호 현황 <span class="num" id="kUpdated" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-      <div class="tablebox"><table>
-        <thead><tr><th>종목</th><th>현재가</th><th>RSI(2)</th><th>200일 평균</th><th>5일 평균</th><th>판단</th></tr></thead>
-        <tbody id="kSignals"><tr><td colspan="6" style="text-align:center;color:var(--muted)">봇 연결 대기</td></tr></tbody>
-      </table></div>
-      <div class="panel" id="kTrend" style="padding:12px 14px;margin-top:10px;font-size:.9rem;color:var(--muted)">추세 보유 정보 대기</div>
-      <div class="panel" id="kSurge" style="padding:12px 14px;margin-top:10px;font-size:.9rem;color:var(--muted)" hidden></div>
-    </section>
-    <section id="krSection" hidden>
-      <h2>국장 관찰 <span class="num" id="krState" style="font-weight:400;color:var(--muted);font-size:.75rem"></span></h2>
-      <div class="tablebox"><table>
-        <thead><tr><th>ETF</th><th>현재가</th><th>전일 대비</th><th>RSI(2)</th><th>200일 평균</th><th>참고 신호</th></tr></thead>
-        <tbody id="krRows"></tbody>
-      </table></div>
-      <p id="krNote" style="margin:8px 2px 0;color:var(--muted);font-size:.8rem"></p>
-    </section>
-    <div class="board">
-      <section>
-        <h2>보유 종목</h2>
-        <div class="cards" id="kCards"><div class="empty">보유 종목이 없습니다. 전략을 확정하면 모의 매수를 시작합니다.</div></div>
-      </section>
-      <section>
-        <h2>매매 기록</h2>
-        <div class="panel"><ul class="timeline" id="kTimeline"><li><time>–</time><span>아직 기록이 없습니다.</span></li></ul></div>
-      </section>
-    </div>
-    <section>
-      <h2>매매 규칙</h2>
-      <div class="rules" id="kRules"><div><b>전략 검토 중</b>미국 주식 또는 국내 주식 단타 전략을 검토하고 있습니다. 전략을 확정하면 규칙이 여기에 표시됩니다.</div></div>
-    </section>
-    <section>
-      <h2>Claude 검토</h2>
-      <div class="reports" id="kReviews"><div class="empty">아직 검토 기록이 없습니다.</div></div>
-    </section>
-    <footer>실제 주문은 넣지 않는 모의매매입니다. 시작 금액 $100 (11/25 급등 추격 실험용 $100 별도 추가). 투자 권유가 아닙니다.</footer>
-  </div>
-  <div id="tabNews" class="tabpane" role="tabpanel" aria-labelledby="tabBtnNews" hidden>
-    <div class="newsbar">
-      <div class="seg" role="group" aria-label="뉴스 구분">
-        <button id="nfAll" aria-pressed="true">전체</button><button id="nfCoin" aria-pressed="false">코인</button><button id="nfStock" aria-pressed="false">주식</button>
-      </div>
-      <span class="num" id="nUpdated" style="color:var(--muted);font-size:.8rem"></span>
-    </div>
-    <div id="nWatched"></div>
-    <section>
-      <h2>코인 뉴스</h2>
-      <div class="newslist" id="nCoin"><div class="empty">뉴스를 불러오는 중입니다.</div></div>
-    </section>
-    <section>
-      <h2>주식 뉴스</h2>
-      <div class="newslist" id="nStock"><div class="empty">뉴스를 불러오는 중입니다.</div></div>
-    </section>
-    <dialog id="newsModal" aria-labelledby="nmTitle">
-      <form method="dialog" class="nmhead"><span class="nmeta num" id="nmMeta"></span><button class="nmclose" aria-label="닫기">✕</button></form>
-      <h3 id="nmTitle"></h3>
-      <p id="nmOrig" class="nmorig"></p>
-      <p id="nmBody"></p>
-      <p id="nmBasis" class="nmbasis"></p>
-      <div class="nmfoot"><a id="nmLink" class="nmbtn" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div>
-    </dialog>
-    <footer>Google 뉴스(한국어·미국판), Cointelegraph·CoinDesk·MarketWatch, Yahoo Finance 헤드라인을 10분마다 모으고, 한국어 제목·요약은 Claude가 매시간 정리합니다. 흐름 파악용 참고 자료이며, 코인·주식 봇은 뉴스로 매매하지 않습니다.</footer>
-  </div>
-  <div id="tabMusic" class="tabpane" role="tabpanel" aria-labelledby="tabBtnMusic" hidden>
+  <div id="tabMy" class="tabpane" role="tabpanel" aria-labelledby="tabBtnMy">
     <section>
       <h2>노래 추가</h2>
       <form id="mAdd" class="madd" autocomplete="off">
@@ -585,751 +377,47 @@ footer{font-size:.75rem;color:var(--muted)}
     </details>
     <footer>다음 곡을 미리 불러 두었다가, 지금 곡 소리를 3초 동안 서서히 줄이고 소리가 0이 되는 순간 다음 곡을 0에서 3초 동안 서서히 키웁니다(겹침·쉬는 틈 없음). 시각은 1:33 대신 133 처럼 숫자만 적어도 됩니다. 홈 화면으로 나가면 재생을 이어 가려고 시도하지만, 폰 브라우저가 멈추면 알림창(잠금화면)의 ▶로 다시 틀 수 있습니다. 광고는 유튜브가 넣는 것이라 이 페이지에서 끌 수 없습니다(유튜브 프리미엄으로 로그인된 브라우저에서는 안 나옵니다).</footer>
   </div>
-  <div id="coinFooter"><footer>실제 주문은 넣지 않는 모의매매입니다. 봇 기록은 1분마다 GitHub(live-data 브랜치)에서, 시세는 5초마다 Upbit에서 직접 읽습니다. 투자 권유가 아닙니다.</footer></div>
+  <div id="tabChart" class="tabpane" role="tabpanel" aria-labelledby="tabBtnChart" hidden>
+    <section>
+      <div class="ctop">
+        <button type="button" class="arrow" id="cPrev" aria-label="이전 연도">◀</button>
+        <select id="cYear" aria-label="연도"></select>
+        <button type="button" class="arrow" id="cNext" aria-label="다음 연도">▶</button>
+        <button type="button" class="mbtn" id="cPlayAll">▶ 20곡 전체 재생</button>
+        <span class="spacer"></span>
+        <label>☆ 담을 폴더 <select id="cFolder" aria-label="즐겨찾기 폴더"></select></label>
+      </div>
+      <div class="mlist" id="cList"><div class="empty">불러오는 중…</div></div>
+      <p class="cnote" id="cNote"></p>
+    </section>
+    <footer>멜론 연간 K-pop 차트 기준 1~20위입니다. 링크는 유튜브 Shorts에서 그 노래가 나오는 조회수 많은 영상을 먼저 고르고, 없으면 일반 영상을 씁니다. Shorts는 1분 안팎의 짧은 영상이라 노래 일부만 나옵니다. ☆를 누르면 고른 폴더(내 노래 탭)에 담기고, 한 번 더 누르면 빠집니다.</footer>
+  </div>
+  <div id="tabRecs" class="tabpane" role="tabpanel" aria-labelledby="tabBtnRecs" hidden>
+    <section>
+      <div class="ctop"><span class="spacer"></span><label>☆ 담을 폴더 <select id="rFolder" aria-label="즐겨찾기 폴더"></select></label></div>
+      <div id="rNow"><div class="empty">불러오는 중…</div></div>
+    </section>
+    <details id="rOld" hidden><summary>지난 추천 (최근 7일)</summary><div class="rmore" id="rMore"></div></details>
+    <footer>하루 네 번(08 · 12 · 18 · 22시 무렵) 지금 멜론 TOP100과 연도별 명곡 가운데, 유튜브 Shorts에서 많이 본 영상이 있는 노래 5곡을 골라 둡니다. 최근 3일 안에 추천한 노래는 다시 고르지 않습니다.</footer>
+  </div>
 </div>
 
 <div id="ytWrap" aria-hidden="true"><div id="ytPlayer"></div><div id="ytPlayer2"></div></div>
 <script>
 const $ = id => document.getElementById(id);
-// thin win/loss card under a SELL time: 익절 (profit, red) / 손절 (loss, blue), from the event text
-function exitBadge(e) {
-  if (e.kind !== "SELL") return "";
-  const m = /(?:ROE|수익)\s*([+-]?\d+(?:\.\d+)?)%/.exec(e.text || ""), r = m ? parseFloat(m[1]) : NaN;
-  const loss = /손절|강제 청산|청산가/.test(e.text || "") || r < 0;
-  const win = !loss && (/익절/.test(e.text || "") || r > 0);
-  if (!loss && !win) return `<span class="xb flat">종료</span>`;
-  return `<span class="xb ${win ? "win" : "loss"}">${win ? "익절" : "손절"}</span>`;
-}
-// ---- tabs: Coin (live bot) | Stock (setup). Remembered per viewer via the URL hash and localStorage.
-const SUB = {coin: "코인 모의매매 · 실전 업비트 + 연습 빗썸", stock: "미국 · 국내 주식 · 모의매매", music: "유튜브 구간 플레이리스트"};
+const SUB = {my: "유튜브 구간 플레이리스트", chart: "멜론 연간 K-pop TOP20 · 1995–2026", recs: "유튜브 Shorts 노래 추천 · 하루 네 번"};
+const PANES = {my: "tabMy", chart: "tabChart", recs: "tabRecs"}, BTNS = {my: "tabBtnMy", chart: "tabBtnChart", recs: "tabBtnRecs"};
 function showTab(t) {
-  const stock = t === "stock", news = t === "news", music = t === "music", coin = !stock && !news && !music;
-  $("tabCoin").hidden = !coin; $("coinFooter").hidden = !coin; $("tabStock").hidden = !stock; $("tabNews").hidden = !news;
-  $("tabMusic").hidden = !music; $("tabBtnMusic").setAttribute("aria-selected", String(music));
-  $("tabBtnCoin").setAttribute("aria-selected", String(coin)); $("tabBtnStock").setAttribute("aria-selected", String(stock));
-  $("tabBtnNews").setAttribute("aria-selected", String(news));
-  document.querySelector("header .meta").style.visibility = coin ? "" : "hidden";
-  $("sub").dataset.tab = t; $("sub").textContent = SUB[t];
-  try { localStorage.setItem("rt-tab", t); } catch (_) {}
-  if (location.hash !== "#" + t) history.replaceState(null, "", "#" + t);
-  if (stock) loadStock();
-  if (news) loadNews();
+  if (!SUB[t]) t = "my";
+  for (const k in PANES) { $(PANES[k]).hidden = k !== t; $(BTNS[k]).setAttribute("aria-selected", String(k === t)); }
+  $("sub").textContent = SUB[t];
+  try { localStorage.setItem("rm-tab", t); } catch (_) {}
+  if (location.hash.slice(1) !== t) history.replaceState(null, "", "#" + t);
 }
-$("tabBtnCoin").onclick = () => showTab("coin");
-$("tabBtnStock").onclick = () => showTab("stock");
-$("tabBtnNews").onclick = () => showTab("news");
-$("tabBtnMusic").onclick = () => showTab("music");
-// ---- News tab: headlines collected by news_bot.py, pushed with the live status
-let NEWS = null, NF = "all";
-async function loadNews() {
-  for (const u of [`https://raw.githubusercontent.com/raykim88/RayCoin/live-data/news.json?t=${Date.now()}`, `news/news.json?t=${Date.now()}`]) {
-    try { const r = await fetch(u, {cache: "no-store"}); if (r.ok) { NEWS = await r.json(); break; } } catch (_) {}
-  }
-  renderNews();
-}
-let NEWS_SHOWN = [];
-function newsItem(x) {
-  const i = NEWS_SHOWN.push(x) - 1;
-  const tag = x.tag === "시장" ? "" : `<span class="chip">${esc(x.tag)}</span>`;
-  return `<button type="button" class="newsitem" data-n="${i}">
-    <span class="nmeta num">${esc(x.when)}${x.source ? " · " + esc(x.source) : ""}</span>${tag}
-    <span class="ntitle">${esc(x.title_ko || x.title)}</span></button>`;
-}
-function openNews(x) {
-  $("nmTitle").textContent = x.title_ko || x.title;
-  $("nmOrig").textContent = x.title_ko && x.title_ko !== x.title ? "원제: " + x.title : "";
-  $("nmMeta").textContent = [x.when, x.source, x.region === "Global" ? "해외" : "국내"].filter(Boolean).join(" · ");
-  const body = x.summary_ko || "";
-  $("nmBody").textContent = body || "아직 번역·요약 전입니다. 매시간 점검 때 Claude가 정리해 넣습니다.";
-  $("nmBody").classList.toggle("muted", !body);
-  $("nmBasis").textContent = !body ? "" : x.basis === "본문 요약" ? "Claude 정리 · 기사 본문을 읽고 요약"
-    : x.basis === "매체 요약" ? "Claude 정리 · 매체가 제공한 요약을 번역"
-    : x.basis === "검색 보강" ? "Claude 정리 · 본문 대신 같은 소식의 다른 보도를 찾아 요약"
-    : "Claude 정리 · 본문 접속이 막혀 제목 기준으로 정리 (원문에서 확인하세요)";
-  $("nmLink").href = x.link;
-  $("newsModal").showModal();
-}
-document.addEventListener("click", e => {
-  const b = e.target.closest(".newsitem");
-  if (b) openNews(NEWS_SHOWN[+b.dataset.n]);
-});
-function renderNews() {
-  NEWS_SHOWN = [];
-  if (!NEWS) { $("nCoin").innerHTML = $("nStock").innerHTML = `<div class="empty">뉴스를 아직 받지 못했습니다.</div>`; return; }
-  $("nUpdated").textContent = NEWS.updated ? "갱신 " + NEWS.updated : "";
-  const coin = NEWS.coin || [], stock = NEWS.stock || [], w = coin.filter(x => x.watched);
-  const tags = [...new Set(w.map(x => x.tag))];
-  $("nWatched").innerHTML = tags.length && NF !== "stock" ? `<div class="panel" style="padding:10px 14px;margin:10px 0;font-size:.85rem">
-    <b>봇이 보유·최근 거래한 코인 뉴스</b> · ${tags.map(t => `<span class="chip">${esc(t)}</span>`).join(" ")} 관련 ${w.length}건이 코인 뉴스 목록에 섞여 있습니다.</div>` : "";
-  $("nCoin").closest("section").hidden = NF === "stock"; $("nStock").closest("section").hidden = NF === "coin";
-  $("nCoin").innerHTML = coin.length ? coin.map(newsItem).join("") : `<div class="empty">최근 48시간 코인 뉴스가 없습니다.</div>`;
-  $("nStock").innerHTML = stock.length ? stock.map(newsItem).join("") : `<div class="empty">최근 48시간 주식 뉴스가 없습니다.</div>`;
-}
-for (const [id, f] of [["nfAll", "all"], ["nfCoin", "coin"], ["nfStock", "stock"]]) $(id).onclick = () => {
-  NF = f; for (const b of ["nfAll", "nfCoin", "nfStock"]) $(b).setAttribute("aria-pressed", String(b === id)); renderNews();
-};
-setInterval(() => { if (!$("tabNews").hidden) loadNews(); }, 120000);
+for (const k in BTNS) $(BTNS[k]).onclick = () => showTab(k);
 let firstTab = location.hash.slice(1);
-if (!SUB[firstTab]) { try { firstTab = localStorage.getItem("rt-tab"); } catch (_) {} }
-showTab(SUB[firstTab] ? firstTab : "coin");
-setInterval(() => { if (!$("tabStock").hidden) loadStock(); }, 60000);
-const SHADOW_START = 42.08;   // Upbit live value when the shadow started (11/18 16:00 KST, review-295)
-let SHADOW = null;
-function shadowUp() {
-  const v = window.__coinValue; if (!v) return;
-  const u = (v / SHADOW_START - 1) * 100;
-  $("shUp").textContent = (u > 0 ? "+" : "") + u.toFixed(2) + "%";
-  $("shUp").className = "num " + (u > 0.005 ? "up" : u < -0.005 ? "down" : "flat");
-}
-function updatePill() {
-  return;   // 11-28: live and shadow stopped; the pill shows the running accounts
-  const st = window.__lastSt; if (!st || !(st.params || {}).pump_pause) return;
-  const liveOpen = (st.positions || []).some(p => p.status === "OPEN");
-  const shOpen = !!(SHADOW && (SHADOW.positions || []).some(p => p.status === "OPEN"));
-  $("phase").className = "pill" + (shOpen || liveOpen ? " live" : "");
-  $("phaseText").textContent = (liveOpen ? "실전 정리 중" : "실전 쉬는 중") + " · " + (shOpen ? "연습 거래 중" : "연습 기회 대기");
-}
-function renderSimple() {
-  const sg = v => (v > 0 ? "+" : "") + v.toFixed(1) + "%";
-  const L = window.__coinLive, S = SHADOW;
-  const parts = [];
-  if (L) parts.push("실전 $" + L.value.toFixed(2) + " (" + sg(L.pnl) + ")");
-  if (S && S.total) parts.push("빗썸 $" + (S.total.value_usd ?? 50).toFixed(2) + " (" + sg(S.total.pnl || 0) + ")");
-  if (parts.length) { $("smStop").textContent = parts.join(" · "); $("smStop").className = "num flat"; }
-}
-async function loadShadow() {
-  let sh = null;
-  try {
-    const r = await fetch("https://raw.githubusercontent.com/raykim88/RayCoin/live-data/shadow_status.json?t=" + Date.now(), {cache: "no-store"});
-    if (r.ok) sh = await r.json();
-  } catch (_) {}
-  if (!sh || !sh.total) return;
-  SHADOW = sh; window.__shadowSt = sh;
-  $("shadowBox").hidden = true;
-  if (window.__lastSt) renderChart(window.__lastSt);
-  const t = sh.total, pnl = t.pnl || 0;
-  const cls = v => v > 0.005 ? "up" : v < -0.005 ? "down" : "flat", sg = v => (v > 0 ? "+" : "") + v.toFixed(2) + "%";
-  $("shPnl").textContent = sg(pnl); $("shPnl").className = "num " + cls(pnl);
-  $("shVal").textContent = "$" + (t.value_usd ?? 50).toFixed(2) + " · $" + (t.cost_usd ?? 50) + " 기준";
-  const ps = sh.positions || [], closed = ps.filter(p => p.status === "CLOSED"), open = ps.filter(p => p.status === "OPEN");
-  const wins = closed.filter(p => p.pnl > 0).length;
-  $("shCnt").textContent = closed.length + "건";
-  $("shWin").textContent = (closed.length ? "승률 " + Math.round(wins / closed.length * 100) + "% · " : "") + "보유 " + open.length;
-  const go = closed.length >= 10 && pnl > 0;
-  $("shGo").textContent = go ? "충족" : Math.min(closed.length, 10) + "/10건";
-  $("shGo").className = "num " + (go ? "up" : "flat");
-  $("shState").textContent = "· " + (sh.updated || "");
-  shadowUp(); renderSimple(); updatePill();
-  const ev = (sh.events || []).filter(e => e.kind === "BUY" || e.kind === "SELL");
-  if (ev.length) $("shTimeline").innerHTML = ev.slice(-8).reverse().map(e =>
-    '<li><time class="num">' + (e.d ? esc(e.d.replace("-", "/")) + "<br>" : "") + esc(e.t) + '</time><span><span class="tag ' + esc(e.kind) + '">' + esc(e.kind) +
-    "</span><b>" + esc((e.market || "").replace("KRW-", "")) + "</b> " + esc(e.text) + "</span></li>").join("");
-}
-loadShadow(); setInterval(loadShadow, 60000);
-async function loadAggr() {
-  let a = null;
-  try {
-    const r = await fetch("https://raw.githubusercontent.com/raykim88/RayCoin/live-data/aggr_status.json?t=" + Date.now(), {cache: "no-store"});
-    if (r.ok) a = await r.json();
-  } catch (_) {}
-  if (!a || !a.total) return;
-  window.__aggrSt = a; window.__chartSvg = ""; window.__lastSt && renderChart(window.__lastSt);
-  $("aggrBox").hidden = false;
-  const t = a.total, pnl = t.pnl || 0, v = t.value_usd ?? 50;
-  const c = x => x > 0.005 ? "up" : x < -0.005 ? "down" : "flat", sg = x => (x > 0 ? "+" : "") + x.toFixed(2) + "%";
-  const ps = a.positions || [], closed = ps.filter(p => p.status === "CLOSED"), open = ps.filter(p => p.status === "OPEN");
-  const wins = closed.filter(p => p.pnl > 0).length;
-  $("agPnl").textContent = sg(pnl); $("agPnl").className = "num " + c(pnl);
-  $("agVal").textContent = "$" + v.toFixed(2) + " · $" + (t.cost_usd ?? 50) + " 기준";
-  $("agCnt").textContent = closed.length + "건";
-  $("agWin").textContent = closed.length ? "승률 " + Math.round(wins / closed.length * 100) + "%" : "첫 청산 대기";
-  $("agOpen").textContent = open.length + "개";
-  $("agOpenTxt").textContent = open.length ? open.map(p => (p.market || "").replace("KRW-", "") + " " + sg(p.pnl || 0)).join(" · ") : "최대 4개 · 신호 대기";
-  
-  $("agState").textContent = "· " + (a.updated || "");
-  $("smAg").textContent = "$" + v.toFixed(2) + " (" + (pnl > 0 ? "+" : "") + pnl.toFixed(1) + "%)"; $("smAg").className = "num " + c(pnl);
-  $("smAgTxt").textContent = "자주 사고파는 실험 계좌(진짜 돈 아님). 2시간 +10%·1시간 +8% 급등 코인을 짧게 되돌림 숏. " + closed.length + "번 거래해 " + wins + "번 이김" +
-    (open.length ? ", 지금 " + open.map(p => (p.market || "").replace("KRW-", "")).join("·") + " 보유 중." : ", 지금은 쉬는 중.");
-  const ev = (a.events || []).filter(e => e.kind === "BUY" || e.kind === "SELL");
-  if (ev.length) $("agTimeline").innerHTML = ev.slice(-10).reverse().map(e =>
-    '<li><time class="num">' + (e.d ? esc(e.d.replace("-", "/")) + "<br>" : "") + esc(e.t) + '</time><span><span class="tag ' + esc(e.kind) + '">' + esc(e.kind) +
-    "</span><b>" + esc((e.market || "").replace("KRW-", "")) + "</b> " + esc(e.text) + "</span></li>").join("");
-}
-loadAggr(); setInterval(loadAggr, 60000);
-async function loadSpot() {
-  let a = null;
-  try {
-    const r = await fetch("https://raw.githubusercontent.com/raykim88/RayCoin/live-data/spot_status.json?t=" + Date.now(), {cache: "no-store"});
-    if (r.ok) a = await r.json();
-  } catch (_) {}
-  if (!a || !a.total) return;
-  $("spotBox").hidden = false;
-  const t = a.total, pnl = t.pnl || 0, v = t.value_usd ?? 50;
-  const c = x => x > 0.005 ? "up" : x < -0.005 ? "down" : "flat", sg = x => (x > 0 ? "+" : "") + x.toFixed(2) + "%";
-  const ps = a.positions || [], closed = ps.filter(p => p.status === "CLOSED"), open = ps.filter(p => p.status === "OPEN");
-  const wins = closed.filter(p => p.pnl > 0).length;
-  $("spPnl").textContent = sg(pnl); $("spPnl").className = "num " + c(pnl);
-  $("spVal").textContent = "$" + v.toFixed(2) + " · $" + (t.cost_usd ?? 50) + " 기준";
-  $("spCnt").textContent = closed.length + "건";
-  $("spWin").textContent = closed.length ? "승률 " + Math.round(wins / closed.length * 100) + "%" : "첫 청산 대기";
-  $("spOpen").textContent = open.length + "개";
-  $("spOpenTxt").textContent = open.length ? open.map(p => (p.market || "").replace("KRW-", "") + " " + sg(p.pnl || 0)).join(" · ") : "최대 4개 · 신호 대기";
-  $("spState").textContent = "· " + (a.updated || "");
-  $("smSp").textContent = "$" + v.toFixed(2) + " (" + (pnl > 0 ? "+" : "") + pnl.toFixed(1) + "%)"; $("smSp").className = "num " + c(pnl);
-  $("smSpTxt").textContent = "6시간 -15% 넘게 급락한 코인을 업비트 현물로 사는 모의 계좌(1배, 11/28 시작). 국내에서 실제로 주문할 수 있는 방식입니다. " +
-    closed.length + "번 거래해 " + wins + "번 이김" + (open.length ? ", 지금 " + open.map(p => (p.market || "").replace("KRW-", "")).join("·") + " 보유 중." : ", 지금은 신호 대기 중.");
-  const ev = (a.events || []).filter(e => e.kind === "BUY" || e.kind === "SELL");
-  if (ev.length) $("spTimeline").innerHTML = ev.slice(-10).reverse().map(e =>
-    '<li><time class="num">' + (e.d ? esc(e.d.replace("-", "/")) + "<br>" : "") + esc(e.t) + '</time><span><span class="tag ' + esc(e.kind) + '">' + esc(e.kind) +
-    "</span><b>" + esc((e.market || "").replace("KRW-", "")) + "</b> " + esc(e.text) + "</span></li>").join("");
-}
-loadSpot(); setInterval(loadSpot, 60000);
-async function loadExec() {
-  let x = null;
-  try {
-    const r = await fetch("https://raw.githubusercontent.com/raykim88/RayCoin/live-data/exec_status.json?t=" + Date.now(), {cache: "no-store"});
-    if (r.ok) x = await r.json();
-  } catch (_) {}
-  if (!x) return;
-  const won = n => Math.round(n).toLocaleString("ko-KR") + "원", bud = x.budget_krw || 70000, eq = x.equity_krw ?? x.krw ?? bud;
-  const pc = (eq / bud - 1) * 100, c = v => v > 0.005 ? "up" : v < -0.005 ? "down" : "flat";
-  $("exMode").textContent = x.mode === "LIVE" ? "실주문" : "연습";
-  $("exEq").textContent = won(eq); $("exEq").className = "num " + c(pc);
-  $("exEqTxt").textContent = (pc > 0 ? "+" : "") + pc.toFixed(2) + "% · 예산 " + won(bud) + " · 현금 " + won(x.krw || 0);
-  const cl = x.closed || [], w = cl.filter(q => q.pnl > 0).length, op = Object.values(x.pos || {});
-  $("exCnt").textContent = cl.length + "건"; $("exWin").textContent = cl.length ? "승률 " + Math.round(w / cl.length * 100) + "%" : "첫 청산 대기";
-  $("exOpen").textContent = op.length + "개";
-  $("exOpenTxt").textContent = op.length ? op.map(q => q.market.replace("KRW-", "") + " " + won(q.krw)).join(" · ") : "신호 대기";
-  $("exState").textContent = "· " + (x.updated || "");
-  $("smEx").textContent = won(eq) + " (" + (pc > 0 ? "+" : "") + pc.toFixed(1) + "%)"; $("smEx").className = "num " + c(pc);
-  $("smExTxt").textContent = "현물 계좌를 따라 업비트 시장가 주문을 계산하는 연습 기록(실제 주문 없음). " + cl.length + "번 청산 · 보유 " + op.length + "개.";
-  const lg = (x.log || []).slice().reverse();
-  if (lg.length) $("exLog").innerHTML = lg.map(l => { const m = /^\[([^\]]+)\] (.*)$/.exec(l) || [0, "", l];
-    return '<li><time class="num">' + esc(m[1]) + '</time><span>' + esc(m[2]) + '</span></li>'; }).join("");
-}
-loadExec(); setInterval(loadExec, 60000);
-// 11-29: running accounts since the current lineup started (11/28 17:00), each as % change from that point
-async function loadCurve() {
-  let cv = null;
-  for (const u of ["https://raw.githubusercontent.com/raykim88/RayCoin/live-data/curve.json?t=" + Date.now(), "spot/curve.json?t=" + Date.now()]) {
-    try { const r = await fetch(u, {cache: "no-store"}); if (r.ok) { cv = await r.json(); break; } } catch (_) {}
-  }
-  if (!cv || !(cv.pts || []).length) return;
-  window.__curve = cv; drawCurve();
-}
-function drawCurve() {
-  const cv = window.__curve; if (!cv) return;
-  const pts = cv.pts.slice(); if (cv.now && cv.now[0] > pts[pts.length - 1][0]) pts.push(cv.now);
-  if (pts.length < 2) return;
-  $("curveBox").hidden = false;
-  const T = pts.map(p => Date.parse(p[0])), t0 = T[0], t1 = T[T.length - 1];
-  const b = [null, pts[0][1], pts[0][2], pts[0][3] || 70000];
-  const ser = [1, 2, 3].map(k => pts.map((p, i) => p[k] == null ? null : [T[i], (p[k] / b[k] - 1) * 100]).filter(Boolean));
-  const all = ser.flat().map(q => q[1]);
-  let lo = Math.min(-2, ...all), hi = Math.max(2, ...all); const padv = (hi - lo) * .08; lo -= padv; hi += padv;
-  const el = $("curve"), W = Math.max(300, Math.round(el.clientWidth || 600)), H = W < 480 ? 200 : 230, L = 44, R = 10, Tp = 14, B = 24;
-  const X = t => L + (t - t0) / Math.max(1, t1 - t0) * (W - L - R), Y = v => Tp + (hi - v) / (hi - lo) * (H - Tp - B);
-  const step = [1, 2, 5, 10, 20, 25, 50].find(s => (hi - lo) / s <= 6) || 100;
-  let g = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step)
-    g += `<line class="${v === 0 ? "base" : "grid"}" x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ax" x="${L - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end">${v > 0 ? "+" : ""}${v}%</text>`;
-  const kst = t => new Date(t + 9 * 3600e3);
-  let d = new Date(Date.UTC(kst(t0).getUTCFullYear(), kst(t0).getUTCMonth(), kst(t0).getUTCDate())).getTime() - 9 * 3600e3;
-  for (let h = d; h <= t1; h += 6 * 3600e3) { if (h <= t0) continue; const k = kst(h), mid = k.getUTCHours() === 0;
-    g += `<line class="${mid ? "day" : "grid"}" x1="${X(h).toFixed(1)}" x2="${X(h).toFixed(1)}" y1="${Tp}" y2="${H - B}" ${mid ? "" : 'stroke-dasharray="2 4"'}/>` +
-      `<text class="ax" x="${X(h).toFixed(1)}" y="${H - 6}" text-anchor="middle">${mid ? (k.getUTCMonth() + 1) + "/" + k.getUTCDate() : String(k.getUTCHours()).padStart(2, "0") + "시"}</text>`; }
-  const path = s => s.map((q, i) => (i ? "L" : "M") + X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join("");
-  const cls = ["sp", "ag", "ex"], col = ["var(--base)", "var(--ag)", "var(--warn)"];
-  const lines = ser.map((s, k) => s.length > 1 ? `<path class="line ${cls[k]}" d="${path(s)}"/><circle cx="${X(s[s.length - 1][0]).toFixed(1)}" cy="${Y(s[s.length - 1][1]).toFixed(1)}" r="3.5" fill="${col[k]}"/>` : "").join("");
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="운영 중인 계좌 평가 금액 추이">${g}${lines}<line class="cur" id="cvCur" x1="0" x2="0" y1="${Tp}" y2="${H - B}" visibility="hidden"/><rect x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent" id="cvHit"/></svg><div class="tip" id="cvTip" hidden></div>`;
-  const now = pts[pts.length - 1], sg = v => (v > 0 ? "+" : "") + v.toFixed(1) + "%";
-  const usd = v => "$" + Number(v).toFixed(2), won = v => Math.round(v).toLocaleString("ko-KR") + "원";
-  const lab = ["현물", "공격형", "실행기(연습)"], fmt = [usd, usd, won];
-  const lastOf = k => { for (let i = pts.length - 1; i >= 0; i--) if (pts[i][k] != null) return pts[i][k]; return null; };
-  $("curveNote").innerHTML = [1, 2, 3].map(k => { const v = lastOf(k); if (v == null) return "";
-    const own = k === 3 ? (v / 70000 - 1) * 100 : (v / 50 - 1) * 100;
-    return `<span class="lg" style="background:${col[k - 1]}"></span>${lab[k - 1]} ${fmt[k - 1](v)} · 11/28 17:00 이후 <span class="${cls2((v / b[k] - 1) * 100)}">${sg((v / b[k] - 1) * 100)}</span> · 처음 원금 대비 ${sg(own)}`; }).filter(Boolean).join("<br>") +
-    "<br>현물 계좌를 시작한 11/28 17:00을 0%로 맞춘 그래프입니다. 실행기는 11/28 밤부터 기록, 점은 10분 간격.";
-  $("cvState").textContent = "· " + now[0].slice(5, 16).replace("T", " ").replace("-", "/");
-  const hit = $("cvHit"), tip = $("cvTip"), cur = $("cvCur");
-  const show = e => { const r = hit.getBoundingClientRect(), x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
-    const t = t0 + x / r.width * (t1 - t0); let i = 0; T.forEach((tt, j) => { if (Math.abs(tt - t) < Math.abs(T[i] - t)) i = j; });
-    const p = pts[i]; cur.setAttribute("x1", X(T[i])); cur.setAttribute("x2", X(T[i])); cur.setAttribute("visibility", "visible");
-    tip.innerHTML = "<b>" + esc(p[0].slice(5, 16).replace("T", " ").replace("-", "/")) + "</b>" + [1, 2, 3].map(k => p[k] == null ? "" :
-      `<br><span class="lg" style="background:${col[k - 1]}"></span>${lab[k - 1]} ${fmt[k - 1](p[k])} (${sg((p[k] / b[k] - 1) * 100)})`).join("");
-    tip.style.left = Math.min(Math.max(X(T[i]) / W * 100, 18), 82) + "%"; tip.style.top = "80px"; tip.hidden = false; };
-  hit.onmousemove = show; hit.ontouchstart = show; hit.ontouchmove = show;
-  hit.onmouseleave = () => { tip.hidden = true; cur.setAttribute("visibility", "hidden"); };
-}
-async function loadCoinRev() {
-  let rv = null;
-  try { const r = await fetch("reviews.json?t=" + Date.now(), {cache: "no-store"}); if (r.ok) rv = await r.json(); } catch (_) {}
-  if (!Array.isArray(rv) || !rv.length) return;
-  const one = v => `<details class="report review"><summary><h3>${esc(v.title)}<span class="num">${esc(v.time)}</span></h3></summary>` +
-    (v.verdict ? `<p><b>결론</b> ${esc(v.verdict)}</p>` : "") + ((v.findings || []).length ? `<ul>${v.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "") +
-    ((v.actions || []).length ? `<p><b>조치</b></p><ul>${v.actions.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + `</details>`;
-  $("coinRev").innerHTML = rv.slice(-5).reverse().map(one).join(""); $("coinRevBox").hidden = false;
-}
-loadCoinRev(); setInterval(loadCoinRev, 600000);
-const cls2 = v => v > 0.05 ? "up" : v < -0.05 ? "down" : "flat";
-loadCurve(); setInterval(loadCurve, 60000);
-window.addEventListener("resize", () => { clearTimeout(window.__cvR); window.__cvR = setTimeout(drawCurve, 150); });
-async function fetchStock() {
-  // live copy pushed every minute with the coin status; the committed file is the fallback
-  for (const u of [`https://raw.githubusercontent.com/raykim88/RayCoin/live-data/stock_status.json?t=${Date.now()}`,
-                   `stock/status.json?t=${Date.now()}`]) {
-    try { const r = await fetch(u, {cache: "no-store"}); if (r.ok) return await r.json(); } catch (_) {}
-  }
-  return null;
-}
-// ---- chart zoom: fit to screen, or widen and scroll sideways (newest at the right). Remembered per viewer.
-const ZOOMS = {coin: [["fit", "한 화면"], ["day", "일별"], ["hour", "1시간"], ["all", "30분 (상세)"]],
-               stock: [["fit", "한 화면"], ["day", "일별"], ["hour", "1시간"], ["all", "분 단위 (상세)"]]};
-const zoomOf = k => { try { return localStorage.getItem("rt-zoom-" + k) || "fit"; } catch (_) { return "fit"; } };
-function zoomUI(k, redraw) {
-  const box = $(k === "coin" ? "zoomCoin" : "zoomStock"); if (!box) return;
-  const cur = zoomOf(k);
-  box.innerHTML = ZOOMS[k].map(([v, t]) => `<button type="button" data-z="${v}" class="${v === cur ? "on" : ""}" aria-pressed="${v === cur}">${t}</button>`).join("");
-  box.querySelectorAll("button").forEach(b => b.onclick = () => {
-    try { localStorage.setItem("rt-zoom-" + k, b.dataset.z); } catch (_) {}
-    window["__zoom_" + k] = b.dataset.z; zoomUI(k, redraw); redraw();
-  });
-}
-const zoomGet = k => window["__zoom_" + k] || zoomOf(k);
-// keep the last point of each group (plus the very first); key(p) names the group
-function thin(arr, key) {
-  const out = []; arr.forEach((p, i) => {
-    if (i === 0) { out.push(p); return; }
-    if (out.length > 1 && key(out[out.length - 1]) === key(p)) out[out.length - 1] = p; else out.push(p);
-  }); return out;
-}
-function scrollRight(el) { requestAnimationFrame(() => { el.scrollLeft = el.scrollWidth; }); }
-function stockChart(curve, cost) {
-  if (curve.some(x => x.length > 2)) return stockChart2(curve);
-  const W = 600, H = 150, pad = 6, v = curve.map(x => x[1]);
-  const lo = Math.min(cost * 0.97, ...v), hi = Math.max(cost * 1.03, ...v), n = Math.max(v.length - 1, 1);
-  const x = i => i / n * W, y = q => pad + (hi - q) / (hi - lo) * (H - 2 * pad);
-  const pts = v.map((q, i) => `${x(i).toFixed(1)},${y(q).toFixed(1)}`).join(" ");
-  const last = v[v.length - 1], c = `var(--${last > cost ? "up" : last < cost ? "down" : "flat"})`;
-  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:150px;display:block" role="img" aria-label="평가 금액 추이">
-    <line x1="0" x2="${W}" y1="${y(cost)}" y2="${y(cost)}" stroke="var(--line)" stroke-dasharray="4 4"/>
-    <polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
-    <div class="chartnote">$${cost} 기준 · ${esc(curve[0][0])} ~ ${esc(curve[curve.length - 1][0])} · 현재 $${last.toFixed(2)}</div>`;
-}
-function stockChart2(curve) {
-  // 11-25: base $100 (trend + swing) vs aggressive $100 (surge, 2x), each against its own $100
-  const zm = zoomGet("stock"), H = 170, pad = 8;
-  let cv = curve.filter(x => x.length > 2);
-  if (zm === "day") cv = thin(cv, x => x[0].slice(0, 5)); else if (zm === "hour") cv = thin(cv, x => x[0].slice(0, 8));
-  const VW = Math.max(300, ($("kChart").clientWidth || 600) - 28), PX = {fit: 0, day: 60, hour: 10, all: 3}[zm] || 0;
-  const W = PX ? Math.max(VW, Math.round(cv.length * PX)) : 600;
-  const base = cv.map(x => x[1] - x[2]), ag = cv.map(x => x[2]), all = base.concat(ag);
-  const lo = Math.min(97, ...all), hi = Math.max(103, ...all), n = Math.max(cv.length - 1, 1);
-  const x = i => i / n * W, y = q => pad + (hi - q) / (hi - lo) * (H - 2 * pad);
-  const line = v => v.map((q, i) => `${x(i).toFixed(1)},${y(q).toFixed(1)}`).join(" ");
-  const sg = q => (q >= 100 ? "+" : "") + (q - 100).toFixed(2) + "%";
-  const bl = base[base.length - 1], al = ag[ag.length - 1];
-  let days = ""; if (PX) cv.forEach((c, i) => { if (i && c[0].slice(0, 5) !== cv[i - 1][0].slice(0, 5)) days +=
-    `<line x1="${x(i).toFixed(1)}" x2="${x(i).toFixed(1)}" y1="0" y2="${H}" stroke="var(--line)"/><text x="${(x(i) + 3).toFixed(1)}" y="12" fill="var(--muted)" font-size="11">${esc(c[0].slice(0, 5).replace("-", "/"))}</text>`; });
-  return `<div class="hscroll" id="kScroll"><div class="inner" style="width:${PX ? W + "px" : "100%"}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:${PX ? W + "px" : "100%"};height:170px;display:block" role="img" aria-label="기본·공격형 평가 금액 추이">${days}
-    <line x1="0" x2="${W}" y1="${y(100)}" y2="${y(100)}" stroke="var(--line)" stroke-dasharray="4 4"/>
-    <polyline points="${line(base)}" fill="none" stroke="var(--base)" stroke-width="2" vector-effect="non-scaling-stroke"/>
-    <polyline points="${line(ag)}" fill="none" stroke="var(--ag)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div></div>
-    <div class="chartnote"><span class="lg" style="background:var(--base)"></span>기본 $${bl.toFixed(2)} (${sg(bl)}) &nbsp; <span class="lg" style="background:var(--ag)"></span>공격형 2배 $${al.toFixed(2)} (${sg(al)}) · 각자 $100 기준(점선) · ${esc(cv[0][0])} ~ ${esc(cv[cv.length - 1][0])}</div>`;
-}
-zoomUI("stock", () => { const k = window.__stockK; if (!k) return;
-  $("kChart").innerHTML = stockChart(k.curve, (k.total || {}).cost_usd || 100); const sc = $("kScroll"); if (sc) scrollRight(sc); });
-async function loadStock() {
-  try {
-    const k = await fetchStock();
-    if (!k) return;
-    const tot = k.total || {};
-    const pnl = tot.pnl || 0;
-    $("kPnl").textContent = (pnl > 0 ? "+" : "") + pnl.toFixed(2) + "%"; $("kPnl").className = "num " + (pnl > 0.005 ? "up" : pnl < -0.005 ? "down" : "flat");
-    $("kVal").textContent = "$" + (tot.value_usd ?? 100).toFixed(2);
-    if (tot.cost_usd) { $("kStart").textContent = `시작 $${tot.cost_usd}`; $("kCost").textContent = `투입 $${Number(tot.cost_usd).toFixed(2)}`; }
-    const pos = (k.positions || []).filter(p => p.status === "OPEN"), ev = k.events || [];
-    $("kCnt").textContent = `${pos.length} / ${ev.filter(e => e.kind === "SELL").length}`;
-    if (k.phase_label) $("kPhase").textContent = k.phase_label;
-    if (k.phase_note) $("kPhaseNote").textContent = k.phase_note;
-    if (ev.length) $("kTimeline").innerHTML = ev.slice().reverse().map(e => `<li><time class="num">${e.d ? esc(e.d.replace("-", "/")) + "<br>" : ""}${esc(e.t)}${exitBadge(e)}</time><span><span class="tag ${esc(e.kind)}">${esc(e.kind)}</span><b>${esc(e.market || "")}</b> ${esc(e.text)}</span></li>`).join("");
-    if ((k.curve || []).length > 1) {
-      window.__stockK = k; $("kChart").className = "panel";
-      const prev = $("kScroll"), atEnd = !prev || prev.scrollLeft + prev.clientWidth >= prev.scrollWidth - 4, keep = prev ? prev.scrollLeft : 0;
-      $("kChart").innerHTML = stockChart(k.curve, tot.cost_usd || 100);
-      const sc = $("kScroll"); if (sc) { if (atEnd) scrollRight(sc); else sc.scrollLeft = keep; }
-    }
-    if (k.updated) $("kUpdated").textContent = "· " + k.updated;
-    if ((k.signals || []).length) $("kSignals").innerHTML = k.signals.map(g => {
-      const held = pos.some(p => p.market === g.market);
-      const verdict = held ? (g.exit ? "5일선 위 → 다음 장 매도" : "보유 유지") : !g.above200 ? "하락 추세 · 매수 안 함" : g.buy ? `매수 신호 · 사전 확신 ${g.pre_score ?? "–"}점` : `RSI ${g.rsi2} ≥ ${(k.params || {}).rsi_lo ?? 30} · 대기${g.pre_score != null ? ` (확신 ${g.pre_score}점)` : ""}`;
-      return `<tr><td><b>${esc(g.market)}</b></td><td class="num">$${Number(g.price).toFixed(2)}</td><td class="num">${g.rsi2 ?? "–"}</td>
-        <td class="num ${g.above200 ? "up" : "down"}">$${g.sma200 ?? "–"}</td><td class="num">$${g.sma5 ?? "–"}</td><td>${esc(verdict)}</td></tr>`;
-    }).join("");
-    if (k.kr && (k.kr.rows || []).length) {
-      $("krSection").hidden = false;
-      $("krState").textContent = (k.kr.open ? "· 국장 열림 · 1분마다 갱신 · " : "· 국장 마감 · ") + (k.kr.updated || "");
-      $("krRows").innerHTML = k.kr.rows.map(g => `<tr><td><b>${esc(g.name)}</b></td><td class="num">${Number(g.price).toLocaleString("ko-KR")}원</td>
-        <td class="num ${g.chg > 0 ? "up" : g.chg < 0 ? "down" : ""}">${g.chg == null ? "–" : (g.chg > 0 ? "+" : "") + g.chg + "%"}</td>
-        <td class="num">${g.rsi2 ?? "–"}</td><td class="num ${g.above200 ? "up" : "down"}">${g.sma200 == null ? "–" : Number(g.sma200).toLocaleString("ko-KR")}</td>
-        <td>${!g.above200 ? "200일선 아래" : g.signal ? "눌림목 (관찰)" : "대기"}</td></tr>`).join("");
-      $("krNote").textContent = k.kr.note || "";
-    }
-    if (k.trend && k.trend.close != null) {
-      const tr = k.trend, gap = (tr.close / tr.sma200 - 1) * 100;
-      $("kTrend").innerHTML = `<b style="color:var(--ink)">자금 절반 · 추세 보유</b> — QQQ 종가 $${Number(tr.close).toFixed(2)}, 200일 평균 $${tr.sma200} (<span class="${gap >= 0 ? "up" : "down"}">${gap >= 0 ? "+" : ""}${gap.toFixed(1)}%</span>) → ` +
-        (tr.holding ? `${esc(tr.symbol)} 보유 중` : tr.above200 ? `다음 장 ${esc(tr.symbol)} 매수` : "추세 아래 · 현금 대기") +
-        ` · 추세 몫 $${Number(tr.value).toFixed(2)}${k.swing ? ` / 단타 몫 $${Number(k.swing.value).toFixed(2)}` : ""}`;
-    }
-    {
-      const sg = x => (x > 0 ? "+" : "") + x.toFixed(2) + "%", cl = x => "num " + (x > 0.005 ? "up" : x < -0.005 ? "down" : "flat");
-      const bv = Number((k.trend || {}).value ?? 50) + Number((k.swing || {}).value ?? 50), bp = (bv / 100 - 1) * 100;
-      const bpos = pos.filter(p => p.sleeve !== "surge"), apos = pos.filter(p => p.sleeve === "surge");
-      $("kBase").textContent = "$" + bv.toFixed(2) + " (" + sg(bp) + ")"; $("kBase").className = cl(bp);
-      $("kBaseTxt").textContent = "절반은 QQQ가 200일 평균 위일 때 TQQQ 보유, 절반은 TQQQ·UPRO 눌림목 단타. " +
-        (bpos.length ? bpos.map(p => p.market + " " + sg(p.pnl)).join(" · ") + " 보유 중." : "하락장(200일선 아래)이라 현금으로 대기 중.");
-      if (k.surge) {
-        const av = Number(k.surge.value), ap = (av / 100 - 1) * 100;
-        $("kAgg").textContent = "$" + av.toFixed(2) + " (" + sg(ap) + ")"; $("kAgg").className = cl(ap);
-        $("kAggTxt").textContent = `미국 대형주 하루 +${k.surge.thr}% 급등주를 다음 장에 2배로 사서 ${k.surge.hold}거래일 보유, 최대 ${k.surge.slots}종목. ` +
-          (apos.length ? apos.map(p => p.market + " " + sg(p.pnl)).join(" · ") + " 보유 중." : "신호 대기 중.");
-      }
-    }
-    if (k.surge) {
-      const su = k.surge, top = (su.top || []).slice(0, 5);
-      $("kSurge").hidden = false;
-      $("kSurge").innerHTML = `<b style="color:var(--ink)">급등 추격 실험 · 별도 $100</b> — 미국 대형주 60종목 중 종가 +${su.thr}% 이상 → 다음 장 시가에 2배로 매수, ${su.hold}거래일 보유 · ` +
-        `${su.held}/${su.slots}자리 사용 · 몫 $${Number(su.value).toFixed(2)}` +
-        (top.length ? `<br>최근 종가 상승 상위: ${top.map(g => `${esc(g.market)} <span class="${g.chg >= 0 ? "up" : "down"}">${g.chg >= 0 ? "+" : ""}${g.chg}%</span>`).join(" · ")}` : "");
-    }
-    if (pos.length) $("kCards").innerHTML = pos.map(p => `<div class="panel" style="padding:14px"><b>${esc(p.market)}</b> <span style="color:var(--muted);font-size:.8rem">${p.sleeve === "trend" ? "추세" : p.sleeve === "surge" ? "급등" : "단타"}</span> · ${p.qty.toFixed(4)}주 @ $${p.entry}
-      <div class="num ${p.pnl > 0 ? "up" : p.pnl < 0 ? "down" : "flat"}" style="font-size:1.4rem;font-weight:600">${p.pnl > 0 ? "+" : ""}${p.pnl.toFixed(2)}%</div>
-      <span style="color:var(--muted);font-size:.8rem">현재 $${Number(p.last).toFixed(2)} · 매수 ${esc(p.opened)} · 보유 ${p.sessions}거래일</span></div>`).join("");
-    else $("kCards").innerHTML = `<div class="empty">보유 종목이 없습니다. ${k.pending ? "다음 장 시가에 " + esc(k.pending.market) + " 매수 예약됨." : "매수 신호를 기다리는 중입니다."}</div>`;
-    if ((k.rules || []).length) $("kRules").innerHTML = k.rules.map(x => `<div><b>${esc(x.title)}</b>${esc(x.text)}</div>`).join("");
-    if ((k.reviews || []).length) {   // 11-29: newest 8 open to read, older ones folded
-      const one = v => `<details class="report review"><summary><h3>${esc(v.title)}<span class="num">${esc(v.time)}</span></h3></summary>${(v.findings || []).length ? `<ul>${v.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</details>`;
-      const rv = k.reviews.slice().reverse(), head = rv.slice(0, 8), rest = rv.slice(8);
-      $("kReviews").innerHTML = head.map(one).join("") + (rest.length ? `<details class="fold"><summary><h2 style="font-size:.9rem;color:var(--muted)">이전 검토 ${rest.length}건</h2></summary>${rest.map(one).join("")}</details>` : "");
-    }
-  } catch (_) {}
-}
-const cls = v => v > 0.005 ? "up" : v < -0.005 ? "down" : "flat";
-const pct = (v, d = 2) => (v > 0 ? "+" : "") + Number(v).toFixed(d) + "%";
-const krw = v => v >= 100 ? Math.round(v).toLocaleString("ko-KR") : Number(v).toLocaleString("ko-KR", {maximumFractionDigits: 4});
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const PHASE = {selecting: "종목 선정 중", trading: "실시간 매매 중", final: "정산 중", done: "종료 · 결과 확정"};
-
-function spark(series) {
-  const W = 300, H = 64, pad = 4;
-  const lo = Math.min(-2, ...series), hi = Math.max(2, ...series);
-  const y = v => pad + (hi - v) / (hi - lo) * (H - 2 * pad);
-  const n = Math.max(series.length - 1, 1), x = i => i / n * W;
-  const pts = series.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
-  const last = series[series.length - 1] ?? 0, c = `var(--${cls(last)})`;
-  const band = v => (v <= hi && v >= lo) ? `<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--${v > 0 ? "up" : "down"})" stroke-dasharray="3 4" stroke-width="1" opacity=".6"/>` : "";
-  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="수익률 추이">
-    <line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)" stroke-width="1"/>${band(20)}${band(-20)}
-    <polygon points="0,${y(0)} ${pts} ${x(series.length - 1)},${y(0)}" fill="${c}" opacity=".12"/>
-    <polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
-    <circle cx="${x(series.length - 1)}" cy="${y(last)}" r="3.5" fill="${c}"/></svg>`;
-}
-
-function renderChart(st) {
-  const cap = Number((st.total || {}).cost_usd || st.initial_capital || 50);
-  const rounds = (st.reports || []).filter(r => r.kind !== "tuning" && r.value_usd != null);
-  let pts = [{label: "시작", time: (rounds[0] || {}).start || "", v: cap}]
-    .concat(rounds.map(r => ({label: `라운드 ${r.round}`, round: r.round, time: r.end, v: Number(r.value_usd)})));
-  const live = Number((st.total || {}).value_usd);
-  if (st.phase !== "done" && isFinite(live)) pts.push({label: "현재", time: st.updated || "", v: live, now: true});
-  const SH = window.__shadowSt, shMap = {};   // Bithumb shadow: same round clock, own $50 account
-  if (SH) (SH.reports || []).filter(r => r.kind !== "tuning" && r.value_usd != null).forEach(r => { shMap[r.round] = Number(r.value_usd); });
-  pts.forEach(p => { if (p.round != null && shMap[p.round] != null) p.s = shMap[p.round]; });
-  const s0 = pts.findIndex(p => p.s != null);
-  if (s0 > 0) pts[s0 - 1].s = Number((SH.total || {}).cost_usd || 50);
-  if (SH && SH.total && pts[pts.length - 1].now && s0 >= 0) pts[pts.length - 1].s = Number(SH.total.value_usd);
-  const AG = window.__aggrSt;   // aggressive $50: its own round clock, paired to the main rounds by end time (newest first)
-  if (AG) {
-    const tm = t => { const m = /^(\d\d):(\d\d)/.exec(String(t || "")); return m ? +m[1] * 60 + +m[2] : null; };
-    const ar = (AG.reports || []).filter(r => r.kind !== "tuning" && r.value_usd != null && r.end);
-    let i = pts.length - 1, j = ar.length - 1, a0 = -1;
-    if (pts[i] && pts[i].now) { pts[i].a = Number((AG.total || {}).value_usd); a0 = i; i--; }
-    while (i >= 0 && j >= 0) {
-      const ti = tm(pts[i].time), tj = tm(ar[j].end);
-      if (ti == null || tj == null) { i--; continue; }
-      let d = ti - tj; d = ((d % 1440) + 2160) % 1440 - 720;
-      if (Math.abs(d) <= 20) { pts[i].a = Number(ar[j].value_usd); a0 = i; i--; j--; }
-      else if (d > 0) i--; else j--;
-    }
-    if (a0 > 0) pts[a0 - 1].a = Number((AG.total || {}).cost_usd || 50);
-  }
-  const box = $("chartBox"); box.hidden = pts.length < 2; if (box.hidden) return;
-  // day index: reports carry clock times only, so a new day starts when the clock goes backwards
-  let day = 0, prevT = -1; pts.forEach(p => { const m = /^(\d\d):(\d\d)/.exec(String(p.time || "")); const t = m ? +m[1] * 60 + +m[2] : prevT;
-    if (prevT >= 0 && t < prevT - 60) day++; prevT = t; p.day = day; p.hr = day * 24 + Math.floor(t / 60); });
-  const zm = zoomGet("coin");
-  if (zm === "day") pts = thin(pts, p => p.now ? "now" : "d" + p.day);
-  else if (zm === "hour") pts = thin(pts, p => p.now ? "now" : "h" + p.hr);
-  const el = $("chart"), VW = Math.max(300, Math.round(el.clientWidth || 600)), H = VW < 480 ? 190 : 220;
-  const PX = {fit: 0, day: 70, hour: 16, all: 12}[zm] || 0;
-  const W = Math.max(VW, Math.round(pts.length * PX));
-  const L = 46, Rr = 44, T = 12, B = 24, iw = W - L - Rr, ih = H - T - B;
-  const vs = pts.flatMap(p => [p.v].concat(p.s != null ? [p.s] : [], p.a != null ? [p.a] : [])); let lo = Math.min(cap, ...vs), hi = Math.max(cap, ...vs);
-  const pad = Math.max(0.5, (hi - lo) * 0.12); lo -= pad; hi += pad;
-  const X = i => L + (pts.length === 1 ? iw / 2 : i * iw / (pts.length - 1));
-  const Y = v => T + (hi - v) / (hi - lo) * ih;
-  const step = [0.5, 1, 2, 2.5, 5, 10].find(s => (hi - lo) / s <= 5) || 10;
-  let ticks = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) {
-    const y = Y(v).toFixed(1), p = (v / cap - 1) * 100;
-    ticks += `<line class="grid" x1="${L}" x2="${W - Rr}" y1="${y}" y2="${y}"/>
-      <text class="ax" x="${L - 6}" y="${y}" dy="4" text-anchor="end">$${v % 1 ? v.toFixed(1) : v}</text>
-      <text class="ax" x="${W - Rr + 6}" y="${y}" dy="4">${(p > 0 ? "+" : "") + p.toFixed(0)}%</text>`;
-  }
-  const yb = Y(cap), path = pts.map((p, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
-  const area = `${path}L${X(pts.length - 1).toFixed(1)},${yb.toFixed(1)}L${X(0).toFixed(1)},${yb.toFixed(1)}Z`;
-  const every = Math.max(1, Math.ceil(pts.length / Math.max(6, Math.round(W / 90))));
-  const xl = pts.map((p, i) => (i % every === 0 || i === pts.length - 1) && !(i !== pts.length - 1 && pts.length - 1 - i < every / 2)
-      ? `<text class="ax" x="${X(i).toFixed(1)}" y="${H - 6}" text-anchor="middle">${p.now ? "현재" : i ? (zm === "day" ? (p.day ? "+" + p.day + "일" : "첫날") : "R" + p.label.split(" ")[1]) : "시작"}</text>` : "").join("");
-  const sp = pts.map((p, i) => p.s != null ? [i, p.s] : null).filter(Boolean);
-  const shPath = sp.map(([i, v], k) => `${k ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("");
-  const shLast = sp[sp.length - 1];
-  const shSvg = sp.length > 1 ? `<path class="line sh" d="${shPath}"/><circle class="pt sh${pts[shLast[0]].now ? " now" : ""}" cx="${X(shLast[0]).toFixed(1)}" cy="${Y(shLast[1]).toFixed(1)}" r="4"/>` : "";
-  const ap = pts.map((p, i) => p.a != null ? [i, p.a] : null).filter(Boolean);
-  const agLast = ap[ap.length - 1];
-  const agSvg = ap.length > 1 ? `<path class="line ag" d="${ap.map(([i, v], k) => `${k ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("")}"/><circle class="pt ag${pts[agLast[0]].now ? " now" : ""}" cx="${X(agLast[0]).toFixed(1)}" cy="${Y(agLast[1]).toFixed(1)}" r="4"/>` : "";
-  const dots = pts.map((p, i) => `<circle class="pt${p.now ? " now" : ""}" cx="${X(i).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="${p.now ? 4 : 3}"/>`).join("");
-  const hits = pts.map((p, i) => `<rect class="hit" data-i="${i}" x="${(X(i) - iw / (pts.length - 1) / 2).toFixed(1)}" y="${T}" width="${(iw / (pts.length - 1)).toFixed(1)}" height="${ih}"/>`).join("");
-  const svg = `<div class="inner" style="width:${W}px"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="평가 금액 추이: 시작 $${cap} → 현재 $${pts[pts.length - 1].v.toFixed(2)}">
-    <defs><clipPath id="cUp"><rect x="0" y="0" width="${W}" height="${yb.toFixed(1)}"/></clipPath>
-      <clipPath id="cDn"><rect x="0" y="${yb.toFixed(1)}" width="${W}" height="${H}"/></clipPath></defs>
-    ${ticks}<path class="area-up" clip-path="url(#cUp)" d="${area}"/><path class="area-dn" clip-path="url(#cDn)" d="${area}"/>
-    <line class="base" x1="${L}" x2="${W - Rr}" y1="${yb.toFixed(1)}" y2="${yb.toFixed(1)}"/>
-    ${shSvg}${agSvg}<path class="line" d="${path}"/>${dots}${xl}${hits}</svg><div class="tip" id="chartTip" hidden></div></div>`;
-  if (svg !== window.__chartSvg) {
-    const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4, keep = el.scrollLeft;
-    window.__chartSvg = svg; el.innerHTML = svg; if (W > VW) { if (atEnd || window.__zoomJump) scrollRight(el); else el.scrollLeft = keep; } window.__zoomJump = 0;
-    const tip = $("chartTip"), show = i => {
-      const p = pts[i], pc = (p.v / cap - 1) * 100;
-      const sc = p.s != null ? (p.s / 50 - 1) * 100 : 0;
-      tip.innerHTML = `<b>${esc(p.label)}</b> ${esc(p.time || "")}<br>실전 $${p.v.toFixed(2)} · <span class="${cls(pc)}">${pct(pc)}</span>` +
-        (p.s != null ? `<br>연습 $${p.s.toFixed(2)} · <span class="${cls(sc)}">${pct(sc)}</span>` : "") +
-        (p.a != null ? `<br>공격형 $${p.a.toFixed(2)} · <span class="${cls((p.a / 50 - 1) * 100)}">${pct((p.a / 50 - 1) * 100)}</span>` : "");
-      tip.style.left = (X(i) / W * 100) + "%"; tip.style.top = Y(p.v) + "px"; tip.hidden = false;
-    };
-    el.querySelectorAll(".hit").forEach(r => {
-      r.addEventListener("pointerenter", () => show(+r.dataset.i));
-      r.addEventListener("click", () => show(+r.dataset.i));
-    });
-    el.querySelector("svg").addEventListener("pointerleave", () => { tip.hidden = true; });
-  }
-  const last = pts[pts.length - 1], peak = pts.reduce((a, b) => b.v > a.v ? b : a), low = pts.reduce((a, b) => b.v < a.v ? b : a);
-  const shNow = sp.length ? sp[sp.length - 1][1] : null;
-  $("chartNote").innerHTML = `<span class="lg" style="background:var(--accent)"></span>실전 · 업비트 ($${cap} 시작, 최고 $${peak.v.toFixed(2)} · 최저 $${low.v.toFixed(2)})` +
-    (shNow != null ? ` &nbsp; <span class="lg" style="background:var(--warn)"></span>연습 · 빗썸 섀도 ($50 가상 계좌, 현재 $${shNow.toFixed(2)})` : "") +
-    (ap.length > 1 ? ` &nbsp; <span class="lg" style="background:var(--ag)"></span>공격형 · 업비트 5배 ($50 가상 계좌, 현재 $${agLast[1].toFixed(2)})` : "") +
-    ` · 라운드(30분) 종료 시점 평가 금액`;
-}
-zoomUI("coin", () => { window.__chartSvg = ""; window.__zoomJump = 1; window.__lastSt && renderChart(window.__lastSt); });
-if (!window.__chartResize) { window.__chartResize = 1; addEventListener("resize", () => { window.__chartSvg = ""; window.__lastSt && renderChart(window.__lastSt); }); }
-
-function render(st) {
-  window.__lastSt = st;
-  const ph = st.phase || "selecting";
-  $("phase").className = "pill live";
-  $("phaseText").textContent = "운영 중 · 현물 + 공격형";
-  const total = st.minutes_total || 30, m = Math.min(st.minute || 0, total);
-  $("bar").style.width = (ph === "done" ? 100 : m / total * 100) + "%";
-  $("minuteText").textContent = (st.round ? `라운드 ${st.round} · ` : "") + `경과 ${m} / ${total}분` + (st.started ? ` · 시작 ${st.started}` : "");
-  if (!$("sub").dataset.tab || $("sub").dataset.tab === "coin") $("sub").textContent = "코인 모의매매 · 업비트 현물 급락 매수 + 공격형";
-  const R = [...(st.reports || []).filter(r => r.kind !== "tuning"), ...(st.reviews || []).map(v => ({...v, kind: "review"}))]
-    .map((r, i) => {   // order by clock time; times after midnight belong to the same evening session
-      const m = /^(\d\d):(\d\d)/.exec(String(r.time || r.end || "")); let t = m ? +m[1] * 60 + +m[2] : 0;
-      if (m && +m[1] < 12) t += 1440;
-      return {...r, _t: t + i / 1000};
-    })
-    .sort((a, b) => a._t - b._t).reverse();
-  $("reportsBox").hidden = !R.length;
-  renderChart(st);
-  const P0 = st.params;
-  const PUMP = st.strategy === "pump" || (P0 && P0.strategy === "pump");
-  const XS = PUMP || st.strategy === "xs_rev" || (P0 && P0.strategy === "xs_rev");
-  $("rulesXs").hidden = !XS; $("rulesMom").hidden = XS; $("candBox").hidden = XS;
-  if (XS && P0) {
-    const k = P0.xs_k || 3;
-    document.querySelectorAll(".xsK").forEach(e => e.textContent = k);
-    $("xsN").textContent = 2 * k; $("xsSl").textContent = P0.xs_sl || 5;
-    $("xsL").textContent = P0.xs_lookback_h || 24; $("xsU").textContent = P0.xs_universe || 30;
-    if (PUMP) {
-      const R = $("rulesXs").children;
-      R[0].innerHTML = `<b>급등 직후 되돌림 숏 · 5분마다 탐색</b>거래대금 상위 ${P0.pump_universe || 40}개 코인을 5분마다 훑어, 최근 ${P0.pump_look_h || 2}시간에 ${P0.pump_th_lo && P0.pump_th_lo < (P0.pump_th || 20) ? `+${P0.pump_th_lo}% 넘게 오른 코인은 ${P0.pump_lev_lo || 1}배, +${P0.pump_th || 20}% 넘게 급등한 코인은 ${P0.force_lev || 1}배` : `+${P0.pump_th || 20}% 넘게 급등한 코인을 ${P0.force_lev || 1}배`} 숏으로 바로 잡습니다.${P0.pump_conv ? ` 진입 전 확신 점수(30분 +6~10% 가속 · 거래대금 평소 4~8배 · 24시간 +20% 미만 · 2시간 +20~30%, 각 1점)를 매겨 ${P0.pump_conv_need || 2}점 이상이면 ${P0.pump_lev_hi || 3}배로 올립니다${P0.pump_skip0 ? " (0점이면 건너뜀)" : ""}.` : ""}${P0.pump_accel_max != null ? ` 단, 최근 30분에 +${P0.pump_accel_max}% 이상 더 오르며 아직 가속 중인 코인은 건너뜁니다.` : ""} 급등 직후 차익 매물로 되돌리는 경향에 베팅합니다. 정해진 교체 시각은 없습니다.`;
-      R[1].innerHTML = `<b>최대 ${P0.pump_k || 4}개 · 가격 -${P0.xs_sl || 7}% 손절 / +${P0.xs_tp || 12}% 익절</b>한 종목에 자산의 1/${P0.pump_k || 4}씩 담습니다. ${P0.xs_trail_at ? `+${P0.xs_trail_at}% 이상 유리해지면 고점에서 ${P0.xs_trail_gap}%p 반납 시 청산.` : ""} 급등 코인이 없으면 현금으로 기다립니다.`;
-      R[2].innerHTML = `<b class="down">가격 -${P0.xs_sl}% 손절 · +${P0.xs_tp}% 익절 · ${P0.xs_hold_h}시간 만료</b>1분마다 확인합니다. ${P0.xs_trail_at ? `한 번이라도 +${P0.xs_trail_at}% 이상 유리해졌다가 최고점에서 ${P0.xs_trail_gap}%p 되돌리면 그 자리에서 이익을 챙깁니다(추적 청산). ` : ""}어느 쪽에도 닿지 않으면 ${P0.xs_hold_h}시간 뒤 정리합니다.`;
-      if (P0.pump_look2_h) R[0].innerHTML += ` 또는 최근 ${P0.pump_look2_h}시간에 +${P0.pump_th2}% 넘게 오른 코인도 같은 방식으로 숏합니다(11/26 공격형 규칙 적용).`;
-      if (P0.pump_look2_h) R[3].innerHTML = `<b>근거</b>11/26 새 30일 데이터, 1배, 동시 4개, 비관적 손절: 지금 규칙 업비트 +260%(앞 +138 / 뒤 +43, 최대 낙폭 20%), 빗썸 +4%(-7/+12). 이전 규칙(2시간 +20%, 익절 12 · 추적 6/3 · 12시간)은 업비트 +41%, 빗썸 -4%. 공격형 $50(5배)에서 먼저 써 본 뒤 사용자 요청으로 실전에 1배로 적용. $35 바닥선은 그대로.`;
-      else R[3].innerHTML = `<b>근거</b>45개 코인 24일 백테스트(5분봉, 편도 비용 0.1%): 지금 규칙(익절 12% + 추적 청산 6%/3%p) +84%(최대 낙폭 15%, 비용 2배 +67%, 상위 3개 코인 빼도 +34%). 처음 규칙(익절 10%)은 +54%(최대 낙폭 21%), 앞 2/3 기간 +35%, 뒤 1/3 +11%, 비용 2배 +42%, 가장 많이 번 3개 코인을 빼도 +34%. 같은 데이터에서 이전 12시간 교체 전략은 -7.5%였습니다. 단, 데이터가 지금 거래대금 상위 코인 위주라 실제보다 좋게 나왔을 수 있어 실전 모의로 검증합니다.`;
-    } else if (P0.xs_sides === "short") {
-      $("rulesXs").firstElementChild.innerHTML = `<b>12시간마다 교체 (09:00 · 21:00) · 숏 전용</b>거래대금 상위 ${P0.xs_universe || 30}개 코인을 지난 ${P0.xs_lookback_h || 24}시간 수익률로 줄 세워, 가장 많이 오른 ${k}개를 숏으로 잡습니다(과열 되돌림에 베팅). 롱(급락 코인 매수)은 백테스트 수익 기여가 -0.4%, 실전에서도 손실이라 11/7 21:00부터 뺐습니다. 다시 뽑힌 코인은 그대로 둡니다.`;
-      $("rulesXs").children[1].innerHTML = `<b>1배 · 같은 금액</b>레버리지 없이 자산의 1/${2 * k}씩 담고 나머지는 현금입니다. ${P0.xs_tp ? `가격 +${P0.xs_tp}% 유리하게 움직이면 익절하고 다음 교체까지 현금으로 둡니다.` : ""} ${P0.xs_skip_top ? `가장 많이 오른 ${P0.xs_skip_top}개는 뉴스성 급등이 이어지는 경우가 많아 건너뛰고 그다음 ${k}개를 숏합니다.` : ""} ${P0.xs_btc_max != null ? `교체 시점에 BTC가 24시간 +${P0.xs_btc_max}%를 넘게 오른 상승장이면 그 12시간은 숏을 잡지 않고 현금으로 둡니다.` : ""} 백테스트(40개 코인, 10/16~11/8): 지금 규칙 +11.3%(낙폭 7.0%, 비용 2배 +6.8%), 이전 규칙 +4.4%(낙폭 10.2%).`;
-    }
-  }
-  if (P0) {
-    $("ruleTp").textContent = `+${P0.tp}% 익절`;
-    $("ruleTpText").textContent = `수익 ${P0.tp}%에서 매도. 직전 5분 기울기가 분당 +${P0.steep}% 이상이면 보유하고, 고점 대비 -${P0.trail}% 또는 기울기 0 이하에서 매도.`;
-    $("ruleSl").textContent = `${P0.sl}% 손절`;
-    $("ruleSlText").textContent = `손실 ${Math.abs(P0.sl)}%에서 매도. RSI 30 이하 + 양봉/아래꼬리 같은 반등 신호가 있으면 보유. ${P0.hard}%는 무조건 매도.`;
-    $("ruleMargin").textContent = P0.margin;
-  }
-  $("nextTune").textContent = st.next_tune_round ? `다음 조정: 라운드 ${st.next_tune_round} 종료 후.` : "";
-  const NAMES = {tp: "익절", sl: "손절", hard: "강제손절", trail: "추적폭", steep: "추세기준", margin: "교체점수차", flip: "전환기준", entry_min: "진입기준"};
-  const OPENREP = window.__openRep || (window.__openRep = new Set());
-  const repKey = r => r.kind === "review" ? "v" + r.id : r.kind === "tuning" ? "t" + r.round + (r.time || "") : "r" + r.round;
-  const fold = (r, extra, head, body) => `<details class="report ${extra}" data-k="${esc(repKey(r))}"><summary>${head}</summary>${body}</details>`;
-  const repHtml = R.map(r => r.kind === "review" ? fold(r, "review",
-      `<h3>Claude 검토<span class="num">${esc(r.time)}</span></h3><span class="tag TUNE">REVIEW</span>`,
-      `${r.verdict ? `<p><b>평가</b> ${esc(r.verdict)}</p>` : ""}
-      ${(r.findings || []).length ? `<p><b>반성</b></p><ul>${r.findings.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
-      ${(r.actions || []).length ? `<p><b>개선 조치</b></p><ul>${r.actions.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
-      ${r.next ? `<p><b>다음 확인</b> ${esc(r.next)}</p>` : ""}`)
-    : r.kind === "tuning" ? fold(r, "",
-      `<h3>기준 조정<span class="num">라운드 ${r.round} 후 · ${esc(r.time)}</span></h3><span class="tag TUNE">TUNE</span>`,
-      `<dl class="kv num">${Object.entries(r.changes || {}).map(([k, [a, b]]) => `<dt>${NAMES[k] || esc(k)}</dt><dd>${a} → <b>${b}</b></dd>`).join("") || "<dt>변경</dt><dd>없음</dd>"}</dl>
-      <p>${esc(r.note)}</p>`)
-    : fold(r, "",
-      `<h3>라운드 ${r.round}<span class="num">${esc(r.start)} – ${esc(r.end)}</span></h3>
-        <span class="pnl num ${cls(r.round_pnl_usd)}">${r.round_pnl_usd >= 0 ? "+" : "-"}$${Math.abs(r.round_pnl_usd).toFixed(3)}</span>`,
-      `<dl class="kv num"><dt>누적 수익률</dt><dd class="${cls(r.pnl_pct)}">${pct(r.pnl_pct)}</dd>
-        <dt>평가 / 운용 자금</dt><dd>$${Number(r.value_usd).toFixed(2)} / $${Number(r.invested_usd).toFixed(2)}</dd>
-        <dt>매수 · 매도</dt><dd>${r.buys} · ${r.sells}</dd><dt>교체 · 추가</dt><dd>${r.swaps} · ${r.adds}</dd>
-        <dt>최고</dt><dd>${esc(r.best)}</dd><dt>최저</dt><dd>${esc(r.worst)}</dd></dl>
-      <p>${esc(r.note)}</p>`)).join("");
-  $("reportsCount").textContent = R.length ? `(${R.length})` : "";
-  if (repHtml !== window.__repHtml) {   // re-render only on change so open/closed state is kept
-    window.__repHtml = repHtml;
-    $("reports").innerHTML = repHtml;
-    $("reports").querySelectorAll("details").forEach(d => {
-      if (OPENREP.has(d.dataset.k)) d.open = true;
-      d.addEventListener("toggle", () => d.open ? OPENREP.add(d.dataset.k) : OPENREP.delete(d.dataset.k));
-    });
-  }
-  $("updated").textContent = "업데이트 " + (st.updated || "–");
-
-  const t = st.total;
-  if (t) {
-    $("sPnl").textContent = pct(t.pnl); $("sPnl").className = "num " + cls(t.pnl);
-    $("sVal").textContent = "$" + Number(t.value_usd).toFixed(2); window.__coinValue = Number(t.value_usd); if (SHADOW) shadowUp(); $("sVal").className = "num " + cls(t.pnl);
-    $("sCost").textContent = `운용 자금 $${Number(t.cost_usd).toFixed(2)}` + (st.usdkrw ? ` · ₩${krw(st.usdkrw)}/$` : "");
-    $("sNote").textContent = t.estimate ? "1분 단위 추정치 · 수수료 반영" : "최종 확정 · 수수료 반영";
-  }
-  const P = st.positions || [];
-  const open = P.filter(p => p.status === "OPEN").length;
-  $("sCnt").textContent = P.length ? `${open} / ${P.length - open}` : "–";
-  if (t) { window.__coinLive = {value: Number(t.value_usd), pnl: Number(t.pnl), open, paused: !!(st.params || {}).pump_pause}; renderSimple(); }
-  $("sCntNote").textContent = st.cash != null ? `대기 현금 $${Number(st.cash).toFixed(2)} · 초기 자본 $${st.initial_capital || 50}` : (P.length ? `총 ${P.length}건` : "");
-  if (P.length) {
-    const s = [...P].sort((a, b) => b.pnl - a.pnl), b = s[0], w = s[s.length - 1];
-    $("sBest").innerHTML = `<span class="${cls(b.pnl)}">${esc(b.symbol)} ${pct(b.pnl)}</span>`;
-    $("sWorst").innerHTML = `최저 <span class="${cls(w.pnl)}">${esc(w.symbol)} ${pct(w.pnl)}</span>`;
-    const OP = P.filter(p => p.status === "OPEN");
-    $("cards").innerHTML = OP.length ? "" : `<div class="empty">지금 들고 있는 포지션이 없습니다. 진입 기준을 넘는 후보가 나오면 매수합니다.</div>`;
-    if (OP.length) $("cards").innerHTML = OP.map(p => {
-      const chip = p.status === "CLOSED" ? `<span class="chip sold">매도 ${esc(p.exit_time || "")}</span>`
-        : p.mode === "ride" ? `<span class="chip ride">급등 추세 보유</span>`
-        : p.mode === "rebound" ? `<span class="chip rebound">반등 대기 보유</span>`
-        : `<span class="chip">보유 중</span>`;
-      return `<article class="card ${p.status === "CLOSED" ? "closed" : ""}">
-        <div class="top"><span class="sym">${esc(p.symbol)}<em>${p.round ? "R" + p.round + (p.side ? " 진입" : " 매수") : esc(p.market)}</em></span>
-          <span class="pnl num ${cls(p.pnl)}">${pct(p.pnl)}</span></div>
-        ${spark(p.series || [0])}
-        <div class="chips">${p.side ? `<span class="chip ${p.side === "LONG" ? "long" : "short"}">${esc(p.side)} ${p.lev}x</span>` : ""}${chip}<span class="chip num">기울기 ${pct(p.slope ?? 0)}/분</span><span class="chip num">RSI ${esc(p.rsi ?? "–")}</span></div>
-        <dl class="kv num"><dt>${p.side ? "진입가" : "매수가"}</dt><dd>₩${krw(p.entry)}</dd>${p.liq ? `<dt>청산가</dt><dd>₩${krw(p.liq)}</dd>` : ""}<dt>현재가</dt><dd class="${cls(p.pnl)}">₩${krw(p.last)}</dd>
-          <dt>증거금 → 평가</dt><dd>$${Number(p.cost_usd ?? 10).toFixed(2)} → $${((p.cost_usd ?? 10) * (1 + p.pnl / 100)).toFixed(2)}</dd>
-          ${p.max_up != null ? `<dt>최고/최저</dt><dd><span class="up">+${p.max_up}%</span> / <span class="down">${p.max_down}%</span></dd>` : ""}</dl>
-        ${p.reason ? `<div class="reason">사유: ${esc(p.reason)}</div>` : ""}
-      </article>`;
-    }).join("");
-  }
-  // automatic "기준 조정" events belong to the retired v2 tuner and never change the live pump strategy
-  const ev = (st.events || []).filter(e => !(e.kind === "TUNE" && /^기준 조정/.test(e.text || ""))).slice().reverse();
-  if (ev.length) $("timeline").innerHTML = ev.map(e =>
-    `<li><time class="num">${e.d ? esc(e.d.replace("-", "/")) + "<br>" : ""}${esc(e.t)}${exitBadge(e)}</time><span><span class="tag ${esc(e.kind)}">${esc(e.kind)}</span><b>${esc((e.market || "").replace("KRW-", ""))}</b> ${esc(e.text)}</span></li>`).join("");
-  const picks = new Set(P.map(p => p.market));
-  const C = st.candidates || [];
-  if (C.length) $("cand").innerHTML = C.map(c => `<tr class="${picks.has(c.market) ? "pick" : ""}">
-      <td>${esc(c.market.replace("KRW-", ""))}</td><td class="num ${c.side === "SHORT" ? "down" : c.side ? "up" : ""}">${c.side ? esc(c.side) + " " + c.lev + "x" : "–"}</td><td class="num">${c.score.toFixed(2)}</td><td class="num">${c.vol.toFixed(3)}%</td>
-      <td class="num">${c.surge.toFixed(2)}×</td><td class="num ${cls(c.mom15)}">${pct(c.mom15)}</td>
-      <td class="num ${cls(c.chg24)}">${pct(c.chg24)}</td><td class="num">${c.rng24.toFixed(1)}%</td><td class="num">${c.rsi.toFixed(0)}</td></tr>`).join("");
-  if (st.log) $("log").textContent = st.log.join("\n");
-}
-
-setInterval(() => { $("clock").textContent = new Date().toLocaleTimeString("en-GB", {hour12: false, timeZone: "Asia/Seoul"}) + " KST"; }, 1000);
-
-const REPO = "raykim88/RayCoin", BRANCH = "live-data", FEE = 0.0005;
-let etag = null, base = null, live = {}, liveAt = null;
-
-function withLive(st) {
-  if (!st || !st.positions || st.phase === "done") return st;
-  const s = structuredClone(st);
-  let cost = 0, value = 0;
-  for (const p of s.positions) {
-    const budget = (p.cost_usd || 10) * (p.usdkrw || s.usdkrw || 0);
-    if (p.status === "OPEN" && live[p.market] && budget) {
-      p.last = live[p.market];
-      if (p.side) {
-        const d = p.side === "LONG" ? 1 : -1, r = p.last / p.entry;
-        p.pnl = (p.lev * (r - 1) * d - FEE * p.lev * (1 + r)) * 100;
-      } else p.pnl = (p.qty * p.last * (1 - FEE)) / budget * 100 - 100;
-      p.series = [...(p.series || []), p.pnl];
-    }
-    value += (p.cost_usd || 10) * p.pnl / 100;
-  }
-  cost = (st.total && st.total.cost_usd) || 50; value += cost;
-  if (s.positions.length) s.total = {cost_usd: cost, value_usd: value, pnl: (value / cost - 1) * 100, estimate: true};
-  return s;
-}
-
-function draw() {
-  if (!base) return;
-  render(withLive(base));
-  if (liveAt && base.phase !== "done") $("updated").textContent =
-    `봇 기록 ${base.updated || "–"} · 실시간 시세 ${liveAt}`;
-}
-
-async function loadStatus() {
-  try {
-    const h = {Accept: "application/vnd.github.raw+json"};
-    if (etag) h["If-None-Match"] = etag;
-    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/status.json?ref=${BRANCH}`, {headers: h, cache: "no-store"});
-    if (r.status === 304) return;
-    if (r.status === 404) { $("phaseText").textContent = "저장소가 비공개이거나 데이터가 아직 없습니다"; return; }
-    if (!r.ok) throw new Error("GitHub " + r.status);
-    etag = r.headers.get("ETag");
-    base = await r.json();
-    draw();
-  } catch (e) {
-    try {  // fallback when the API is rate-limited: raw file (may lag up to ~5 min)
-      const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${BRANCH}/status.json?t=${Date.now()}`, {cache: "no-store"});
-      if (r.ok) { base = await r.json(); draw(); return; }
-    } catch (_) {}
-    $("phaseText").textContent = "기록을 불러오지 못했습니다 · 1분 뒤 다시 시도";
-  }
-}
-
-async function loadPrices() {
-  if (!base || base.phase === "done") return;
-  const mk = (base.positions || []).filter(p => p.status === "OPEN").map(p => p.market);
-  if (!mk.length) return;
-  try {
-    const r = await fetch(`https://api.upbit.com/v1/ticker?markets=${mk.join(",")}`, {cache: "no-store"});
-    if (!r.ok) return;
-    for (const t of await r.json()) live[t.market] = t.trade_price;
-    liveAt = new Date().toLocaleTimeString("en-GB", {hour12: false, timeZone: "Asia/Seoul"});
-    draw();
-  } catch (_) {}
-}
-
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-loadStatus().then(loadPrices);
-setInterval(loadStatus, 60000);
-setInterval(loadPrices, 5000);
+if (!SUB[firstTab]) { try { firstTab = localStorage.getItem("rm-tab"); } catch (_) {} }
+showTab(firstTab);
 </script>
 <script>
 // ---- Music tab (12/4): YouTube segments, shuffle/repeat, header mini player, fade between songs ----
@@ -1375,7 +463,8 @@ setInterval(loadPrices, 5000);
     const m = /(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(u || "");
     return m ? m[1] : (/^[\w-]{11}$/.test((u || "").trim()) ? u.trim() : null);
   }
-  const song = id => st.songs.find(s => s.id === id);
+  const tmp = new Map();
+  const song = id => st.songs.find(s => s.id === id) || tmp.get(id);
   const range = s => s.start == null && s.end == null ? "전체 재생" : `${fmt(s.start || 0)} – ${s.end == null ? "끝" : fmt(s.end)}`;
 
   async function fetchTitle(s) {
@@ -1604,7 +693,7 @@ setInterval(loadPrices, 5000);
     order = t.order; pos = t.pos;
     const wasPlaying = playing && !userPaused;
     xf = true; A = k; player = P[k]; playing = true; userPaused = false;
-    renderQueue(); renderList(); media(s);
+    renderQueue(); renderList(); media(s); window.dispatchEvent(new Event("rm-now"));
     if (wasPlaying && out > 0) { oldBusy = true; rampK(old, 0, out, () => { try { P[old].stopVideo(); } catch (_) {} oldBusy = false; preload(); }); }
     else { clearInterval(RT[old]); setV(old, 0); try { P[old].stopVideo(); } catch (_) {} }
     const start = () => {
@@ -1689,7 +778,7 @@ setInterval(loadPrices, 5000);
   // lock-screen / earphone controls (Android Chrome etc.)
   function media(s) {
     if (!("mediaSession" in navigator) || !s) return;
-    try { navigator.mediaSession.metadata = new MediaMetadata({title: s.title || "RayTrade Music", artist: "RayTrade", artwork: [{src: `https://i.ytimg.com/vi/${s.vid}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg"}]}); } catch (_) {}
+    try { navigator.mediaSession.metadata = new MediaMetadata({title: s.title || "RayMusic", artist: "RayMusic", artwork: [{src: `https://i.ytimg.com/vi/${s.vid}/hqdefault.jpg`, sizes: "480x360", type: "image/jpeg"}]}); } catch (_) {}
   }
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden || !ready || !playing || userPaused) return;
@@ -1732,8 +821,115 @@ setInterval(loadPrices, 5000);
   rebuildOrder(false); pos = -1; renderModes(); renderList(); renderQueue();
   // load the player early so a tap can start sound right away (mobile browsers need the tap to reach play directly)
   if (st.songs.length) api();
-  $m("tabBtnMusic").addEventListener("click", () => api(), {once: true});
+  ["tabBtnMy", "tabBtnChart", "tabBtnRecs"].forEach(b => $m(b).addEventListener("click", () => api(), {once: true}));
+  // ---------- hooks for 연도별 TOP20 / Shorts 추천 ----------
+  const label = x => `${x.a} - ${x.t}`;
+  window.RM = {
+    folders: () => st.folders, cur: () => st.cur,
+    favOf: vid => st.songs.find(s => s.vid === vid),
+    toggleFav(x, fid) {
+      const ex = st.songs.find(s => s.vid === x.vid);
+      if (ex) { st.songs = st.songs.filter(s => s !== ex); st.queue = st.queue.filter(i => i !== ex.id); rebuildOrder(true); save(); renderList(); renderQueue(); return false; }
+      if (!folder(fid)) fid = st.cur;
+      st.songs.push({id: newId(), vid: x.vid, title: label(x), start: null, end: null, folder: fid}); save(); renderList(); return true;
+    },
+    newFolder: () => askNewFolder(),
+    playList(xs, i) {
+      const ids = xs.map(x => { const f = st.songs.find(s => s.vid === x.vid); if (f) return f.id;
+        const id = "t-" + x.vid; tmp.set(id, {id, vid: x.vid, title: label(x), start: null, end: null}); return id; });
+      st.queue = ids; pos = -1; rebuildOrder(false);
+      if (st.shuffle && i != null) { order.splice(order.indexOf(ids[i]), 1); order.unshift(ids[i]); }
+      save(); renderQueue();
+      go(st.shuffle ? 0 : (i || 0));
+    },
+    nowVid: () => { const c = cur(); return c && c.vid; }
+  };
+  window.dispatchEvent(new Event("rm-ready"));
   st.songs.filter(s => !s.title).forEach(fetchTitle);
+}
+</script>
+<script>
+// ---- 연도별 TOP20 + Shorts 추천 (12/10) ----
+{
+  const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  let charts = null, recs = null, year = null;
+  const FKEY = "rm-fav-folder";
+  let favFolder = null; try { favFolder = localStorage.getItem(FKEY); } catch (_) {}
+  function folderOpts(selId) {
+    const fs = window.RM ? RM.folders() : [];
+    if (!fs.some(f => f.id === favFolder)) favFolder = fs.length ? (fs.find(f => f.name === "즐겨찾기") || fs[0]).id : null;
+    $(selId).innerHTML = fs.map(f => `<option value="${f.id}"${f.id === favFolder ? " selected" : ""}>${esc(f.name)}</option>`).join("") + '<option value="__new">+ 새 폴더…</option>';
+  }
+  function onFolder(e) {
+    if (e.target.value === "__new") { const id = RM.newFolder(); if (id) favFolder = id; }
+    else favFolder = e.target.value;
+    try { localStorage.setItem(FKEY, favFolder); } catch (_) {}
+    folderOpts("cFolder"); folderOpts("rFolder");
+  }
+  $("cFolder").onchange = onFolder; $("rFolder").onchange = onFolder;
+  function row(x, i, list, rankTxt) {
+    const fav = window.RM && RM.favOf(x.vid), now = window.RM && RM.nowVid() === x.vid;
+    const tag = x.short === false ? '<span class="tag v">영상</span>' : '<span class="tag s">Shorts</span>';
+    return `<div class="crow${now ? " now" : ""}" data-i="${i}" data-l="${list}">
+      <span class="rk${rankTxt && +rankTxt <= 3 ? " top" : ""}">${esc(rankTxt ?? "")}</span>
+      ${x.vid ? `<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${x.vid}/mqdefault.jpg">` : "<span></span>"}
+      <div class="mt"><b>${esc(x.t)}</b><span>${x.vid ? tag : ""}${esc(x.a)}${x.src ? " · " + esc(x.src) : ""}</span></div>
+      <div class="acts">${x.vid ? `<button data-a="play" aria-label="${esc(x.t)} 재생" title="재생">▶</button><button class="fav" data-a="fav" aria-pressed="${!!fav}" aria-label="${esc(x.t)} 즐겨찾기" title="${fav ? "즐겨찾기 빼기" : "즐겨찾기"}">${fav ? "★" : "☆"}</button>` : '<span class="cnote">영상 없음</span>'}</div>
+    </div>`;
+  }
+  const lists = {};
+  function clickList(e) {
+    const b = e.target.closest("button[data-a]"); if (!b || !window.RM) return;
+    const r = b.closest(".crow"), xs = lists[r.dataset.l], i = +r.dataset.i, x = xs[i];
+    if (b.dataset.a === "play") { const ok = xs.filter(y => y.vid); RM.playList(ok, ok.indexOf(x)); }
+    else { RM.toggleFav(x, favFolder); }
+    renderAll();
+  }
+  $("cList").addEventListener("click", clickList);
+  $("tabRecs").addEventListener("click", e => {
+    const p = e.target.closest("button[data-play]");
+    if (p && window.RM) { const xs = lists[p.dataset.play].filter(y => y.vid); RM.playList(xs, 0); renderAll(); return; }
+    clickList(e);
+  });
+  function renderChart() {
+    if (!charts) return;
+    const ys = Object.keys(charts.years).sort();
+    if (!year || !charts.years[year]) { try { year = localStorage.getItem("rm-year"); } catch (_) {} if (!charts.years[year]) year = ys[ys.length - 1]; }
+    $("cYear").innerHTML = ys.slice().reverse().map(y => `<option value="${y}"${y === year ? " selected" : ""}>${y}년</option>`).join("");
+    $("cPrev").disabled = year === ys[0]; $("cNext").disabled = year === ys[ys.length - 1];
+    const Y = charts.years[year]; lists.c = Y.songs;
+    $("cList").innerHTML = Y.songs.map((x, i) => row(x, i, "c", x.rank)).join("");
+    $("cNote").textContent = `${year}년 · ${Y.note} · Shorts ${Y.songs.filter(s => s.short).length}곡 / 일반 영상 ${Y.songs.filter(s => s.vid && !s.short).length}곡`;
+  }
+  const stepYear = d => { const ys = Object.keys(charts.years).sort(), k = ys.indexOf(year) + d; if (ys[k]) { year = ys[k]; try { localStorage.setItem("rm-year", year); } catch (_) {} renderChart(); } };
+  $("cPrev").onclick = () => stepYear(-1); $("cNext").onclick = () => stepYear(1);
+  $("cYear").onchange = e => { year = e.target.value; try { localStorage.setItem("rm-year", year); } catch (_) {} renderChart(); };
+  $("cPlayAll").onclick = () => { if (charts && window.RM) { RM.playList(charts.years[year].songs.filter(s => s.vid), 0); renderAll(); } };
+  const when = at => { const [d, t] = at.split(" "), [, m, dd] = d.split("-"); return `${+m}월 ${+dd}일 ${t}`; };
+  function slotHtml(s, k) {
+    lists["r" + k] = s.items;
+    return `<div class="rslot"><h3>${k === 0 ? "지금 추천" : when(s.at)}<span>${k === 0 ? when(s.at) + " 업데이트 · " : ""}${s.items.length}곡</span>
+      <button type="button" class="mbtn ghost" data-play="r${k}" style="margin-left:auto">▶ ${s.items.length}곡 재생</button></h3>
+      <div class="mlist">${s.items.map((x, i) => row(x, i, "r" + k, i + 1)).join("")}</div></div>`;
+  }
+  function renderRecs() {
+    if (!recs) return;
+    const sl = recs.slots.slice().reverse();
+    if (!sl.length) { $("rNow").innerHTML = '<div class="empty">아직 추천이 없습니다. 다음 업데이트(08 · 12 · 18 · 22시 무렵)를 기다려 주세요.</div>'; return; }
+    const open = $("rOld").open;
+    $("rNow").innerHTML = slotHtml(sl[0], 0);
+    $("rOld").hidden = sl.length < 2;
+    $("rMore").innerHTML = sl.slice(1).map((s, k) => slotHtml(s, k + 1)).join("");
+    $("rOld").open = open;
+  }
+  function renderAll() { folderOpts("cFolder"); folderOpts("rFolder"); renderChart(); renderRecs(); }
+  window.addEventListener("rm-now", renderAll);
+  window.addEventListener("rm-ready", renderAll);
+  async function load(path) { const r = await fetch(path + "?t=" + Date.now(), {cache: "no-store"}); if (!r.ok) throw new Error(r.status); return r.json(); }
+  load("music/charts.json").then(j => { charts = j; renderAll(); }).catch(() => { $("cList").innerHTML = '<div class="empty">차트를 불러오지 못했습니다.</div>'; });
+  const loadRecs = () => load("music/recs.json").then(j => { recs = j; renderAll(); }).catch(() => { if (!recs) $("rNow").innerHTML = '<div class="empty">아직 추천이 없습니다.</div>'; });
+  loadRecs(); setInterval(loadRecs, 10 * 60 * 1000);
+  renderAll();
 }
 </script>
 <script>
