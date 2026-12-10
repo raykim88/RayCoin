@@ -255,13 +255,27 @@ footer{font-size:.75rem;color:var(--muted)}
 .tabs button{background:var(--t-music)}
 .tabs button#tabBtnChart{background:var(--t-stock)}
 .tabs button#tabBtnRecs{background:var(--t-coin)}
-.ctop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
-.ctop select{font:inherit;font-size:.95rem;font-weight:600;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
-.ctop .arrow{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:34px;height:34px;border-radius:8px;cursor:pointer;font-size:1rem}
+.ctop{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.ctop>*{height:40px}
+.ynav{display:flex;gap:6px}
+.ctop select{font:inherit;font-size:.95rem;font-weight:600;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);min-width:0}
+.ynav select{width:110px}
+.ctop .arrow{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:40px;height:40px;border-radius:8px;cursor:pointer;font-size:.9rem;flex:none}
 .ctop .arrow:disabled{opacity:.35;cursor:default}
+.ctop .mbtn{height:40px}
 .ctop .spacer{flex:1}
-.ctop label{font-size:.82rem;color:var(--muted);display:inline-flex;gap:6px;align-items:center}
-.ctop label select{font-size:.85rem;font-weight:500;padding:5px 8px}
+.ctop label{font-size:.82rem;color:var(--muted);display:inline-flex;gap:6px;align-items:center;margin-left:auto}
+.ctop label select{font-size:.88rem;font-weight:500;width:130px}
+@media (max-width:560px){
+  .ctop{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .ctop .ynav{grid-column:1/-1}
+  .ynav select{flex:1;width:auto}
+  .ctop .mbtn{width:100%;padding:0 8px}
+  .ctop label{margin:0;min-width:0}
+  .ctop label select{flex:1;width:auto}
+  .ctop .spacer{display:none}
+  #tabRecs .ctop label{grid-column:1/-1}
+}
 .crow{display:grid;grid-template-columns:2.2em 64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
 .crow:last-child{border-bottom:0}
 .crow.now{background:var(--chip)}
@@ -269,16 +283,21 @@ footer{font-size:.75rem;color:var(--muted)}
 .crow .rk.top{color:var(--ink)}
 .crow img{width:64px;height:48px;object-fit:cover;border-radius:6px;background:var(--chip);display:block}
 .crow .mt b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.crow .tag{display:inline-block;font-size:.68rem;font-weight:600;padding:0 6px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.crow .tag{display:inline-block;margin-left:0 !important;font-size:.68rem;font-weight:600;padding:0 6px;border-radius:4px;margin-right:4px;vertical-align:1px}
 .crow .tag.s{background:var(--up-bg);color:var(--up)}
 .crow .tag.v{background:var(--chip);color:var(--muted)}
 .crow .acts{display:flex;gap:2px}
 .crow .acts button{appearance:none;background:none;border:0;color:var(--muted);cursor:pointer;width:38px;height:38px;border-radius:8px;font-size:1.15rem;line-height:1}
 .crow .acts button:hover{background:var(--chip);color:var(--ink)}
 .crow .acts button.fav[aria-pressed=true]{color:#e0a400}
+.crow .acts button.sw{font-size:.95rem}
+.crow .tag.o{background:var(--down-bg);color:var(--down)}
 .crow .acts button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
-@media (max-width:480px){.crow{grid-template-columns:1.6em 52px minmax(0,1fr) auto;gap:8px;padding:8px}.crow img{width:52px;height:40px}.crow .acts button{width:34px}}
-.rslot h3{font-size:1rem;margin:0 0 8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+@media (max-width:480px){.crow{grid-template-columns:1.4em 48px minmax(0,1fr) auto;gap:8px;padding:8px 6px 8px 8px}.crow img{width:48px;height:36px}.crow .acts{gap:0}.crow .acts button{width:32px;height:36px;font-size:1rem}.crow .rk{font-size:.9rem}.crow .mt b{font-size:.95rem}}
+.rslot h3 .mbtn{height:34px}
+.rslot h3{font-size:1rem;margin:0 0 8px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.crow .mt .ar,.crow .mt .src{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crow .mt .src{font-size:.72rem;opacity:.85}
 .rslot h3 span{font-size:.8rem;font-weight:500;color:var(--muted)}
 .rmore{display:flex;flex-direction:column;gap:14px;margin-top:10px}
 .cnote{font-size:.78rem;color:var(--muted);margin:8px 2px 0}
@@ -380,25 +399,26 @@ footer{font-size:.75rem;color:var(--muted)}
   <div id="tabChart" class="tabpane" role="tabpanel" aria-labelledby="tabBtnChart" hidden>
     <section>
       <div class="ctop">
-        <button type="button" class="arrow" id="cPrev" aria-label="이전 연도">◀</button>
-        <select id="cYear" aria-label="연도"></select>
-        <button type="button" class="arrow" id="cNext" aria-label="다음 연도">▶</button>
+        <div class="ynav">
+          <button type="button" class="arrow" id="cPrev" aria-label="이전 연도">◀</button>
+          <select id="cYear" aria-label="연도"></select>
+          <button type="button" class="arrow" id="cNext" aria-label="다음 연도">▶</button>
+        </div>
         <button type="button" class="mbtn" id="cPlayAll">▶ 20곡 전체 재생</button>
-        <span class="spacer"></span>
-        <label>☆ 담을 폴더 <select id="cFolder" aria-label="즐겨찾기 폴더"></select></label>
+        <label>☆ 폴더 <select id="cFolder" aria-label="즐겨찾기 담을 폴더"></select></label>
       </div>
       <div class="mlist" id="cList"><div class="empty">불러오는 중…</div></div>
       <p class="cnote" id="cNote"></p>
     </section>
-    <footer>멜론 연간 K-pop 차트 기준 1~20위입니다. 링크는 유튜브 Shorts에서 그 노래가 나오는 조회수 많은 영상을 먼저 고르고, 없으면 일반 영상을 씁니다. Shorts는 1분 안팎의 짧은 영상이라 노래 일부만 나옵니다. ☆를 누르면 고른 폴더(내 노래 탭)에 담기고, 한 번 더 누르면 빠집니다.</footer>
+    <footer>멜론 연간 K-pop 차트 기준 1~20위입니다. 링크는 유튜브 Shorts에서 그 노래가 나오는 조회수 많은 영상을 먼저 고르고, 없으면 일반 영상을 씁니다. Shorts는 1분 안팎의 짧은 영상이라 노래 일부만 나옵니다. ☆를 누르면 고른 폴더(내 노래 탭)에 담기고, 한 번 더 누르면 빠집니다. 오른쪽 화살표 버튼을 누르고 다른 Shorts(유튜브) 링크를 붙여 넣으면 그 곡의 영상이 바뀝니다(이 기기에 저장, 비우면 원래대로).</footer>
   </div>
   <div id="tabRecs" class="tabpane" role="tabpanel" aria-labelledby="tabBtnRecs" hidden>
     <section>
-      <div class="ctop"><span class="spacer"></span><label>☆ 담을 폴더 <select id="rFolder" aria-label="즐겨찾기 폴더"></select></label></div>
+      <div class="ctop"><span class="spacer"></span><label>☆ 폴더 <select id="rFolder" aria-label="즐겨찾기 폴더"></select></label></div>
       <div id="rNow"><div class="empty">불러오는 중…</div></div>
     </section>
     <details id="rOld" hidden><summary>지난 추천 (최근 7일)</summary><div class="rmore" id="rMore"></div></details>
-    <footer>하루 네 번(08 · 12 · 18 · 22시 무렵) 지금 멜론 TOP100과 연도별 명곡 가운데, 유튜브 Shorts에서 많이 본 영상이 있는 노래 5곡을 골라 둡니다. 최근 3일 안에 추천한 노래는 다시 고르지 않습니다.</footer>
+    <footer>하루 네 번(08 · 12 · 18 · 22시 무렵) 지금 멜론 TOP100과 연도별 명곡 가운데, 유튜브 Shorts에서 많이 본 영상이 있는 노래 5곡을 골라 둡니다. 최근 3일 안에 추천한 노래는 다시 고르지 않습니다. 오른쪽 화살표 버튼으로 다른 Shorts 링크로 바꿀 수 있습니다.</footer>
   </div>
 </div>
 
@@ -834,6 +854,7 @@ showTab(firstTab);
       st.songs.push({id: newId(), vid: x.vid, title: label(x), start: null, end: null, folder: fid}); save(); renderList(); return true;
     },
     newFolder: () => askNewFolder(),
+    swapVid(oldVid, newVid) { let n = 0; st.songs.forEach(s => { if (s.vid === oldVid) { s.vid = newVid; n++; } }); if (n) { save(); renderList(); renderQueue(); } },
     playList(xs, i) {
       const ids = xs.map(x => { const f = st.songs.find(s => s.vid === x.vid); if (f) return f.id;
         const id = "t-" + x.vid; tmp.set(id, {id, vid: x.vid, title: label(x), start: null, end: null}); return id; });
@@ -867,14 +888,30 @@ showTab(firstTab);
     folderOpts("cFolder"); folderOpts("rFolder");
   }
   $("cFolder").onchange = onFolder; $("rFolder").onchange = onFolder;
+  const OKEY = "rm-ovr";
+  let ovr = {}; try { ovr = JSON.parse(localStorage.getItem(OKEY) || "{}"); } catch (_) {}
+  const okey = x => x.t + "|" + x.a;
+  const eff = x => ovr[okey(x)] ? {...x, vid: ovr[okey(x)], mine: true, orig: x.vid} : x;
+  const ytId = u => { const m = /(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(u || ""); return m ? m[1] : (/^[\w-]{11}$/.test((u || "").trim()) ? u.trim() : null); };
+  function swap(x) {
+    const cur = x.vid ? `https://youtube.com/shorts/${x.vid}` : "";
+    const v = prompt(`‘${x.a} - ${x.t}’\n다른 Shorts(유튜브) 링크를 붙여 넣으세요.\n비우고 확인하면 원래 영상으로 돌아갑니다.`, x.mine ? cur : "");
+    if (v === null) return;
+    const base = x.mine ? x.orig : x.vid;
+    if (!v.trim()) { delete ovr[okey(x)]; }
+    else { const id = ytId(v); if (!id) { alert("유튜브 링크를 알아보지 못했습니다. 주소 전체를 붙여 넣어 주세요."); return; } if (id === base) delete ovr[okey(x)]; else ovr[okey(x)] = id; }
+    try { localStorage.setItem(OKEY, JSON.stringify(ovr)); } catch (_) {}
+    const nv = ovr[okey(x)] || base;
+    if (x.vid && nv && nv !== x.vid) RM.swapVid(x.vid, nv);
+  }
   function row(x, i, list, rankTxt) {
     const fav = window.RM && RM.favOf(x.vid), now = window.RM && RM.nowVid() === x.vid;
-    const tag = x.short === false ? '<span class="tag v">영상</span>' : '<span class="tag s">Shorts</span>';
+    const tag = x.mine ? '<span class="tag o">내 링크</span>' : x.short === false ? '<span class="tag v">영상</span>' : '<span class="tag s">Shorts</span>';
     return `<div class="crow${now ? " now" : ""}" data-i="${i}" data-l="${list}">
       <span class="rk${rankTxt && +rankTxt <= 3 ? " top" : ""}">${esc(rankTxt ?? "")}</span>
       ${x.vid ? `<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${x.vid}/mqdefault.jpg">` : "<span></span>"}
-      <div class="mt"><b>${esc(x.t)}</b><span>${x.vid ? tag : ""}${esc(x.a)}${x.src ? " · " + esc(x.src) : ""}</span></div>
-      <div class="acts">${x.vid ? `<button data-a="play" aria-label="${esc(x.t)} 재생" title="재생">▶</button><button class="fav" data-a="fav" aria-pressed="${!!fav}" aria-label="${esc(x.t)} 즐겨찾기" title="${fav ? "즐겨찾기 빼기" : "즐겨찾기"}">${fav ? "★" : "☆"}</button>` : '<span class="cnote">영상 없음</span>'}</div>
+      <div class="mt"><b>${esc(x.t)}</b><span class="ar">${x.vid ? tag : ""}${esc(x.a)}</span>${x.src ? `<span class="src">${esc(x.src)}</span>` : ""}</div>
+      <div class="acts">${x.vid ? `<button data-a="play" aria-label="${esc(x.t)} 재생" title="재생">▶</button><button class="fav" data-a="fav" aria-pressed="${!!fav}" aria-label="${esc(x.t)} 즐겨찾기" title="${fav ? "즐겨찾기 빼기" : "즐겨찾기"}">${fav ? "★" : "☆"}</button>` : ""}<button class="sw" data-a="swap" aria-label="${esc(x.t)} 링크 바꾸기" title="다른 Shorts 링크로 바꾸기"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/></svg></button></div>
     </div>`;
   }
   const lists = {};
@@ -882,6 +919,7 @@ showTab(firstTab);
     const b = e.target.closest("button[data-a]"); if (!b || !window.RM) return;
     const r = b.closest(".crow"), xs = lists[r.dataset.l], i = +r.dataset.i, x = xs[i];
     if (b.dataset.a === "play") { const ok = xs.filter(y => y.vid); RM.playList(ok, ok.indexOf(x)); }
+    else if (b.dataset.a === "swap") { swap(x); }
     else { RM.toggleFav(x, favFolder); }
     renderAll();
   }
@@ -897,20 +935,20 @@ showTab(firstTab);
     if (!year || !charts.years[year]) { try { year = localStorage.getItem("rm-year"); } catch (_) {} if (!charts.years[year]) year = ys[ys.length - 1]; }
     $("cYear").innerHTML = ys.slice().reverse().map(y => `<option value="${y}"${y === year ? " selected" : ""}>${y}년</option>`).join("");
     $("cPrev").disabled = year === ys[0]; $("cNext").disabled = year === ys[ys.length - 1];
-    const Y = charts.years[year]; lists.c = Y.songs;
-    $("cList").innerHTML = Y.songs.map((x, i) => row(x, i, "c", x.rank)).join("");
+    const Y = charts.years[year]; lists.c = Y.songs.map(eff);
+    $("cList").innerHTML = lists.c.map((x, i) => row(x, i, "c", x.rank)).join("");
     $("cNote").textContent = `${year}년 · ${Y.note} · Shorts ${Y.songs.filter(s => s.short).length}곡 / 일반 영상 ${Y.songs.filter(s => s.vid && !s.short).length}곡`;
   }
   const stepYear = d => { const ys = Object.keys(charts.years).sort(), k = ys.indexOf(year) + d; if (ys[k]) { year = ys[k]; try { localStorage.setItem("rm-year", year); } catch (_) {} renderChart(); } };
   $("cPrev").onclick = () => stepYear(-1); $("cNext").onclick = () => stepYear(1);
   $("cYear").onchange = e => { year = e.target.value; try { localStorage.setItem("rm-year", year); } catch (_) {} renderChart(); };
-  $("cPlayAll").onclick = () => { if (charts && window.RM) { RM.playList(charts.years[year].songs.filter(s => s.vid), 0); renderAll(); } };
+  $("cPlayAll").onclick = () => { if (charts && window.RM) { RM.playList(lists.c.filter(s => s.vid), 0); renderAll(); } };
   const when = at => { const [d, t] = at.split(" "), [, m, dd] = d.split("-"); return `${+m}월 ${+dd}일 ${t}`; };
   function slotHtml(s, k) {
-    lists["r" + k] = s.items;
-    return `<div class="rslot"><h3>${k === 0 ? "지금 추천" : when(s.at)}<span>${k === 0 ? when(s.at) + " 업데이트 · " : ""}${s.items.length}곡</span>
-      <button type="button" class="mbtn ghost" data-play="r${k}" style="margin-left:auto">▶ ${s.items.length}곡 재생</button></h3>
-      <div class="mlist">${s.items.map((x, i) => row(x, i, "r" + k, i + 1)).join("")}</div></div>`;
+    const its = lists["r" + k] = s.items.map(eff);
+    return `<div class="rslot"><h3>${k === 0 ? "지금 추천" : when(s.at)}<span>${k === 0 ? when(s.at) : ""}</span>
+      <button type="button" class="mbtn ghost" data-play="r${k}" style="margin-left:auto">▶ 전체 재생</button></h3>
+      <div class="mlist">${its.map((x, i) => row(x, i, "r" + k, i + 1)).join("")}</div></div>`;
   }
   function renderRecs() {
     if (!recs) return;
