@@ -9,13 +9,13 @@ import melon, yt
 
 HERE = Path(__file__).parent
 OUT = HERE / "recs.json"
-now = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
+now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=9)
 data = json.loads(OUT.read_text()) if OUT.exists() else {"slots": []}
 slots = [s for s in data["slots"] if s["at"] >= (now - datetime.timedelta(days=7)).strftime("%Y-%m-%d %H:%M")]
 recent = {(x["t"], x["a"]) for s in slots if s["at"] >= (now - datetime.timedelta(days=3)).strftime("%Y-%m-%d %H:%M") for x in s["items"]}
 
 # scheduled runs come twice per slot (backup cron); skip if a pick was made in the last 3 hours
-if "--force" not in sys.argv and slots and slots[-1]["at"] >= (now - datetime.timedelta(hours=3)).strftime("%Y-%m-%d %H:%M"):
+if "--force" not in sys.argv and "--at" not in sys.argv and slots and slots[-1]["at"] >= (now - datetime.timedelta(hours=3)).strftime("%Y-%m-%d %H:%M"):
     print("recent pick exists, skip"); sys.exit(0)
 cands = []
 try:
@@ -44,6 +44,8 @@ for c in cands:
 if len(items) < 5:
     print("only", len(items), "found")
 if items:
-    slots.append({"at": now.strftime("%Y-%m-%d %H:%M"), "items": items})
+    at = sys.argv[sys.argv.index("--at") + 1] if "--at" in sys.argv else now.strftime("%Y-%m-%d %H:%M")
+    slots.append({"at": at, "items": items})
+    slots.sort(key=lambda s: s["at"])
 OUT.write_text(json.dumps({"updated": now.strftime("%Y-%m-%d %H:%M KST"), "slots": slots}, ensure_ascii=False, indent=0))
 print(now.strftime("%H:%M"), [i["t"] for i in items])

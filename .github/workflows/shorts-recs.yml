@@ -1,30 +1,44 @@
 name: Shorts 추천
+# GitHub's own cron was dropping runs, so the job keeps itself going: each run waits for the next
+# slot (08:07 · 12:07 · 18:07 · 22:07 KST), picks 5 songs, pushes, then starts the next run.
+# The cron lines only restart the chain if it ever stops (they exit when a chain run is alive).
 on:
   schedule:
-    - cron: "7 23 * * *"   # 08:07 KST
-    - cron: "7 3 * * *"    # 12:07 KST
-    - cron: "7 9 * * *"    # 18:07 KST
-    - cron: "7 13 * * *"   # 22:07 KST
-    # backup: GitHub sometimes drops scheduled runs; the script skips if a pick was already made
-    - cron: "41 0 * * *"
-    - cron: "41 4 * * *"
-    - cron: "41 10 * * *"
-    - cron: "41 14 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      chain:
+        description: "internal: started by the previous chain run"
+        default: "0"
 permissions:
   contents: write
-concurrency: shorts-recs
+  actions: write
 jobs:
   pick:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Only one chain at a time
+        if: github.event_name == 'schedule'
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/shorts-recs.yml/runs?per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.status==\"in_progress\" or .status==\"queued\" or .status==\"waiting\")] | length")
+          echo "other live runs: $n"
+          if [ "$n" != "0" ]; then echo "SKIP=1" >> $GITHUB_ENV; fi
       - uses: actions/checkout@v4
-      - run: python3 music/recommend.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
-      - run: |
-          git config user.name "raymusic-bot"
-          git config user.email "raymusic-bot@users.noreply.github.com"
-          git add music/recs.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Shorts 추천 $(TZ=Asia/Seoul date +%m/%d\ %H:%M)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+        if: env.SKIP != '1'
+      - name: Catch up (pick now if the last pick is older than 3 h)
+        if: env.SKIP != '1' && inputs.chain != '1'
+        run: python3 music/recommend.py && bash music/push_recs.sh
+      - name: Wait for the next slot, then pick
+        if: env.SKIP != '1'
+        run: |
+          read secs mode at < <(python3 music/next_slot.py)
+          echo "sleep $secs s, then $mode ($at KST)"
+          sleep "$secs"
+          if [ "$mode" = pick ]; then git pull -q --rebase; python3 music/recommend.py --at "$at"; bash music/push_recs.sh; fi
+      - name: Start the next run
+        if: env.SKIP != '1' && always()
+        run: gh workflow run shorts-recs.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" -f chain=1
